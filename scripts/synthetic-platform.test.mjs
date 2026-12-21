@@ -11,6 +11,17 @@ import { BATCHES, batchNames } from './synthetic/platform-runtime.mjs'
 import { checkService } from './health-smoke.mjs'
 
 const runtime = {platform:true,redisPassword:'a'.repeat(64),hmacSecret:'b'.repeat(64),storage:{endpoint:'http://127.0.0.1:18333',bucket:'sahha-synthetic-files',accessKey:'c'.repeat(32),secretKey:'d'.repeat(64)}}
+test('full acceptance has a finite explicit Auth-only traffic budget; defaults and other controls stay unchanged',()=>{
+  assert.equal(serviceEnvironment('auth-service',runtime).AUTH_LOGIN_IP_MAXIMUM_ATTEMPTS,undefined)
+  assert.equal(serviceEnvironment('auth-service',{acceptanceTraffic:true}).AUTH_LOGIN_IP_MAXIMUM_ATTEMPTS,undefined)
+  for(const service of SERVICES){
+    const env=serviceEnvironment(service.name,{...runtime,acceptanceTraffic:true},{AUTH_RATE_LIMIT_ENABLED:'false',AUTH_LOGIN_IP_MAXIMUM_ATTEMPTS:'999999'})
+    assert.equal(env.AUTH_LOGIN_IP_MAXIMUM_ATTEMPTS,service.name==='auth-service'?'120':undefined)
+    assert.equal(env.AUTH_RATE_LIMIT_ENABLED,undefined)
+    assert.equal(env.AUTH_LOGIN_IP_WINDOW,undefined)
+    assert.equal(env.AUTH_REFRESH_IP_MAXIMUM_ATTEMPTS,undefined)
+  }
+})
 test('shipped cookie properties use the shared environment contract across all browser APIs',async () => {
   // This source contract complements Notification's Spring Binder/HTTP tests.
   // A launcher-only test cannot catch a service ignoring the supplied setting.

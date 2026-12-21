@@ -29,35 +29,3910 @@ task.
 | 7 | Limited patient portal, audit completion, security hardening, and observability | IN PROGRESS |
 | 8 | Full end-to-end verification, CI/CD foundation, and internship demonstration | IN PROGRESS |
 
-Current phase: `Phase 8 — Project showcase and patient onboarding`
+Current phase: `Phase 8 — New patient onboarding release`
 
 Current next task: manually deploy the latest feature/organisation-service
 commit with deployToDemo=true, then verify the newly signed-in patient view.
 
-2026-11-05 project showcase: the root README now presents the product, roles,
-architecture and native setup, with a real application preview and the finished
-four-minute English/French video exports. docs/DEMO.md provides chapters and
-media provenance. Branch publication does not activate a VM release. The About
-settings edit is complete through authenticated Brave. GitHub's API confirms the
-exact description, public HTTPS application URL and all eight topics. No private
-data or credentials are added.
+2026-11-05 GitHub About completed through the user-authenticated Brave window:
+saved the prepared project description, live HTTPS application URL and eight
+technology/product topics. GitHub's API independently confirms the exact saved
+values, and the repository About panel displays them. README, diagram and both
+four-minute videos are already published. No application release is activated.
 
-2026-11-05 new-patient onboarding correction:
-The deployed Auth mail configuration passed SMTP TLS/login, Auth restart and
-readiness checks. A newly verified patient account then reached the Patient
-Service account-link-not-found response. The own-registration list legitimately
-has no clinic record for such an identity; the frontend now maps only its exact
-404 problem type to an empty list and presents a clear starting page.
+2026-11-05 repository showcase: refreshed the root README with the clinic
+problem, five roles, patient journey, a Mermaid service architecture overview,
+security boundaries, live app link and native development commands. Added the
+finished four-minute English and French videos under docs/media, with a genuine
+preview and docs/DEMO.md chapter guide. Verified unchanged export SHA-256 values,
+240-second H.264/1080p/25-fps metadata and GitHub-uploaded blob identities. The
+About description, homepage and topics are now saved and independently verified.
+This publication preserves the onboarding correction and does not deploy it.
 
-Explicit account linking, scheduling contexts and protected patient reads keep
-their backend ownership checks. Other 401/403/404/503 responses remain errors.
-No clinic registration or clinical access is created automatically. A clinic
-must register a patient before that patient can request appointments there.
+Showcase publication verified at 8b657b47b7c8627e7d58af905a48b30de524b9da
+(content commit 304979e749ab97a8a80070047de1d574dfbf80b4). Both branch updates
+were checked fast-forwards. The rendered GitHub README and 1280x720 preview
+load; both direct MP4 downloads return HTTP 200 with the exact original sizes.
+Twenty-two initial relative documentation/media links resolved; video links
+were then changed to direct downloads after observing GitHub's binary-preview
+limit. The private local publication receipt is under
+infrastructure/.state/showcase/publication-2026-11-05.json. Repository About
+is now verified saved through authenticated Brave.
 
-Local validation: 27 targeted frontend tests and the TypeScript/production build
-passed. The change is prepared for the existing manual Azure pipeline with
-deployToDemo=true; hosted verification and deployed UI acceptance remain to run.
-See docs/PATIENT_ACCOUNT_ONBOARDING.md for the boundary and deployment steps.
+2026-11-05 SMTP installation is confirmed by the operator receipt:
+MAIL_INSTALLED_AUTH_READY, encrypted SMTP TLS/login PASS, previous cloud mail
+configuration absent, Auth alone restarted and passed readiness. The normal
+verification-resend request was accepted. A later user report quotes the
+protected Patient Service account-link-not-found response; the remaining issue
+is the patient portal's treatment of an account without a clinic record.
+Public Auth CSRF was independently rechecked at 01:27:33 UTC and returned 200.
+Receipt: infrastructure/.state/cloud-mail/mail-2026-11-05T01-26-25-110Z.json.
+No email address or verification token is copied into project evidence.
+
+The GET my-registrations contract returns a precise 404 problem for a missing
+account link. The deployed overview presents that normal new-account condition
+as an error. The tested frontend correction maps only this exact GET response
+to an empty list and provides a clear clinic-registration starting message.
+Unrelated failures and explicit link requests still fail;
+no patient record is auto-created, matched by guesswork or made accessible.
+
+The correction is published as 7c37fc92044a214820f09cda0807caaed51dcd50 on
+feature/organisation-service. The GitHub update advanced exactly one commit
+without force, after checking all four original frontend blobs against the
+deployment branch. Exactly six paths changed: the adapter and workspace with
+their tests, the remote plan and docs/PATIENT_ACCOUNT_ONBOARDING.md. Local
+unrelated edits are preserved. Twenty-seven tests across the adapter,
+workspace, patient appointments and notification entry points passed; the
+TypeScript/Vite production build passed. The live frontend has not changed.
+The existing pipeline requires a manual run with deployToDemo enabled. The
+agent's Azure browser is at sign-in; the user has been given exact run options.
+
+2026-11-05 constrained SMTP repair is ready for the user's PowerShell:
+`node scripts/sahha-cloud-mail.mjs install` securely reads existing local mail
+settings, checks Brevo TLS/login on the fixed VM, and then enables only Auth's
+private mail properties. It preserves all source credentials, other runtime
+files and existing unit/release definitions; Auth alone restarts. Atomic file
+recovery covers operator helpers and private settings, including failures after
+a file replacement. Runtime provisioning retains only the reviewed canonical
+Auth mail fields, so later checks remain valid. Updated the two companion
+source pins without changing generated unit definitions.
+
+The operator prompts locally for the pending account email after installation,
+then requests one normal verification resend with fresh CSRF. Separate `resend`
+mode is available. It never creates another account, bypasses verification,
+prints secrets or automatically retries email requests. The current register
+success UI has no resend button; repeating a duplicate registration is not a
+reliable recovery mechanism. No frontend change or app release was deployed.
+
+Validation: 96 Python checks completed without failure/error (one existing
+Linux-root FD probe skipped on Windows), five Node checks passed, Python/Node
+syntax checks passed, and the actual local mail file maps to twelve reviewed
+properties with the public HTTPS origin. Instructions and boundaries are in
+docs/AZURE_REGISTRATION_RECOVERY.md. The user subsequently ran SMTP preflight
+and installation successfully, as recorded above. The receipt does not prove
+inbox delivery; the agent did not bypass its blocked SSH connection. The earlier
+503 remains unexplained despite currently successful Auth/API probes.
+
+2026-11-05 public signup diagnosis in progress:
+the user reports a temporary-service error during signup and no verification
+email. Live HTTPS registration page loads; Auth CSRF returns 200 repeatedly;
+an empty registration receives the expected 400 validation response. One new
+synthetic .test patient signup was accepted with HTTP 202 (request
+84e00791-e8a2-4fc1-b7a1-1eafbd4254e8); this does not prove email delivery.
+The earlier 503 was not reproduced, and its cause remains unknown. Direct SSH
+from this session is blocked before authentication. Requested a user-run,
+read-only VM state report. Existing local SMTP configuration is enabled and all
+required fields are populated; values were not printed. Earlier deployment
+records show cloud SMTP absent. Preparing a constrained, credential-preserving
+mail deployment and SMTP preflight rather than disabling email verification.
+
+2026-11-05 slower application videos delivered:
+the user reports that the presentation is complete and requests slower playback
+for clearer viewing. Created separate English and French copies at half speed
+in C:\Users\LENOVO\Desktop\Sahha-Presentations\Slower-Videos:
+Sahha-Demo-EN-Half-Speed.mp4 and Sahha-Demo-FR-Half-Speed.mp4.
+Both are exactly 240 seconds, H.264, 1920x1080 and 25 fps. Full FFmpeg decoding
+passed for both outputs; checksums confirm that both original two-minute videos
+remain unchanged. The local half-speed-validation.json records input/output
+hashes, duration and verification. No presentation or archive was regenerated;
+the user's completed presentation was not edited. Choosing this version adds
+two minutes of playback relative to its original clip; final talk timing depends
+on the user's completed presentation. No cloud access or VM operation occurred.
+
+2026-11-04 revised university decks delivered in both languages:
+Sahha-University-EN-FR.zip and the University-Final folder under
+C:\Users\LENOVO\Desktop\Sahha-Presentations replace the previous speaking deck.
+Each language has one continuous sequence of 25 visible slides, with the
+thank-you slide last and no hidden appendices. All 18 content requirements from
+the two university screenshots are mapped in university-revision/validation.json.
+Introduction, context, needs, technological justification, architecture/design,
+implementation/demo and conclusion retain the university order. The revised
+context develops the actual startup assignment, patient-coordination problem,
+prototype critique, solution and incremental method. Slides 11–16 contain two
+use-case diagrams, application architecture, Azure deployment, a domain model
+and a sharing/revocation sequence. Slides 17–20 retain genuine screenshots.
+
+Audience text and speaker notes describe implemented behavior without draft
+progress/validation wording or blanket unverified production guarantees. Two
+new 120-second EN/FR edits include patient self-service; the source scan chapter
+is outside this speaking edit. Consultation/message panel crops focus on the
+actual corresponding content; original screenshots, footage, receipts and
+technical limitations remain unchanged in the evidence archive. No cloud
+service, access rule, record or credential changed during this revision.
+
+Validation: both languages rendered at 2560x1440; all 50 slides fit the SVG
+canvas, each PDF has 25 pages, navigation ends at the closing, and PowerPoint
+ZIP/XML/internal relationships/image hashes/relative MP4 links pass. Both new
+MP4s fully decode; every edited segment has visible caption glyphs. Chrome
+opened both delivered HTML decks and played their slide-21 120-second 1080p
+clips from the relative media folder. Archive integrity passes. Allocated talk
+time is 570 seconds including video, with 30 seconds to the university limit;
+this is a speaking budget, not a measured rehearsal. Native PowerPoint was not
+exercised by this builder. PDF/browser copies are included alongside PPTX.
+
+2026-11-04 presentation revision requested: preserve genuine screenshots and
+the approved ivory/teal visual language. Follow both university screenshots in
+order: introduction; project context; needs; technologies and justification;
+architecture/design; implementation/demo; results, skills and perspectives.
+Remove draft progress/validation statements from audience slides and notes.
+Describe implemented application behavior in the present tense without inventing
+scan results, clinical access or measured production guarantees. Keep technical
+capture limitations in the project evidence, outside the speaking deck. Replace
+the weak use-case/support slides with readable use-case, architecture, deployment,
+domain and sequence diagrams in the main sequence. Preserve previous exports.
+
+2026-11-04 final capture and presentation delivery verified:
+FULL-WALKTHROUGH-C5LgAt and ROLE-SETUP-QTrfj4 complete the media objective:
+all five V1 user types and all eight chapters have genuine deployed footage.
+UC-01/02/03/05/06/07/08 are VERIFIED; UC-04 remains
+OBSERVED_WITH_LIMITATION (stored file, scan PENDING, download blocked).
+Retained chapters preserve original timestamps. UC-03 verifies the saved
+finalised source, its author/time and native disabled controls; no final record
+was reopened. UC-08 recovers the existing REQUESTED booking and verifies its
+owned registration scope; no duplicate appointment was created. The real inbox
+returns six items, labelled INBOX_READ_ONLY rather than proof of live delivery.
+UC-07 records actual protected-read denials: revoked recipient 404, unrelated
+doctor 404 and receptionist clinical read 403.
+
+Delivered English-With-Demo.pptx and Francais-With-Demo.pptx, each with 34 slides
+(18 visible, 16 hidden evidence/appendix slides), genuine screenshots and linked
+MP4s. The complete video is 223.72 seconds; the silent EN/FR captioned edits are
+exactly 120 seconds each. Five role videos and eight chapter videos are included.
+The 86-file Sahha-Demo-Presentations-C5LgAt.zip is under
+C:\Users\LENOVO\Desktop\Sahha-Presentations\Requirements-Revision.
+Extract the entire ZIP and retain its folders so the relative video links work.
+Its SHA-256 is da83016b494a6cfc795a65b0de1851ba00c194f0afb901b930a4dff0155afc12.
+
+Independent final checks passed: full FFmpeg decoding of all 16 delivered MP4s,
+H.264/1920x1080/25-fps metadata, 52 step asset checksums, both decks' ZIP/XML,
+slide counts and linked-video targets, plus delivery ZIP integrity, checksum and
+private-filename/text-marker checks. Final receipt: walkthrough.json; local
+post-export audit: delivery-validation.json in FULL-WALKTHROUGH-C5LgAt.
+Native PowerPoint automation failed before opening either deck (COM
+0x80070520), so native opening/playback and the timed rehearsal remain unverified.
+Existing user presentations were preserved.
+
+Visual review confirms the locked clinical record, selected diagnosis referral,
+revoked grant, saved patient booking and readable EN/FR caption samples. It also
+records UI limitations: the clinical-summary panel is unavailable, and the
+messaging view retains a not-authorised banner while both actual messages are
+rendered. Their underlying causes were not established by this capture; no
+error panel was erased or replaced. The existing availability update conflict
+is not claimed fixed. Media completion does not mark all Phase 6/7/8 product,
+hardening, scan/download or real-time delivery exit criteria complete.
+
+Earlier checkpoint — all five roles filmed; three chapters captured; two recorder checks fail:
+reviewed FULL-WALKTHROUGH-wObzt6 and ROLE-SETUP-ceMKuq. UC-01 is reused with
+original timestamps. UC-02 is VERIFIED through all six availability, registration,
+booking, confirmation and check-in actions: Doctor A's exact existing schedule
+was retained, and Doctor B published through the real UI. UC-04 is
+OBSERVED_WITH_LIMITATION: private file stored, scan PENDING, download unavailable.
+All five role types have real footage, but this is not the complete walkthrough;
+UC-03/UC-08 fail recorder assertions and UC-05/06/07 never start. The combined
+120.36-second partial video is not an EN/FR presentation edit.
+
+The clinical action received FINALIZED, and the later file-capture screenshot
+visibly shows Final clinical record and Signed source locked. The recorder used
+fieldset.isDisabled(), which installed Playwright reports false even for a
+native disabled fieldset while its controls are disabled. The corrected check
+verifies the scoped API record, final author/time and unique synthetic diagnosis,
+then the actual fieldset.disabled flag and effective :disabled state of every
+core form control. It rejects decorative locks and editable legend exceptions.
+The retry reviews the retained finalised source; no record is reopened or
+finalised again. The local finalised flag/diagnosis ID is saved only after these
+checks pass. No application security gate was removed or weakened.
+
+The patient booking action also reached its successful HTTP response, but its
+privacy-limited PatientAppointmentResponse intentionally has no
+patientRegistrationId field. The recorder incorrectly required that field.
+Verification now checks the actual submitted command and returned projection,
+then confirms the ID in the signed-in patient's registration-filtered own list.
+The previous request may already be committed: a narrowly scoped recovery reads
+the checksum-pinned wObzt6 receipt, its failed-step time window, and the owned
+API list, excluding the original receptionist appointment. Exactly one matching
+request is required; missing/ambiguous requests cause no new booking. Future UI
+commands are observed and checkpointed privately, with IDs saved before later
+verification. No request is intercepted, mocked or blindly repeated.
+
+Validated ten new clinical/recovery checks (1140.1807 ms), including real Chrome
+native fieldset semantics, scope/author denials, genuine patient projections,
+ambiguous recovery refusal and tampered receipt refusal. Workflow syntax passes.
+The actual prior receipt SHA-256
+11a2c27193101af54d573ba5a3c16936dfd351cd7a616b1ceb64096ae5ca049d
+passed the real read-only proof loader; no business API request was made by that
+local check. Cloud clinical/booking revalidation remains pending the user retry.
+
+Media review also notes the file-capture screenshot's patient-summary panel
+displays an unavailable-state message. No HTTP status/cause was captured for
+that panel, and full patient-history access is not claimed from this footage.
+The original failed segments/receipts remain intact; they are not silently
+promoted into verified chapters. Messaging, selected sharing, revocation and
+the final patient inbox still require actual execution before presentation export.
+
+2026-11-04 UC-01 verified; patient start works; availability update conflicts:
+reviewed ROLE-SETUP-6v8eio and FULL-WALKTHROUGH-zwlCd2. All seven initial role
+PNGs now show loaded content; the patient's supported account-linking start is
+explicitly labelled AUTHENTICATED_ACCOUNT_LINKING_START with accountLinked false.
+Auth retains eight identities/passwords, and clinic setup passes 30 idempotent
+checks. UC-01 completes all three real platform/department/staff actions: its
+assembled video is H.264 1920x1080/25 fps, 24 seconds, with retained hashes and
+genuine screenshots. Reviewed all seven role images and the UC-01 result images.
+The private recovery mechanism can reuse this verified chapter with its original
+timestamps; no need to recreate the clinic or presentation department.
+
+UC-02 now observes the actual frontend token retry, ending in HTTP 409 after
+403 on PUT /api/v1/availability/me, request ID
+12bbf643-0253-4088-92a5-23f6b4a0ed9a. This remains a failed update. Neither its
+submitted/current version nor the backend constraint/exception cause was
+captured, so do not diagnose a confirmed loading race or claim the API conflict
+fixed. The page already withholds its h1 while the initial query is pending.
+
+Availability capture now checks saved state first. Only the precise absent
+availability response permits normal UI creation. An existing schedule must
+match the expected organisation/doctor/membership, valid version, all seven
+09:00-17:00 windows, zone, booking rules, location and empty break/time-off lists.
+A match is reviewed in the actual form and re-read from the API without another
+PUT, labelled RETAINED_PUBLISHED_CONFIGURATION. An absent schedule is published
+through the UI and verified by a fresh scoped read, labelled PUBLISHED_THROUGH_UI.
+Differences, scope/version changes and conflicts still fail; no schedule is
+reset, changed to a different version, or overwritten automatically. This is
+idempotent capture handling, not proof the underlying update conflict is fixed.
+
+A real Chrome regression exposed another selector problem: wrapped select
+labels include option text for getByLabel with exact true. Confirmed counts
+were zero for that locator and one for the exact combobox accessible name.
+Availability, booking, appointment-action and sharing-context dropdowns now use
+that semantic selector. No application/frontend/backend deployment was changed.
+All 16 availability/observer/Chrome checks pass (1500.7413 ms), including no
+Publish click for a matching retained schedule, refusal of changed state and
+the later workflow dropdown labels. Node workflow syntax passes. Cloud UC-02
+through UC-08 verification and final media remain pending the requested retry.
+
+2026-11-04 staff role homes render; patient capture starts too early:
+reviewed ROLE-SETUP-Lj1iKF/demo-setup.json. Auth retains all eight identities
+(zero created), one platform admin and unchanged credentials. The idempotent
+clinic/staff setup passes 30 current checks; initial creation had six additional
+invitation-acceptance checks. Visually reviewed all six new 1920x1080 role PNGs:
+platform, organisation admin, reception, doctor A/B and the unrelated doctor now
+show real loaded workspaces. They cover four V1 role types, not complete user
+workflows. The patient view reports an error and no patient PNG is accepted.
+This attempt stops before the full recorder callback; no new workflow video.
+
+Source review identifies the ordering problem: PatientAccountService requires
+an explicit account-to-record link to list registrations and otherwise returns
+the precise patient-account-link-not-found HTTP 404. PatientWorkspacePage sends
+that response through its error state; PatientAppointmentsPage already offers
+the supported account-linking form for this precondition. The recorded generic
+error did not include its HTTP status/body, so this is a source-derived diagnosis,
+not an observed cloud 404 trace. No private file permission was changed for
+diagnosis, and no record link or other cloud data was changed by this agent.
+
+The recorder now checks that exact registration contract: only the specific
+missing-link response (or an empty successful list) selects the existing
+/patient/appointments starting page. Linked patients retain /patient/overview.
+Saved identity/home expectations remain unchanged, and other failures still
+stop capture. UC-08 uses the same precise precondition handling, performs the
+normal UI link and then explicitly captures the actual linked overview. This
+does not claim the application's pre-link overview error has been redeployed
+or repaired. Unexpected visible role errors now save a separate ERROR PNG after
+the password-form guard; these are diagnostics, never presentation evidence.
+
+Also corrected a further source-contract mismatch: PatientPortal has no
+/patient/notifications route. The final UC-08 step now opens the existing bell
+dialog from the real overview and verifies the registration-scoped notification
+API plus a rendered, error-free notification list. Empty inboxes are allowed
+and labelled INBOX_READ_ONLY; no real-time delivery is inferred.
+
+Validation: all five new patient helper/real-Chrome tests pass (1177.1861 ms),
+including precise missing-link handling, refusal of unrelated/forbidden errors
+and the real bell control. Five existing PatientAppointmentsPage and
+PatientNotificationCenter UI tests pass; workflow/setup Node syntax checks pass.
+Cloud patient/recording verification remains pending the requested user retry.
+
+2026-11-04 clinic setup succeeds; first real walkthrough is partial:
+reviewed ROLE-SETUP-B2hijT/demo-setup.json: eight Auth identities retained (zero
+created), one platform admin, existing credentials unchanged, rollback preflight
+passed, two clinics/departments and six staff memberships with 36 real setup
+checks. Reviewed FULL-WALKTHROUGH-XL7520/walkthrough.json: one platform review
+action recorded successfully (genuine eight-second H.264, 1920x1080, 25 fps)
+and its screenshot visibly shows the selected active Tunis clinic and admin.
+No complete use case, complete role workflow, or final presentation edit exists.
+
+The initial seven role-home PNG files are not usable role evidence: visual
+review/checksums establish six session-loading images and one empty organisation
+shell. Retain the originals and record this review separately; recapture them.
+The existing h1 wait could accept Preparing your workspace. Both role homes and
+workflow navigation now require a non-loading h1, hidden session loader and no
+visible busy/loading state before continuing.
+
+UC-01 failed because [name="description"] matched the real textarea plus the
+page's meta description in frontend/index.html. Named fields now select only
+visible input/textarea/select controls, with department and patient creation
+scoped to their actual named dialogs. UC-02's observer stopped on the first
+availability HTTP 403 even though the real frontend HTTP client already refreshes
+CSRF and retries one write. The new observer watches that existing retry's final
+response, enforces origin/path/method and fails on a second 403 or missing retry.
+It never issues another click/API write, weakens authorization or treats a
+forbidden response as success. The previous availability attempt's final result
+was not observed; cloud resolution remains pending the next run.
+
+Validation: nine browser-action checks pass (1203.8033 ms total), including real
+installed Chrome tests for metadata/hidden-field exclusion and loading/empty
+workspace readiness, plus denied/missing retry handling and listener cleanup.
+The existing frontend httpClient suite passes three tests for its actual bounded
+CSRF retry contract. Node syntax checks pass for workflow/setup files. These
+offline fixtures are not application/media evidence. Requested the same normal
+PowerShell recorder command while indexing the retained partial run.
+
+2026-11-04 native gate passes; Auth created, clinic setup receives HTTP 403:
+the user's normal-PowerShell run passed the full local PostgreSQL safety suite
+and stopped its disposable server. Reviewed ROLE-SETUP-0SVqPB/demo-setup.json:
+the rollback preflight passed, eight synthetic accounts were created on release
+b2-2455b5189399, existing credentials were unchanged and one platform admin is
+present. The user's console verifies normal browser sign-in for all eight
+identities. The first clinic-list read completed, then POST
+/api/v1/platform/organisations returned HTTP 403. No role-home screenshots or
+workflow recordings were produced; do not label this a completed walkthrough.
+
+Corrected a stale-token risk in scripts/cloud/operator.mjs: the Playwright
+browser and API client share cookies, but the helper previously retained a
+CSRF token across browser-driven changes. It now obtains the current Auth CSRF
+token before every programmatic mutation. Initial sign-in also leaves the
+application page before retaining a token, avoiding remaining UI requests.
+Authorization denials are still failures; no mutation is retried automatically.
+Unexpected HTTP 403 diagnostics now include only a cookie/header equality
+boolean and a validated request ID, never token/cookie values or raw bodies.
+This is a concrete client correction, not proof of the cloud 403's exact cause;
+the real clinic write must be retried to verify resolution. Existing passwords,
+platform roles, backend authorization and CSRF protection are unchanged.
+Verified four offline CloudClient regression tests pass (65.137 ms total) and
+Node syntax checks pass. These local transport fixtures are not cloud/media
+evidence. The actual setup receipt SHA-256 is
+2f9c005363d2e0ec1fbf740641e640c7e7f7c034a477a642739bd657bd0de032.
+
+2026-11-04 actual CLI browser access and setup-test fixture correction:
+the user connected sahha-browser. Its first-class navigation, resize, screenshot
+and page-evaluation tools successfully opened the deployed HTTPS login page in
+isolated Chrome at 1920x1080. Visually reviewed the genuine MCP-access-login.png
+under Cloud-Evidence/MCP-ACCESS-20261104; selected same-origin checks returned
+Auth CSRF HTTP 200 and anonymous memberships HTTP 401. Empty password field,
+no authentication or data changes. This verifies dedicated browser control in
+the CLI, not general Windows desktop access or video recording.
+
+Code review identified a definite invalid final fixture in the native account
+test: status LOCKED was set without locked_until, violating the existing V4
+ck_user_account_lock_state constraint. The fixture now sets a one-hour expiry
+with that status, preserving the real schema and bootstrap refusal assertion.
+The four process/input boundary tests pass (0.237 seconds). The full native SQL
+suite still needs a user-side run; its previous inaccessible error log cannot
+establish that this fixture was the only failure. No gate was removed, no cloud
+accounts were created, and authenticated chapters remain pending. Requested
+the existing full recorder command in normal PowerShell while browser access
+and the public screenshot are available in this session.
+
+2026-11-04 user reaffirmed terminal-only Codex CLI:
+corrected the previous desktop-only recommendation. Current official Codex MCP
+documentation and Microsoft's Playwright MCP README were searched and fetched;
+both support adding a browser-control MCP server to Codex CLI. This supplies
+browser navigation/click/form/screenshot tools, not general Windows desktop
+mouse access. Local read-only checks confirm codex-cli 0.164.0, codex.cmd and
+npx.cmd, and the actual mcp add command grammar. The .ps1 launcher is blocked by
+the existing PowerShell execution policy; use the installed .cmd entry points
+without changing that policy. No server/configuration was added by this agent.
+
+Prepared normal-PowerShell setup guidance: prime Microsoft's package with
+npx.cmd -y "@playwright/mcp@latest" --help, add sahha-browser using cmd.exe /d /c
+npx.cmd with --browser chrome --isolated, then restart/resume Codex and inspect
+/mcp. Fresh isolated Chrome avoids adopting personal browser state. Do not use
+remote-debugging backchannels, change sandbox restrictions or claim a successful
+connection until actual MCP tools and target access are verified. The native
+transaction test failure remains unresolved; connecting a browser does not
+make that check or the account/capture work pass. The desktop handoff remains
+an optional alternative; the user's chosen route is now CLI MCP.
+
+2026-11-04 native check advances, but an actual test failure remains:
+the user's retry prints ownership-verified interrupted-cluster cleanup,
+initialisation, start, rollback/retention verification and successful test-server
+shutdown, then Local bootstrap transaction safety checks failed. The timeout is
+resolved for that attempt; do not call the full test passed. Latest fixture is
+OWNED-TEST-epc8hmk0 (around 00:37 local). Its failure/log files are not readable
+by the current sandbox. No permissions were altered to read them. Private cloud
+account files and authenticated capture folders remain absent, consistent with
+the code failing before account/SSH work. The actual failed assertion/SQL command
+is still unknown; do not guess a database fix or remove the test gate.
+
+Added opt-in saved diagnostics only for the offline fake-database test command.
+Future failures save stdout/stderr under ignored cloud-media/bootstrap-diagnostics
+and print the path, enabling precise diagnosis without exposing credentials.
+The option is not enabled for SSH, hashing or authenticated application work.
+Verified with an actual failing local child process and saved diagnostic readback;
+Node syntax passes. This is diagnostics improvement, not a fix for the unknown
+transaction failure.
+
+The user asked how to grant direct control in this session. Applied OpenAI Docs
+and plugin discovery: official Computer Use/browser-extension setup pages were
+searched and fetched, confirming the documented desktop setup: select Codex in
+the ChatGPT Windows desktop app, install/enable Computer Use, enable its server
+and skill, then use @Computer and grant the intended app access. Current tool
+discovery still has no direct mouse/browser-control connection; catalog search
+returned no matching local Computer Use integration (TinyFish is a separate
+cloud browser, not local PC control). No plugin was installed or connection
+claimed. Do not promise a desktop connection automatically reaches this running
+CLI chat. Continue in the desktop project with CLOUD_CAPTURE_HANDOFF.md and
+verify the actual tools/access there before claiming control or recording.
+
+2026-11-04 user-run recorder timed out before any account or capture work:
+the user supplied Local bootstrap transaction safety checks timed out and the
+returned PowerShell prompt. The latest owned local test folder is
+OWNED-TEST-x96bk1i8 (created around 00:26 local). No private account files,
+ROLE-SETUP or FULL-WALKTHROUGH folder appeared; the code stops before credentials
+or SSH when this check fails. Recording did not start. The sandbox cannot inspect
+that user-owned test directory or CIM process metadata; no permissions were
+changed and no PostgreSQL process was stopped by this agent.
+
+Corrected Windows daemon-launch handling in test_azure_capture_accounts.py:
+initdb/pg_ctl now receive DEVNULL input and regular log files for output, so
+subprocess.run waits for the launcher rather than inherited server pipe handles.
+Cleanup is registered before attempting server start, including failed-start
+cases. Added a narrowly scoped recovery for the exact interrupted fixture above;
+the user-run retry verifies the data path, PID, executable, command-line -D path
+and process creation time before a graceful pg_ctl stop. It never selects an
+arbitrary PostgreSQL process/listening port and does not delete data directories.
+That recovery has not run yet because only normal user PowerShell can inspect
+the user-owned process/directory here.
+
+The operator now forwards only fixed CAPTURE_CHECK progress lines during the
+local gate, making startup activity visible before browser recording. Four
+boundary/regression checks pass, including a real background-child test proving
+the launcher returns without waiting for the child's inherited output handles,
+and rejection of unrelated/reused process identities. Node syntax passes. Full
+native SQL lifecycle execution still needs the user-side retry; do not mark it
+passed based on these process tests. Direct mouse/desktop control remains absent
+from this session; the dedicated Chrome runner is the available automation path.
+
+2026-11-04 user explicitly reaffirmed account creation and full workflow capture:
+the user wants screenshots and screen video for every user type, showing the
+whole V1 app and adding genuine media to both presentations. Prepared a single
+Windows launch: node scripts/sahha-cloud-walkthrough.mjs record. It includes
+the existing guarded account/clinic setup, then drives visible fresh Chrome
+contexts for the five active V1 roles; no personal Windows/browser session is
+adopted. Tool discovery still shows no connected PC/browser control connector.
+Added Desktop/Start-Sahha-Recording.cmd as a one-click launcher for that exact
+command, with the final console output left visible; it has not been launched.
+The CLI's known network restriction remains in force, so the user must launch
+the runner in normal PowerShell. No agent network retry/override was attempted.
+
+Added cloud/recorder.mjs, workflows.mjs and assemble.mjs plus the main runner.
+The eight chapters cover organisation/staff administration, availability,
+patient duplicate checking/registration, booking/confirmation/check-in,
+structured consultation/finalisation, private upload and actual scan state,
+doctor messaging, explicit selected consent/scope/acceptance, revocation and
+actual denied reads, and linked patient profile/search/booking/notifications.
+Requests use the deployed Gateway; recorded forms/actions use the real app.
+There are no mocked API responses, public file links, scanner bypasses or
+invented delivery claims. Existing finalised records/grants are not reset.
+
+The runner checkpoints screenshots/MP4s and observed results per action. Its
+private recovery journal retains hashes/timestamps and can reuse verified prior
+chapters after partial failure, without replaying irreversible clinical steps.
+It produces five role videos, eight case videos, full footage and EN/FR silent
+120-second captioned edits using the established presentation budget. Failed
+cases remain failed/partial; a stored pending-scan file is explicitly recorded
+as a limitation, not an authorised download or malware-scanning success.
+
+Added add_cloud_capture_to_presentations.py: after eight recorded chapters it
+creates new EN/FR copies from the compatible decks, replaces slides 13/14 with
+real screenshots/bundled video links, adds eight hidden evidence slides, and
+keeps the original decks/main talk timing. A ZIP includes relative video links,
+actual role/case/full/edited videos, source segments, screenshots and receipts,
+excluding all passwords/cookies/keys/private journals. Source namespaces are
+preserved to avoid the previous PowerPoint repair risk. Microsoft primary
+PackagePart.CreateRelationship documentation confirms external relative links
+resolve against the package location; native PowerPoint playback is still a
+separate unverified local check.
+
+Validation: Node/Python syntax passed; the actual local recorder self-check
+captured a real inline button click, produced decoded 1080p H.264, and joined
+clips successfully (NOT-SAHHA-XtVvx3). A real FFmpeg test passed French caption
+and two-second timing adjustment. Two ignored 34-slide fixture decks passed
+ZIP/XML/internal relationship checks (NOT-SAHHA-39slpy6s). These clearly labelled
+mechanism fixtures are not cloud screenshots/workflow acceptance. Native Auth
+transaction tests still gate the user's run outside the sandbox. No cloud
+account, authenticated capture or final presentation export has run yet; only
+the prior public login capture and twelve-service state receipt are verified.
+Updated the capture manifest/handoff with the full launch and expected outputs.
+
+2026-11-03 active cloud release/services and empty account state verified:
+read infrastructure/.state/cloud-media/state-checks/READ-ONLY-facsCG/cloud-state.json
+from the user's successful command. It records b2-2455b5189399 as the active
+root-owned release link, and all twelve application units active/running/enabled
+at 2026-11-03T22:30:03.827Z. Auth contains zero accounts, zero active platform
+admins and zero synthetic accounts; the PLATFORM_ADMIN definition is present.
+No data was changed. Indexed the actual receipt/hash in the presentation
+manifest and marked HTTPS origin/deployed release operations evidence verified;
+authenticated use-case/recording completion is still pending.
+
+Prepared scripts/sahha-cloud-demo.mjs plus cloud/operator.mjs,
+cloud/HashCloudPasswords.java and azure_capture_accounts.py. The one user-run
+prepare command first runs a disposable local PostgreSQL 18 transaction suite,
+then creates/retains exactly eight synthetic Auth identities with random local
+BCrypt-12 passwords and only one platform assignment. Plaintext passwords stay
+in an ignored Windows-ACL-protected private file; SSH receives validated hashes
+only. The named-VM operator rechecks the exact release and twelve active units,
+runs the Auth-owned transaction with ROLLBACK first, then commits the same checked
+work. Existing account/hash/status differences stop rather than reset. Eight
+account bootstrap events and one platform event have metadata-only outbox intent.
+No source credentials, signing keys, binaries, service definitions or lifecycle
+settings are changed; no account/clinic has actually been created yet.
+
+The prepared browser flow signs in through the real unrecorded login form,
+provisions two synthetic clinics and intended administrators/departments/staff
+invitations/profiles through Gateway APIs, checks role/context denials and
+captures seven initial role-home PNGs spanning all five V1 role types. It keeps
+separate contexts, never saves cookies/password-entry recordings, and leaves
+all eight action/result video chapters pending. Auth fixture activation is not
+proof of registration email delivery; SMTP is still unprovisioned.
+
+Validation: Node/Python syntax, two Python identity/wrong-host boundary tests,
+Node fixed-origin/path/credential checks and eight actual BCrypt-12 encode/check
+operations passed. The real PostgreSQL lifecycle fixture could not initialise
+inside this Windows sandbox (restricted-token 87/3 and parent-directory access);
+no lifecycle assertions ran, and that check is not marked passed. The command
+requires the user-side fixture to pass in ordinary PowerShell before contacting
+the VM, then also requires the VM rollback preflight. No network-policy override,
+remote execution or permission change was attempted by the agent. Updated the
+capture handoff and empty credential template; execution remains with the user.
+
+2026-11-03 user-run public login capture verified:
+the user returned PUBLIC_LOGIN_ONLY_CAPTURED with the output folder
+Desktop/Sahha-Presentations/Requirements-Revision/Cloud-Evidence/PUBLIC-LOGIN-pVjdUs.
+Read its actual receipt and visually reviewed the genuine 1920x1080 login PNG.
+The receipt confirms Auth CSRF HTTP 200, anonymous protected API HTTP 401 and
+a four-second/100-frame/25-fps MP4 with successful decoding. Recorded hashes,
+capture time and genuine media paths in the presentation manifest. This is one
+public login screenshot/preview; authenticated role/use-case media remain zero.
+The active release is still unverified. No private credentials were present in
+the prepared cloud-media/private directory; no cloud account counts are known.
+
+Added scripts/azure_capture_state.py and scripts/sahha-cloud-state.mjs for a
+user-launched read-only SSH check using the existing key and verified host entry.
+The fixed named-VM inspector reads the root-owned current release symlink,
+twelve service states and Auth aggregate counts only. Its PostgreSQL query runs
+as postgres in a read-only transaction with a statement timeout. No account,
+credential, service or data mutation is performed, and no identities/passwords
+are printed. Receipt output is confined to ignored cloud-media/state-checks.
+No installer/upload or permission-policy change is needed. Node/Python syntax
+checks passed; invoking the inspector locally correctly refused the wrong host
+before accessing the VM. Remote execution/results remain pending with the user;
+the agent did not retry denied network access. Updated the capture handoff.
+
+2026-11-03 user confirmed Codex CLI; prepared a local capture route:
+the prior desktop Computer Use setup instructions do not apply to this CLI
+interface. Official OpenAI Browser documentation was searched/fetched and
+confirms the built-in Browser belongs to the desktop experience. Playwright
+scripts remain available here; the actual browser launch was already verified,
+with network access to Sahha blocked only in the agent session's attempted visit.
+Do not change sandbox/permission policies or claim direct Windows desktop control.
+
+Added scripts/sahha-cloud-capture.mjs plus Start-SahhaCapture.ps1. The public
+check uses a fresh Chrome context, no credentials/personal profile, validates
+empty login fields and actual API status 200/401, then captures a real PNG and
+four-second 1080p/25-fps silent H.264 MP4. It uses installed FFmpeg and real CDP
+browser frames, with bounded encoder/decode checks and a receipt. It deliberately
+does not authenticate, seed data or implement/claim the full role walkthrough.
+
+Validation: Node/PowerShell syntax checks passed. The final native local-only
+self-check produced a PNG and 100-frame MP4, passed decode and returned
+LOCAL_RECORDER_VERIFIED. The NOT-SAHHA self-check assets are clearly labelled and
+remain in ignored infrastructure/.state; none are cloud application evidence.
+The real public check must be launched by the user in their normal PowerShell
+context and its result inspected. No repeated network attempt or policy changes
+were made by this session. Cloud accounts/count outputs and all actual use-case
+media remain pending. Updated capture handoff and access metadata accordingly.
+
+2026-11-03 user requested direct PC control and complete presentation capture:
+the user explicitly wants a full walkthrough for every user type, necessary
+screenshots and videos. This expands the immediate work from guided commands to
+browser-operated acceptance/capture while retaining the five active V1 roles and
+synthetic-only scope. Read the existing eight-use-case capture manifest and
+ten-minute/two-minute English/French presentation brief; preserve that structure.
+
+Inspected actual session tools: no Computer Use/browser-control connector is
+connected. Local Chrome/Edge, playwright-core and FFmpeg are installed. A fresh
+Playwright Chrome launched successfully, but /login navigation returned
+ERR_NETWORK_ACCESS_DENIED. This agent-session restriction does not contradict
+the user's successful browser visit. No live application image/video was captured.
+The ignored access receipt is infrastructure/.state/cloud-media/access-check/result.json.
+
+Applied OpenAI Docs and plugin-management guidance. Official desktop Computer
+Use/browser setup was searched and fetched; catalog searches returned no matching
+local Computer Use connector. Did not install an unrelated plugin or change any
+permission policy. User enablement/connection is required before claiming direct
+desktop access. Do not retry navigation through alternate hosts/proxies or weaken
+the session restrictions. Actual browser access must be verified after connection.
+
+Asked the user asynchronously whether cloud demo logins exist; request only a
+private local credentials-file path if saved. No response yet. Previous public
+API/count command outputs are still absent, and SMTP remains unprovisioned.
+Prepared CLOUD_CAPTURE_HANDOFF.md plus an empty credential-format example, and
+updated capture access metadata while leaving all actual chapters/edits pending.
+No account/data/config mutation, email, authenticated workflow or recording has
+occurred. Continue independent capture preparation; wait for connection/account
+information before authenticated steps. No new tests required for these docs.
+
+2026-11-03 public frontend opening confirmed by the user:
+after being given the public HTTPS Sahha URL, the user explicitly says yes it
+opens correctly. Record browser-visible frontend success together with the
+earlier passing-retry report. The exact skipped task name and final release-active
+PASS text have not been supplied; do not fabricate full service/role acceptance.
+The login page can now be captured as an initial real cloud screenshot; no
+authenticated use-case screenshot/video is yet verified.
+
+Reviewed Auth migrations/account registration and the existing synthetic tooling.
+Auth owns public.user_account, public.platform_role and public.user_platform_role
+in sahha_auth; migrations seed the PLATFORM_ADMIN role definition, not an admin
+account. Existing synthetic-demo scripts target their isolated Windows cluster
+and cookie namespace, so they must not be run unchanged against the live VM.
+Auth mail defaults disabled and cloud SMTP has not been provisioned.
+
+Prepared a read-only three-command handoff: Windows public CSRF API should return
+200, unauthenticated organisation-membership API should return 401, and Ubuntu
+local PostgreSQL aggregate counts show existing users/active platform admins.
+No cookies/tokens, credentials or account identities are printed; no data or
+application configuration changes. Counts/probe results and cloud bootstrap/login
+remain pending. Use them to select a non-destructive bootstrap path, preserve
+existing accounts and then record real role workflows with synthetic data.
+
+2026-11-03 retry reported passing, with one unnamed skipped step:
+the user says it passed and supplies Condition was not met / succeeded() /
+Skipping step due to condition evaluation, without the step name or final
+activation PASS. Re-read YAML: deployment intentionally sets checkout: none and
+download: none, then explicitly downloads the current sahha-release artifact.
+Checkout skipping is expected; skipping the actual activation task is not a
+successful application deployment. Request the skipped name and verify that
+Verify, stage and activate the tested release completed with release-active PASS.
+A web-tool fetch of the HTTPS homepage was inaccessible through that tool; this
+does not establish a public outage. User browser verification is still needed.
+
+2026-11-03 first VM activation reached verified snapshot and recovered a reset error:
+the user supplied Screenshot 2026-11-03 215307.png. Run/buildId 2 retains the
+green hosted build (9m 26s); deployment job ran 59s and activation task 38s.
+The log verifies the root-owned immutable snapshot b2-2455b5189399, previous
+release none, and first-activation recovery: application services stopped and
+current pointer removed. The exact failure is Managed application failure reset
+failed (exit 1), followed by pipeline exit 1. Thus pool authorization and VM job
+execution now work; this is no longer the earlier Azure permission gate.
+
+The failure occurs before the helper's first service start call. Its old
+unconditional systemctl reset-failed for all twelve units is incorrect for
+unloaded stopped/never-started services. Systemd v255 source confirms
+ResetFailedUnit does not load a unit and returns NoSuchUnit if absent. This
+explains a likely cause consistent with the observed phase/exit; raw native
+stderr was suppressed, so no specific unit/NoSuchUnit string was observed.
+
+Corrected azure_release.py to list loaded failed services, intersect with the
+fixed Sahha unit allowlist, and call reset-failed only when that subset is
+nonempty. No-argument global reset and unrelated-unit resets are never used;
+real inventory/reset errors still stop activation. Existing readiness/recovery,
+definition pins and agent sudo policy are unchanged.
+
+The installer can atomically upgrade only the exact reviewed installed prior
+helper SHA-256 476d87ac31e3e8989ee4d9b6753e2da20ed458dd5859ef55d87640c74891b4af
+to the new source. Unknown helper/policy contents remain rejected. Full sudo
+and native file-boundary probes precede replacement; failed readback restores
+the prior bytes. The agent cannot install/upgrade its privilege boundary.
+
+Validation: 39 release tests pass, one Linux-root file probe remains skipped
+locally (it runs during actual installation). Added first-start unloaded-unit,
+managed-only/non-global reset, real-error propagation, exact prior-version
+upgrade/retention, readback rollback and concurrent-change checks. The upgrade
+pin matches a preserved ignored copy of the actual prior source. Native upgrade
+and successful service startup remain pending.
+
+Next handoff: upload only azure_release.py from Windows, sudo python3 -I install
+it in Ubuntu, then Rerun stage/Rerun failed jobs for only Activate tested release
+on Sahha demo in existing buildId 2. This reuses that run's tested artifact and
+verified snapshot; no application/YAML change or full rebuild is required.
+
+2026-11-03 first deployment run reached the agent-pool permission gate:
+inspected the user-supplied Screenshot 2026-11-03 214711.png. Azure URL identifies
+buildId=2; breadcrumb shows faresjebal.sahha_backend / sahha-20261103.2.
+Test and build frontend and backend is green; its Native Java 21/React job shows
+9m 26s. Activate tested release on Sahha demo and its deployment job are waiting.
+The checks panel requests permission for the Environment-generated agent pool
+environment-1-02573ce2-07b6-490e-abd3-c2b25927168b. The explicit Permit access
+dialog says authorization applies to waiting/future runs of this pipeline.
+
+This identifies the earlier generic permission-denied report as a pending Azure
+resource authorization. The later task log above now proves the job passed this
+gate and ran on the VM. Application readiness remains unverified; first
+promotion was undone after the reset failure. Keep the successful helper
+installation and green hosted build checkpoint.
+
+2026-11-03 native Gateway/release-boundary installation verified:
+the user supplied azure_systemd.py install output: twelve definitions passed
+systemd-analyze verify and all twelve installed/retained. The subsequent
+azure_release.py install returned PASS for native directory-FD copy/checksum and
+symlink/hard-link rejection, isolated root-owned helper/exact-argument sudo
+policy, and twelve loaded unit/settings definitions plus shared origin/HTTPS
+matching reviewed policy. This proves the Gateway upgrade and release boundary
+installation on the named VM. Retain both completed installations; do not rerun.
+No application was enabled/started and no release copied/promoted by these steps.
+
+The pipeline source was re-read: deployToDemo remains false by default; selecting
+true in Run pipeline includes DeployDemo only for a manual run on the allowed
+main or feature/organisation-service refs. Hosted tests/build remain required
+before current-run artifact download/staging and the fixed sudo activation call.
+No YAML/application changes are needed for this first activation handoff.
+
+Next browser batch: existing sahha-demo Environment Resources must show
+sahha-demo-vm Online; Environment Security Pipeline permissions restricted to the
+existing Sahha pipeline; Approvals and checks Branch control allows only
+refs/heads/feature/organisation-service,refs/heads/main. Branch-protection
+requirement is left unchecked for this explicitly selected demo branch; no
+claim of protected GitHub branches is made. Existing unrelated checks remain.
+Then Run pipeline (runs page, not editor), select feature/organisation-service,
+check Activate this tested release on the prepared demo VM and Run. Observe both
+test/build and activation stages, or capture the first error/authorization prompt.
+Microsoft primary docs for Environment permissions, branch control and runtime
+parameters reviewed. The later screenshot above now verifies the queued run,
+green build and pending agent-pool grant; exact branch-check values and VM
+connection/job state are not shown there. SMTP, live role/use-case acceptance
+and restart/rollback remain.
+
+2026-11-03 public HTTPS and renewal reload hook verified:
+the user supplied both azure_https.py PASS lines: certificate/key configuration
+validated, HTTPS site installed/retained, Nginx reloaded, targeted root-owned
+renewal hook installed/retained and certbot.timer enabled/started. The Windows
+curl.exe HTTPS challenge probe returned literal sahha-acme-ready with normal CA
+and hostname verification. Keep this completed checkpoint; no repeat issuance,
+HTTP bootstrap or agent restart is needed. The application remains unactivated.
+
+Prepared scripts/azure_release.py as a standalone /usr/bin/python3 -I entry
+point for /usr/local/sbin/sahha-release. Its installer validates the exact 24
+reviewed systemd unit/platform definitions, loaded fragments/no drop-ins, shared
+origin, HTTPS-site hash, protected runtime metadata and narrow sudo syntax.
+It runs native Linux directory-FD copy/checksum/symlink/hard-link rejection probes
+before granting sahha-deploy only an anchored activate-plus-release-ID command.
+Installation/check never enable/start application services or promote releases.
+
+Activation validates schema/provenance/path/size/hash and complete payloads,
+walks untrusted staging through held no-follow directory FDs, rejects special
+files/hard-links and copies bounded streams into a root-owned versioned release.
+Stored IDs are immutable; differing staged manifests conflict. Only managed
+application units may stop/start/enable. Discovery, Config, domains and Gateway
+have ordered bounded readiness gates, then native-v1 configuration, 11 Eureka
+registrations, public-only RSA JWKS, TLS-served exact frontend bytes and anonymous
+API 401 checks. Failure attempts previous code/pointer/boot-policy recovery or
+first-activation stop/unpublish. It never reverses database migrations or data.
+
+Updated azure_systemd.py only for the exact known Gateway settings transition:
+server.forward-headers-strategy=native. Check previews it; install atomically
+upgrades only the byte-identical legacy Gateway properties and daemon-reloads;
+other custom content is preserved/rejected. Unit bytes and runtime secrets stay
+unchanged. A real packaged-class/JVM/loopback Netty test caught that framework
+forwarding produces an unresolved address, which the existing Gateway filter
+maps to unavailable. Native Netty resolves the numeric address correctly; the
+existing packaged Gateway preserves the sanitised external IP and removes forged
+client-IP/forwarded headers. No application-code rebuild is needed for this fix.
+
+Local validation: 22 systemd tests pass; 33 release tests pass with one native
+Linux-root probe skipped on Windows; one real Java/Netty forwarding check passes.
+WSL enumeration was access-denied in the sandbox and not escalated. The skipped
+Linux primitives are exercised by the VM installer before sudo rights are added.
+The native installation outputs recorded above now verify the previously skipped
+Linux probes and both installations. Activation, SMTP, live workflows and
+reboot/rollback evidence remain pending; continue with Environment access and
+the manual deployment run.
+
+2026-11-03 certificate issuance, SAN/dates and renewal simulation verified:
+Certbot reported account registered and Successfully received certificate at
+/etc/letsencrypt/live/sahha-demo-fares.spaincentral.cloudapp.azure.com/fullchain.pem,
+with private key retained at its managed privkey.pem path. Public OpenSSL output
+shows the exact CN/SAN, issuer Let's Encrypt YE2, notBefore 2026-11-03 02:11:19 GMT
+and notAfter 2027-02-01 02:11:18 GMT. Targeted renewal --dry-run reports all
+simulated renewals succeeded. Keep these checkpoints; no further production
+issuance or repeat dry run is needed for the unchanged configuration.
+
+Prepared scripts/azure_https.py, using the unchanged reviewed azure_http.py
+companion pinned to ffe0b465e084c85c8b84a84427eb78436d5429fcfa4862ea6dd37a1c6dd1dbe1.
+It checks root/named host, active baseline Nginx, root-owned certificate lineage
+confined to the hostname archive, private-key file mode, expiry and hostname.
+It accepts only the recognised HTTP/TLS managed-site contents, preserves the
+existing hash-bucket variant, and atomically enables TLS 1.2/1.3, fixed-host HTTP
+redirect, both ACME paths, release frontend root, private Gateway/API/WebSocket
+proxying and closed internal diagnostic paths. Forwarded headers are overwritten
+at Nginx; access logs are off and responses no-store. The future release path
+can be absent: SPA fallback returns 503 rather than looping until activation.
+
+The root-owned targeted renewal hook validates Nginx before reload and is used
+for initial activation, so it is exercised on the VM before relying on renewals.
+The helper enables/starts certbot.timer. Unknown site/hook contents are preserved;
+failure restores the previous recognised site and removes only a newly created
+hook, with a distinct message if rollback reload itself fails.
+
+Twelve local fixture checks pass, covering configuration/WS edge, create/retain,
+site/hook conflicts, certificate/archive/hostname rejection, syntax/timer/rollback
+failures, byte-preserving conflict handling and targeted hook behavior. Native
+commands/Unix metadata were mocked during preparation; the later VM installer and
+public TLS outputs recorded above now verify this checkpoint.
+
+Before application activation, install Gateway's tested native proxy setting so
+its rate-limit client IP is the sanitised external address rather than loopback.
+Nginx's and Gateway's settings and the privileged helper/sudo policy are now
+verified by the latest native installation outputs. Service readiness/rollback,
+SMTP, final role journeys and observed broader SSH rule remain open.
+
+2026-11-03 user confirmed public-web handoff correct:
+after the exact NSG rule/curl instructions, the user replied correct. Record
+user confirmation of the expected public sahha-acme-ready response; the literal
+curl output, saved NSG row and UFW status were not supplied. This confirms the
+reported public HTTP checkpoint, not HTTPS serving, certificate issuance or a
+full firewall audit. Do not repeat local/public probes as separate prerequisites.
+
+Prepared the next three Ubuntu commands: Certbot certonly --webroot at
+/var/www/sahha-acme for the exact hostname/cert-name, using the explicitly
+provided mohamedfares.jebali@esprit.tn, noninteractive terms acceptance, no EFF
+email sharing and keep-until-expiring; OpenSSL display of public subject,
+issuer/dates/SAN only; targeted certbot renew --dry-run with random renewal sleep
+disabled. Current Certbot primary docs reviewed. Keep/targeting avoids needless
+production replacements; dry-run uses the staging service rather than replacing
+the live certificate. Stop on the first failure and inspect before retrying.
+
+Certificate issuance/public metadata/renewal results remain unverified. The
+current managed Nginx site still serves HTTP challenges and returns 503 for other
+HTTP paths; HTTPS site/proxy/frontend configuration and renewal reload hook must
+follow certificate success. No application release or root activation helper is
+installed by this certificate handoff.
+
+2026-11-03 Azure Network settings screenshot inspected:
+the shown sahha-demo-vm-nsg is attached to NIC sahha-demo-vm514 (0 subnets,
+1 NIC); public IP remains 158.158.50.10 and private IP is 172.16.0.4. Five
+inbound entries are shown: priority 300 Allow-SSH-MyIP on TCP 22 from
+197.17.106.4, priority 1000 default-allow-ssh on TCP 22 from Any, and the three
+standard 65000/65001/65500 VNet/load-balancer/default-deny entries. No explicit
+public TCP 80/443 allow is shown; priority 310 is unused in this view.
+
+Guide Create port rule > Inbound port rule on this existing NSG and the previously
+specified exact 80,443/TCP/Any web rule, then test the actual public probe from
+local Windows. No NSG modification or public response is yet confirmed. Also
+retain the observed broader SSH rule as a real later hardening item: it means
+the specific-IP rule alone does not restrict SSH. Before removing the broader
+rule, verify the current SSH source still matches the retained specific allow
+to preserve access. Do not change SSH while creating the independent web rule.
+
+2026-11-03 user confirmed the updated HTTP/probe batch correct:
+the user replied correct next to the upload/setup/local-curl handoff. Record
+user confirmation of the expected successful local bootstrap/probe checkpoint,
+without inventing the native hash diagnostic or its exact output. Keep CI,
+origin and HTTP setup; do not repeat them as separate gates.
+
+An attempted web-tool fetch of the HTTP probe was rewritten to HTTPS and was
+inaccessible via that tool. A sandbox curl.exe to the HTTP hostname failed to
+connect after roughly 62 ms. These show only this agent/tool path, not proof of
+an Azure deny rule or universal public outage. Actual public reachability is
+still unverified. Do not infer an NSG change from these failures alone.
+
+Prepared the next handoff: in Azure VM Networking > Network settings inspect
+inbound rules; if no equivalent public TCP 80/443 allow exists, add one fixed
+web rule, Source Any, source ports *, Destination Any, Service Custom,
+destination ports 80,443, Protocol TCP, Action Allow, unused priority 310
+(or next suitable unused value) and name Allow-Sahha-Web. Inspect existing rules
+to avoid duplicates/conflicting higher-priority denies. No external rule has
+been changed by the agent. Read sudo ufw status without enabling/resetting UFW,
+then request the fixed HTTP probe from local Windows PowerShell outside SSH.
+Review results before certificate issuance; SSH/internal bindings are retained.
+
+2026-11-03 staged Nginx test failed before reload:
+the user returned STOP: Staged Nginx configuration test failed; raw diagnostics
+suppressed. The old message hides the native cause. Reaching this stage implies
+the helper's binary/active-service/existing-configuration/path preflight passed;
+it does not establish successful staged configuration, reload or HTTP access.
+The helper attempts rollback of only its newly created site on this failure.
+Do not reinstall packages, redo origin/CI or request a certificate yet.
+
+Reviewed Nginx hash sizing docs/source. The 48-character public hostname can
+exceed a 64-byte hash bucket's per-entry space on a 64-bit build, making this a
+plausible cause, not a confirmed VM diagnosis. Updated the helper to classify
+native failures with fixed public labels, exit code and managed-site line only;
+raw stderr/config values are not relayed. On Nginx's exact could not build
+server_names_hash/server_names_hash_bucket_size error, and only that error, it
+atomically retries its recognised managed site with bucket size 128 in HTTP
+context. Other errors stop with the selected category. Existing unrelated
+configuration remains untouched; a failed retry removes a new site or restores
+the prior recognised managed bytes. A repeated success retains one directive.
+
+All 13 local fixture checks pass, adding precise hash-error classification,
+redaction of a private sentinel, unrelated-error distinction, successful hash
+retry/idempotence, new-site rollback and pre-existing managed-file restoration.
+Native Nginx is not available locally; the real cause/fix remains unverified
+until upload/retry/curl. The existing three-command handoff remains valid with
+the updated helper. Certificate account email and completed CI/origin remain.
+
+2026-11-03 user advanced after the package handoff; HTTP setup prepared:
+the user said okey next without pasting package/service outputs. Treat this as
+an acknowledgement to proceed, not independent proof of package/timer state.
+The new scripts/azure_http.py preflight checks the actual native binaries,
+active Nginx, standard Ubuntu conf.d include and managed root-owned paths before
+writing. It accepts only root on the named Linux VM and no CLI path arguments.
+
+The helper prepares root-owned ACME directories/probe under /var/www/sahha-acme
+and the fixed /etc/nginx/conf.d/sahha-demo.conf. Only challenge files are served
+for the known hostname on HTTP; other application paths return 503. It creates
+managed files atomically without overwriting conflicts, tests the whole Nginx
+configuration before reload, rejects conflicting-server-name warnings, and
+removes only its own new site on validation/reload failure. Existing package
+sites and service/credential settings are retained. HTTPS/app activation and
+Azure network rules are not changed by this helper.
+
+Eight new local fixture checks passed: minimal HTTP policy, create/retain,
+site/probe conflict refusal, failed syntax/reload retention/rollback, atomic
+no-overwrite writing and early host guard. Native Nginx and Unix owner/mode
+checks were mocked locally; actual nginx -t/reload/loopback probe remain VM gates.
+Prepared upload, guarded setup and fixed Host/loopback curl as the next three
+commands. No HTTP reachability or certificate issuance is yet verified.
+
+The user explicitly chose to provide a certificate account email and supplied
+mohamedfares.jebali@esprit.tn. Use that exact address for the HTTPS certificate
+account when issuing after HTTP reachability is verified; do not ask again.
+No account registration/certificate request or external message has been sent.
+
+2026-11-03 first hosted build and public-origin installation verified:
+the user's screenshot shows the Test and build stage green, one completed job,
+duration 10m44s, 99.9% tests passed, and one artifact. The Native Java 21 and React
+job is green. This verifies successful hosted CI and one published artifact;
+exact test pass/skip counts and the artifact contents were not shown, so do not
+claim 100% of tests executed/passed or a live deployed application. Keep this
+completed CI checkpoint and do not rerun the successful stage without a change.
+
+The Ubuntu installer returned PASS: public-origin settings created; root:root
+600, with the reviewed HTTPS origin/issuer/audience/private-JWKS/cookie aliases
+validated and no application started/restarted. This completes shared-origin
+installation/readback. Proxy inventory returned nginx MISSING, certbot MISSING,
+and /etc/nginx/sites-enabled absent. The agent status pasted alongside this is
+the same earlier 01:01:53 UTC, 8 ms startup snapshot, not a new sustained-health
+or portal Online observation; do not restart it again as a prerequisite.
+
+Prepared the next three Ubuntu commands: apt-get update; noninteractive native
+APT install of nginx, certbot and python3-certbot-nginx; systemctl show for
+nginx.service and certbot.timer with Id/ActiveState/SubState/UnitFileState only.
+Current official Ubuntu package/docs reviewed. No certificate request, external
+network-rule opening, proxy site, application promotion/start or SMTP setup is
+performed by this package handoff. Nginx may start its package-default site;
+review service metadata before configuring the specific hostname and ACME path.
+Package installation and certbot timer activation on this VM are not yet verified.
+
+2026-11-03 first Azure pipeline run created (screenshot):
+run sahha-20261103.1, Set up CI with Azure Pipelines, repository
+faresjebal/sahha_backend, branch feature/organisation-service, commit 2455b518,
+reason Individual CI by faresjebal. Its Build/native Java 21 and React job is
+Not started with the blue queued icon, at a screenshot age of roughly 2 seconds.
+Zero published artifacts and no test result at this point are not failure
+evidence. This verifies creation/accepted run graph, not checkout, hosted agent
+allocation, test/build success, artifact publication or VM deployment. Do not
+cancel/recreate the queued run just for its initial waiting state.
+
+Prepared scripts/azure_origin.py to finish the already planned shared-origin
+input while CI runs. It permits Linux/root/sahha-demo-vm only, pins the existing
+runtime companion and exact non-secret public-origin source SHA-256, validates
+root-only parent directories, reuses the reviewed atomic no-overwrite writer
+and checks protected readback. Existing matching files are retained; conflicts,
+wrong modes/ownership and source changes stop without replacement. It reads no
+database/Kafka/Redis/S3/signing credentials and starts no process. The runtime
+companion was not changed (its installed pin remains valid).
+
+Local checks confirm both pins and Windows refusal before installation. In a
+confined removed fixture with Unix host/metadata checks mocked, exercised
+check-only/no-write, atomic creation/readback, repeat retention and conflict
+preservation. These prove helper logic, not VM file ownership or host success.
+The three-command handoff uploads the new helper plus existing public-origin
+file from local PowerShell, runs install in Ubuntu, then inventories nginx,
+certbot and enabled-site names without reading private configuration. No new
+VM installation/readback or HTTPS setup result has yet been supplied.
+
+Remaining deployment work includes the privileged release helper/narrow sudo
+policy, HTTP/TLS proxy and network publication, VM resource Online/permissions,
+actual artifact promotion/readiness/restart/rollback and synthetic role journeys.
+Auth mail is disabled by default and SMTP settings are not yet provisioned on
+the VM; enable and verify the existing provider integration before claiming
+deployed email/registration/invitation use cases. First hosted test/build remains
+pending; no application release or final deployment success is claimed.
+
+2026-11-03 starter YAML reached; native frontend/backend pipeline prepared:
+the user supplied the Azure Pipelines starter editor content, whose trigger is
+feature/organisation-service, matching the local branch. Local origin is the
+selected sahha_backend repository and local HEAD tracks frontend. Prepared root
+azure-pipelines.yml, self-contained for the browser editor: all four Python
+programs are inline, so no new untracked helper is required by the first run.
+The YAML file has not yet been committed remotely or run in Azure. Set-Clipboard
+and an exact text readback confirmed the full YAML is on the Windows clipboard
+for the user's browser-editor paste; no credential was read or printed.
+
+CI uses Microsoft-hosted ubuntu-24.04, Java 21, Node 24 LTS and dependency caches.
+It installs native PostgreSQL 16/Redis on the disposable hosted runner, creates
+its own non-superuser service database owners at port 15432 (Auth's dedicated
+sahha_auth_test and isolated domain schemas), Redis at 16379, and a private
+generated .env.database.local. Host guards explicitly refuse sahha-demo-vm.
+Native tooling tests, full Maven clean verify without skipped tests, React tests
+with JUnit output and production build precede an allowlisted release artifact.
+CI cleanup stops only its owned test cluster/Redis and removes its generated
+connection file. No VM credentials are used in hosted CI.
+
+The release has backend/<module>.jar for all twelve apps, frontend production
+assets and a sahha-release-v1 SHA-256/size/provenance manifest. React uses the
+same-origin /api/v1 and explicit false auth/domain mock flags. PR validation stays
+hosted and does not publish a deployable artifact. Triggers retain the selected
+feature branch plus main. Local connection to GitHub through git ls-remote was
+blocked at TCP connect, so remote branch freshness remains unverified.
+
+The optional deployToDemo parameter defaults false; its VM stage is absent on
+the first run. When enabled later it is manual-only, limited to the two explicit
+branches, uses the exact sahha-demo/sahha-demo-vm Environment VM, no checkout,
+and only the current run's release artifact. It checks hashes, complete contents,
+path/symlink constraints and run provenance before staging, then calls the fixed
+root-owned /usr/local/sbin/sahha-release activate <release-id> contract. That helper,
+its narrow sudo policy, public-origin installation and HTTPS/release readiness
+are still pending. Do not enable activation merely because CI passes. Resource
+pipeline/branch permissions must be restricted before first VM deployment.
+
+Validation: YAML loaded and four inline Python programs parse; 12 new packaging/
+artifact-verification checks ran (11 passed, Windows symlink creation unavailable
+for one skip). They cover altered bytes, missing/unlisted files, duplicates,
+traversal, hidden frontend files, invalid/provenance metadata, local bootstrap/
+cleanup refusal and exclusion of private source connection files. All native
+tooling checks completed (one optional infrastructure skip). The exact frontend
+JUnit command passed all 364 tests in 54 files; production typecheck/build passed.
+The exact packer and validator also accepted the twelve existing executable Boot
+JARs and newly built frontend: 26 payload files, 1095.0 MiB, using a synthetic
+build identity in a confined temporary fixture that was removed. Those JARs were
+the prior skip-tests build; this is packaging evidence, not a new backend test
+pass. Native hosted setup/full backend verification and Azure server-side YAML
+validation await the first pipeline run. No cloud release or app started.
+
+2026-11-03 parallel-job capacity screenshot verified:
+the user's Parallel jobs screen shows Private projects > Microsoft-hosted >
+Free tier, 1 parallel job up to 1800 minutes/month, currently 0/1800 consumed.
+Private-project Self-hosted shows one parallel job, one free, zero monthly
+purchases. This verifies the displayed hosted/self-hosted capacity; do not
+repeat the capacity check, request a grant or purchase jobs. It does not prove
+a successful pipeline execution or remote Environment VM Online state.
+
+Next browser handoff is project Pipelines > Pipelines > New/Create pipeline >
+GitHub, authorise only faresjebal/sahha_backend if app repository selection is
+requested, choose that repository, stop at Configure before Save and run.
+The agent is enabled/running at the earlier supplied snapshot; portal Online
+still has not been supplied. No GitHub app connection, YAML commit, build/test
+run, artifact promotion, application startup or HTTPS availability is claimed.
+
+2026-11-03 deployment-agent systemd startup supplied:
+the user's svc.sh start output shows the escaped vsts.agent unit installed,
+enabled and active (running) since 2026-11-03 01:01:53 UTC, MainPID 7530
+(runsvc.sh), with its Node child. The snapshot is only 8 ms after startup;
+this verifies initial service activation, not sustained listener health or a
+successful Azure connection. The intended service identity was supplied to the
+installation command, but User= was not independently read back in this output.
+
+The warning about non-absolute input comes from upstream svc.sh calling
+systemd-escape --path on its logical service name. Its escaped hyphens (\x2d)
+match the loaded unit. It did not prevent the shown startup. Do not reinstall,
+rename or edit the running vendor unit merely to remove this warning.
+The standalone BOM-aware metadata PASS still was not supplied; use the expected
+portal environment/resource Online view as the next connection checkpoint,
+without repeating credential-mode or agent-location checks.
+
+Prepared three browser steps: confirm sahha-demo > Resources > sahha-demo-vm
+Online; inspect organisation Pipelines > Parallel jobs for Microsoft-hosted
+capacity; connect GitHub through New pipeline, select only the existing
+faresjebal/sahha_backend repository in the GitHub app authorisation, and stop at
+Configure before creating a placeholder run. Local HEAD contains frontend and
+tracks its package/lock files; use that canonical root source. The frontend
+remote remains retained, and its separate contents/remote freshness were not
+inspected. No YAML, GitHub app connection, hosted entitlement or pipeline run
+exists in the supplied evidence. Full release/promotion/HTTPS work remains open.
+
+2026-11-03 deployment-account cwd and credential-file modes verified:
+the corrected pwd returned /var/lib/sahha-deploy/agent. chmod completed without
+output and readback confirms sahha-deploy:sahha-deploy 600 for .credentials,
+.agent and .credentials_rsaparams. The repeated original find failure is followed
+by a successful corrected batch, so this working-directory issue is resolved.
+Do not repeat location searches, chmod or permission readback as a new checkpoint.
+
+The BOM-aware registration result remains absent from supplied outputs. Prepared
+a three-command service handoff: rerun the corrected selected-field validator;
+only on PASS install via sudo env --chdir=<existing-agent> ./svc.sh install
+sahha-deploy; only on successful installation start via ./svc.sh start from the
+same directory. The explicit service user prevents using azureuser/root as the
+listener identity. Upstream Linux svc.sh template confirms install enables the
+unit and creates .service; start also displays status. Stop on any error or an
+already-existing unit; inspect rather than overwrite/uninstall/re-register.
+
+After start, verify the existing sahha-demo environment's sahha-demo-vm resource
+shows Online. No registration PASS, installed unit, listener startup/Online,
+pipeline run or application release is yet claimed. This remains deployment-only
+Environment VM use; Microsoft-hosted CI remains the build/test plan.
+
+2026-11-03 permission command hit an inherited-working-directory failure:
+the user ran sudo -H -u sahha-deploy find with the shell still in /home/azureuser.
+GNU find reported Failed to change directory and Failed to restore initial
+working directory: /home/azureuser: Permission denied. -H sets HOME but does not
+change the current directory. Do not change either account's home permissions.
+The output does not establish whether any selected file modes were changed;
+the chmod operation is idempotent and needs corrected execution plus readback.
+
+Corrected both agent-mode find commands to run through env
+--chdir=/var/lib/sahha-deploy/agent, then use find . with maxdepth one and the
+same regular .agent/.credentials* selection. Prepared a three-command recovery:
+show that working directory as sahha-deploy, apply mode 600, inspect modes.
+The user has not supplied the earlier BOM-aware reader's PASS/STOP output;
+registration target and connectivity remain unverified. No service is installed
+or started by this batch. No on-VM retry success is claimed.
+
+2026-11-03 registration files found; reader encoding bug reproduced locally:
+the user's stat confirms the intended agent directory is sahha-deploy owned 700,
+.agent and .credentials are sahha-deploy owned 664, and svc.sh is sahha-deploy
+owned 755. The bounded find returned only
+/var/lib/sahha-deploy/agent/.agent. Do not repeat that location search.
+The diagnostic reader still returned invalid JSON text. These results establish
+the files and their metadata, not the registration target or agent connectivity.
+
+Microsoft IOUtil.SaveObject explicitly writes with .NET Encoding.UTF8. A local
+synthetic reproduction confirmed Python json.loads of BOM-prefixed UTF-8 text
+fails with the previous reader; decoding with utf-8-sig accepts both BOM/plain
+JSON and still rejects malformed JSON. The .NET UTF8 preamble is EF-BB-BF.
+This identifies a reader defect and a plausible VM cause, not yet proof that the
+VM file has a BOM. Corrected both documented readers to accept utf-8-sig, added
+an explicit BOM indicator and preserved all environment/organisation checks.
+
+Prepared the next Ubuntu batch: BOM-aware registration validation, chmod 600 of
+only regular .agent/.credentials* files as sahha-deploy at agent-root depth one,
+then metadata-only permission readback. The existing directory 700 restricts
+traversal; mode 664 alone is not proof of credential exposure. Credential bytes
+remain unread/unprinted. No on-VM encoding fix, target validation, permission
+change, agent service installation/start or pipeline run has yet been verified.
+
+2026-11-03 agent metadata check returned STOP:
+the user supplied only STOP: registration metadata missing or unexpected; raw
+contents suppressed. The original check merged missing/unreadable/invalid JSON,
+wrong target/organisation and missing VM resource ID into one message. This does
+not establish a failed PAT, successful registration or its cause. The preceding
+interactive configuration result and subsequent file-mode output were not given.
+
+Prepared a read-only three-command diagnostic handoff: stat the known directory,
+.agent, .credentials and svc.sh; print only whitelisted .agent settings with
+missing/invalid/read-error cases distinguished; find .agent file locations under
+the two existing user homes at bounded depth to detect an alternate install.
+Credential contents and raw logs are excluded. Do not reconfigure/replace agents
+or install/start the service until this result is reviewed. No new VM result,
+registration fix, online agent, pipeline or application startup is claimed.
+
+2026-11-03 registration panel reached (user confirmation):
+the user now reports obtaining the registration script after Add resource >
+Virtual machines > Linux guidance. This confirms access to the registration
+panel, not completed VM registration or an online listener. Close the panel to
+finish creating the environment if still in the initial creation wizard.
+
+Prepared a three-command Ubuntu SSH handoff: configure the existing agent as
+sahha-deploy with explicit environment/project/organisation/name/work options;
+read only selected non-secret .agent fields and require an Environment VM
+resource ID; inspect ownership/modes without reading credential contents.
+Obtain only the value following --token privately from the generated script,
+then enter it at the agent's hidden interactive PAT prompt. Do not execute the
+generated download block, pass a token in command arguments or paste it here.
+
+Reviewed current Microsoft Linux/environment documentation and agent source:
+omitting --token causes a secret prompt; Linux configuration generates svc.sh
+without requiring --runasservice. Registration, metadata and credential modes
+have not been run/read back on the VM. Service install/start follows review of
+this batch. Hosted CI plus deployment-only Environment VM scope is retained;
+no application startup, release promotion or pipeline result is claimed.
+
+2026-11-03 actual Azure DevOps project URL supplied:
+the user provided https://dev.azure.com/sahha-demo-fares/sahha. Use organisation
+base https://dev.azure.com/sahha-demo-fares and project name sahha for subsequent
+registration; preserve the returned project-name case. Project visibility and
+permissions were not independently inspected. Hostname remains the verified
+sahha-demo-fares.spaincentral.cloudapp.azure.com; no further hostname lookup is
+needed as a separate checkpoint.
+
+Re-read the user-approved host-preparation decision: builds/tests use hosted CI;
+the VM agent is deployment-only, registered as an Environment VM resource, not
+an ordinary shared build pool. Preserve that scope. Existing agent 5.279.0 is
+already extracted/basic-startup verified at /var/lib/sahha-deploy/agent; do not
+download or run a second agent package. Next portal handoff: Pipelines >
+Environments > New environment, name sahha-demo, Resource Virtual machines,
+Next, Linux, then Close to create the environment without running the generated
+installer. It contains a short-lived PAT and must not be pasted into chat.
+Registration of the existing files under sahha-deploy and controlled service
+installation remain the following steps; no PAT was requested or provided here.
+
+Current Microsoft environment/Linux-agent/PAT/capacity documentation reviewed.
+Hosted parallel-job entitlement must be checked during CI setup; do not assume
+capacity or silently move untrusted build jobs onto the deployment VM. No live
+environment creation, agent registration/service, pipeline connection/run,
+artifact promotion or application startup is yet verified. Phase 8 IN PROGRESS.
+
+2026-11-03 Azure DevOps profile screenshot received:
+the signed-in work/school profile displays Get started with Azure DevOps and
+Create new organization, with no organisation list shown. This records the
+visible current-account state, not global absence under other accounts.
+Prepared browser creation guidance: organisation sahha-demo-fares (suffix 2026
+if unavailable), Europe/West Europe hosting if offered, existing Azure for
+Students subscription if requested; then private project Sahha with Git/default
+remaining options. Name availability, subscription eligibility and successful
+creation remain unverified. Do not invent the final project URL.
+
+Current Microsoft guidance requires manual organisation creation in the web
+portal and may request an active Azure billing subscription; no new subscription,
+paid capacity, additional users or resource purchase is part of this handoff.
+The existing VM agent remains unregistered in saved evidence. No remote org,
+project, agent registration, pipeline run, release or application startup is
+claimed. Keep the completed DNS/unit/credential checkpoints. Phase 8 IN PROGRESS.
+
+2026-11-03 public DNS hostname confirmed and origin settings prepared:
+the new public-IP Overview screenshot shows DNS name
+sahha-demo-fares.spaincentral.cloudapp.azure.com on the existing Standard/Regional
+158.158.50.10 address, still associated with sahha-demo-vm. A local Windows
+Resolve-DnsName A query successfully returned that exact hostname mapped to
+158.158.50.10. Mark the portal-label and tested DNS-resolution checkpoint verified;
+this is not HTTP/HTTPS availability, certificate issuance or application startup.
+
+Prepared infrastructure/azure/public-origin.properties with non-secret HTTPS
+issuer/frontend/origin aliases, audience sahha-api, private loopback JWKS URI,
+Secure cookies and SameSite Lax for the installed units' shared-origin input.
+Using actual cached Spring Boot 4.1 property loading and the ten client modules'
+real application.properties, verified placeholder resolution for issuer/audience,
+private JWKS, secure-cookie flags, Gateway origins and Communication/Notification
+WebSocket origins. No application context/server was started. The file is local
+preparation only; /etc/sahha/services/public-origin.properties has not yet been
+installed or read back on the VM. No certificate, proxy, pipeline or release was
+created. Next guide the user to the DevOps organisation/project screen; its remote
+existence is still unknown. Phase 8 remains IN PROGRESS.
+
+2026-11-03 portal screenshot confirms the Azure DNS label is not configured:
+the supplied VM Overview shows sahha-demo-vm Running, Ubuntu 24.04, Spain Central,
+Standard D4s v4 (4 vCPUs, 16 GiB advertised memory), public IPv4 158.158.50.10,
+and DNS name Not configured. This establishes the Azure-provided DNS label state,
+not the absence of any externally managed custom domain or a DevOps project.
+
+Prepared the next portal handoff within the existing deployment: click the
+current public IP, open Configuration, set DNS name label to sahha-demo-fares
+(sahha-demo-fares-2026 if unavailable), then Save and copy the exact generated
+full hostname. These are proposed labels only; availability, save success and
+DNS resolution remain unverified. Do not invent a regional suffix or change the
+existing public IP association/allocation while setting the label. Project/agent
+connection and CI/CD remain pending; no app or HTTPS publication completed.
+Phase 8 stays IN PROGRESS.
+
+2026-11-03 native unit installation verified; project/DNS lookup guidance:
+the user supplied successful check and install outputs. All twelve definitions
+passed actual systemd-analyze verification; all twelve installed/retained lines
+were returned after protected readback and daemon-reload. No application was
+enabled/started and no release promoted. Mark syntax/install checkpoint verified;
+do not repeat installation. Activation still requires release artifacts and
+public-origin.properties for Gateway/domain services.
+
+The user then asked how to check whether the requested project/hostname already
+exist. Existing repo remotes are GitHub backend/frontend; no DevOps project URL
+is recorded in the inspected deployment docs/scripts. This does not establish
+remote project absence. Provide read-only browser steps: sign in to Azure DevOps,
+open an existing organisation/project and copy its project URL; inspect
+sahha-demo-vm Overview/Public IP/DNS name in the Azure portal. A blank Azure DNS
+label does not exclude a separately configured custom domain. Ask for the actual
+URL/hostname or the observed sign-up/create/blank state before creation steps.
+No DevOps project, DNS label, agent registration, pipeline YAML/run, public-origin
+file, artifact promotion or application startup was created by this lookup task.
+Independent build/deployment preparation remains ongoing; Phase 8 IN PROGRESS.
+
+2026-11-03 native tool version and inventory failure identified:
+the user supplied systemd-analyze 255 (255.4-1ubuntu8.17), unified cgroups, and
+the updated check failure: systemctl unit inventory failed (exit 1). The check
+reached inventory after its named-host/account/file/systemd/Java preflights, but
+did not reach staged syntax verification or persistent installation.
+
+Primary systemd v255 source confirms that list-unit-files returns -ENOENT when
+the final match count is zero. This is consistent with the known absence of
+Sahha units before first installation. Corrected the helper to query the populated
+system service inventory without a name pattern and filter only expected Sahha
+names in Python. Real command errors still abort; no blanket acceptance of exit
+1 or bypass of vendor-unit/drop-in checks was added. Generated units and private
+settings remain unchanged. Nineteen focused tests passed, including first-install
+zero matches, existing local/vendor matches and genuine inventory failure.
+
+Prepared upload/check/conditional-install batch. No retry output, native unit
+syntax PASS, persistent unit installation or application startup is claimed yet.
+Retain systemd version and all completed prerequisites; no package upgrade or
+reprovisioning is needed for this helper defect. Phase 8 remains IN PROGRESS.
+
+2026-11-03 unit-definition check stopped before installation:
+the supplied check output is STOP: Host command failed; no raw service diagnostics
+displayed. The old message did not distinguish the version query, unit inventory
+or syntax verifier; no specific failing command or configuration cause is yet
+established. check performs no persistent installation/reload/start. Retain the
+verified accounts, private properties and local packaging; do not redo them.
+
+Updated only the installer's diagnostics: fixed command labels, numeric exit
+codes and whitelisted error categories. Parser locations are mapped to the
+known generated unit name/line/directive; raw messages, values and arbitrary
+paths remain suppressed. Generated units, credentials, validation requirements
+and installation behavior are unchanged. Fifteen focused tests passed, including
+failure-stage distinctions and synthetic secret-sentinel non-disclosure.
+Prepared a check-only recovery batch: upload updated installer, show the native
+systemd-analyze version, rerun check. VM failure cause remains pending actual
+output; do not invoke install before the check succeeds and is reviewed.
+Phase 8 remains IN PROGRESS. No unit installation or application startup claimed.
+
+2026-11-02 private runtime dependency properties verified on the VM:
+the user supplied successful check then init outputs: all nine service settings
+were absent, then created with protected readback. The helper validated existing
+DB credentials for nine services, eight separate Kafka identities, Redis only
+Auth/Communication, S3 only File and signing keys only Auth. Each successful
+readback enforces root:root 0600 regular files and canonical expected contents.
+Source credentials stayed unchanged; no service started. Mark this private-file
+provisioning checkpoint verified without claiming live backing-service logins,
+systemd credential delivery or application health. Do not repeat provisioning.
+
+Added scripts/azure_systemd.py with a SHA-256-pinned dependency on the existing
+azure_runtime_secrets.py beside it, plus 12 passing focused tests. check/install/
+verify are fixed to the named root/Linux VM. Generated files are twelve root-only
+SERVICE-platform.properties and twelve root:root 0644 sahha-SERVICE.service files.
+All pre-existing targets must match before writes. Units use distinct users,
+per-unit LoadCredential, explicit loopback HTTP/Eureka addresses, restored health/
+API imports, bounded JVM/cgroup memory, graceful stop, restart limits and read-only
+system/home protection. Seven existing outbox producers, Scheduling's Clinical
+consumer and Notification's three consumers are configured for future startup.
+Audit has no API-policy resource; generation uses its actual health policy only.
+
+The helper verifies Java 21/systemd >=250 and stages only non-secret unit text in
+a temporary /run review directory. systemd-analyze verify --recursive-errors=no
+must pass before installing definitions. install reloads systemd only: no enable,
+start, code promotion or release upload. Gateway/domain units require nonempty
+public-origin.properties; every unit requires its release JAR. Public hostname
+and DevOps project inputs were requested again asynchronously for those later
+stages. No placeholder origin, release or executable is created. Conditions and
+After ordering do not replace staged readiness checks in the future pipeline.
+
+Local tests cover identity/credential references, loopback/resource imports,
+memory totals (8832 MiB), profile/event flags, conflict and syntax-failure
+write prevention, repeat install, no-start/no-enable command scope and safe
+diagnostics. Linux metadata and the actual systemd parser remain VM checks;
+local Windows correctly refused before host queries. No successful VM unit
+installation is supplied yet. Backend health/CI/CD/HTTPS/acceptance remain open.
+
+Backend packaging blocker narrowed and resolved locally: the default offline
+Maven cache lookup still failed, but explicitly selecting
+C:\Users\LENOVO\.m2\repository with Java 21 succeeded across all 14 reactor
+modules, producing twelve executable application JARs. Verified their executable
+manifests and expected packaged health/API/platform resources, and no credential-
+like resource filenames in BOOT-INF/classes. This packaging run skipped tests;
+no backend test-suite, VM artifact deployment or release acceptance pass is
+implied. The explicit cache selection is process-local, not a global settings
+change. CI build/test/promotion remains required. Phase 8 stays IN PROGRESS.
+
+2026-11-02 application identities verified and private dependency settings prepared:
+the user supplied all twelve Created lines plus PASS. Public passwd/id readback
+confirms distinct non-root UIDs, matching private primary groups only,
+/nonexistent homes and /usr/sbin/nologin shells. passwd --status reports L for all
+twelve. UID:GID values: auth 994:985, organisation 993:984, patient 992:983,
+scheduling 988:982, clinical 987:981, communication 986:980, notification 985:979,
+file 984:978, audit 983:977, gateway 982:976, discovery 981:975, config 980:974.
+Mark this host-identity checkpoint verified; do not rerun account creation.
+The repeated RMI 4e result adds no new access-control evidence.
+
+Added scripts/azure_runtime_secrets.py and its focused tests. check/init/verify
+are fixed to the named Linux VM and root, validate the twelve identity/group
+boundaries and the recorded protected source metadata, then reuse existing
+service-owned DB files, eight Kafka passwords, Redis requirepass, bucket-scoped
+File S3 keys and the persistent Auth key pair. Nine root:root 0600 files are
+planned at /etc/sahha/services/SERVICE-dependencies.properties. Existing matching
+targets are retained; a differing existing target blocks all new writes. Atomic
+no-overwrite creation and readback permit safe completion of a partial init.
+No credential regeneration, source rewrite, permission relaxation, daemon group
+grant, service startup or public-origin setting is included.
+
+Runtime decision: future units will receive their own properties through
+systemd LoadCredential and SPRING_CONFIG_ADDITIONAL_LOCATION=file:%d/runtime.properties.
+DB/signing env files remain unchanged protected sources; credentials do not need
+to be passed in unit environment variables. Each Kafka client receives only its
+own SCRAM identity plus inline public PEM CA, SASL_SSL and HTTPS hostname checks.
+Redis is included only for Auth/Communication; S3 only for File; signing keys only
+for Auth. Audit receives only its own database configuration. Source inspection
+found Auth datasource/Flyway/JPA settings only in the local profile; generated
+private properties explicitly provide them without activating local. All pools
+are bounded to five maximum/one minimum connection, Flyway validation is enabled
+and Hibernate uses validate, without changing existing databases in this step.
+
+Validation: 19 local synthetic-only tests passed. They cover credential isolation,
+key matching/strength, Redis ambiguity, bucket scope, malformed sources, no-write
+check/verify, unchanged sources, repeat init, conflict preflight, partial-init
+resumption, atomic no-overwrite, metadata predicates and suppressed raw errors.
+The real cached Spring Boot 4.1.0 loader/binder, Java 21 and Kafka client 4.2.1
+successfully loaded generated properties, parsed JAAS, loaded PEM trust material,
+and signed/verified with the loaded Auth keys. No broker connection, full Spring
+application startup or backend Maven build is implied. Windows permission
+fixtures are mocked; actual Linux enforcement/readback remains for VM check/init.
+The CLI refused local Windows before source access; disposable fixtures were
+removed. No successful VM execution of this new helper is yet supplied.
+Public hostname/DevOps inputs, units, CI/CD, HTTPS and acceptance remain open;
+Phase 8 stays IN PROGRESS.
+
+2026-11-02 runtime metadata and local RMI outputs received:
+the supplied stat results are root:redis 0640 /etc/redis/redis.conf;
+root:seaweedfs 0750 /etc/seaweedfs and 0640 its s3.json; root:kafka 0750
+/etc/kafka/tls and 0640 its ca.crt. These preserve the existing daemon-group
+access; no secret values were supplied or changed. Application users must not
+join those daemon groups merely to obtain the public Kafka trust certificate.
+
+All twelve proposed sahha-{auth,organisation,patient,scheduling,clinical,
+communication,notification,file,audit,gateway,discovery,config} passwd records
+are MISSING from the supplied inventory. The bounded loopback probe returned
+RMI response 4e on 37663: Java RMI transport identified. Combined with prior
+Windows TcpTestSucceeded=False, this establishes protocol and that tested path's
+TCP failure, not authenticated management access or universal network policy.
+Do not repeat the completed probe or metadata inventory as a separate checkpoint.
+
+Prepared scripts/azure_service_users.sh, guarded to Linux/root/sahha-demo-vm.
+It preflights all twelve user and matching group names before creation, refuses
+any existing name, and uses useradd system/private-group/no-home/nologin options.
+It grants no extra groups or sudo, starts no service and reads no secrets.
+/nonexistent is a passwd home field only; the user-deferred /var/lib/sahha state
+tree remains unnecessary. A failed creation stops; no automatic deletion or
+retry that alters existing identities is provided.
+
+Validation: Git Bash -n passed; running on local Windows correctly stopped at
+the platform guard before account operations. Reviewed Ubuntu 24.04 useradd and
+passwd documentation for these flags and locked status L. No Linux account
+creation is claimed from local checks. Prepared the three-command Ubuntu batch:
+guarded creation, passwd/id readback, passwd --status readback. Application
+credential wiring, service supervision, public-origin/DevOps inputs and final
+acceptance remain open. Phase 8 stays IN PROGRESS.
+
+2026-11-02 persistent Auth signing-key VM gate complete:
+the user supplied successful init and repeat-init outputs: created then retained,
+RSA 3072 bits, ephemeral generation disabled, identical public-key SHA-256
+348589624926358a5ed9df213e1f736fb79b137ff79789b5076ff0867bc61f93.
+Independent stat confirms root:root 600 regular file at
+/etc/sahha/services/auth-signing.env. Mark this provisioning/readback/retention
+checkpoint verified; do not repeat key creation or upload. This is not evidence
+of Auth startup, JWT endpoint/session behavior or key recovery after VM reboot.
+
+Source inspection confirms existing native DB and Kafka credential files, Redis
+password in its protected config, and the bucket-scoped S3 identity can be reused.
+The Kafka public CA currently resides under its private root:kafka path; future
+application TLS wiring must preserve hostname verification and provide only
+public trust material to each application, without opening broker secrets.
+Next metadata batch inspects Redis/S3/CA paths and proposed service accounts,
+and obtains the still-missing local RMI transport response on current port 37663.
+No credential contents or account changes are requested. Public hostname and
+Azure DevOps organization/project URL were requested asynchronously for later
+HTTPS/CI/CD steps. No runtime-secrets helper or application service was deployed
+by this task. Phase 8 remains IN PROGRESS.
+
+2026-11-02 Auth helper destination and VM preflight verified:
+the supplied remote sha256sum for /home/azureuser/azure_auth_keys.py exactly
+matches local SHA-256
+51270f2166355f76b707ee3488c1776c50558125e65ffb610e28e3344615a75d.
+The subsequent sudo python3 -I helper check returned PASS for the named VM,
+root-only config directories and existing OpenSSL, with signing-key file absent.
+The missing-helper obstruction is resolved; its earlier cause is not established.
+Do not repeat the completed upload, hash or preflight as a separate checkpoint.
+
+Prepared the next Ubuntu batch: init; init again to demonstrate retained keys
+and the same public fingerprint; metadata-only stat of auth-signing.env. Init
+includes its own preflight and protected readback. Stop on any failure. No
+successful init output has been supplied, so key creation and on-VM crypto remain
+pending. Auth startup, CI/CD, HTTPS, local RMI evidence and acceptance gates remain
+open; Phase 8 stays IN PROGRESS. No helper code change or new test run was needed.
+
+2026-11-02 Auth helper transfer discrepancy:
+the user reports that scp reached 100%, but both Ubuntu check and init returned
+Python Errno 2 for /home/azureuser/azure_auth_keys.py. Neither invocation ran the
+helper, so no key creation, preflight or service change is verified. The local
+source exists and is 8748 bytes. Transfer completion alone does not reconcile
+the destination filename, connection target or the existing SSH session.
+Prepared a corrected diagnostic handoff: explicitly addressed scp.exe upload,
+fresh SSH sha256sum of that exact destination, and check in the existing VM
+terminal only after the preceding steps succeed. Retain the already passing
+local tests; no helper code change or redundant test run is needed. Review the
+results before init. Phase 8 remains IN PROGRESS.
+
+2026-11-02 Windows TCP result and independent Auth runtime preparation:
+the supplied Test-NetConnection result is TcpTestSucceeded=False for
+158.158.50.10:37663, from Wi-Fi 2 / private source 192.168.1.5; PingSucceeded=False.
+The TCP connection failed on this source/path at this time. This is not proof of
+universal NSG/firewall restrictions or of a local-only management connector.
+The local bounded RMI transport result remains unreported; retain that check
+before publication without blocking independent private runtime preparation.
+
+Added scripts/azure_auth_keys.py: named-VM/root/directory guards, RSA-3072
+generation through the existing OpenSSL binary, Java-compatible PKCS#8 private
+and X.509 public encodings, and root:root 0600 auth-signing.env with ephemeral
+generation disabled. Atomic creation never overwrites a file; valid existing
+keys are retained and invalid existing files stop without rotation. Output is
+limited to metadata and a public-key fingerprint. This neither starts Auth nor
+wires its future systemd unit; no live key creation is claimed.
+
+Validation: 11 focused tests passed locally, including Java 21 key loading and
+sign/verify, matching-pair/container checks, preservation on repeated init and
+invalid existing content, no-overwrite commit, metadata guards and suppressed
+OpenSSL diagnostics. Windows CLI check correctly refused before VM file access.
+POSIX metadata fixtures do not establish actual Linux permissions; VM check/init
+must supply that evidence. The initial test run found a version-dependent error
+message expectation for rejected PKCS#1 input; corrected the assertion to require
+rejection, and all 11 tests then passed. No application build or release pass is
+implied. Phase 8 remains IN PROGRESS.
+
+2026-11-02 runtime/release and agent-marker inventory received:
+the supplied output confirms /etc/sahha/services and /opt/sahha/releases are empty
+directories. Agent .agent, .credentials and .service markers are all absent at
+/var/lib/sahha-deploy/agent. The inspected runtime/release files and local agent
+registration markers are absent; this does not establish remote DevOps project/
+environment absence or future registration permissions. Retain the completed
+metadata check. Only the local RMI probe and Windows source-specific TCP test on
+current port 37663 remain unreported from this batch. No secret contents, service
+changes or live deployment completed; Phase 8 remains IN PROGRESS.
+
+2026-11-02 current listener and memory outputs received:
+the user supplied the outstanding ss/free results. SeaweedFS PID 952 owns all
+eight loopback TCP ports; PostgreSQL PID 992 binds 127.0.0.1:5432; Redis PID 718
+binds IPv4/IPv6 loopback 6379. Kafka PID 710 binds IPv4-mapped loopback 9092/9093
+and wildcard *:37663. The current extra-listener target is 37663, not 45313.
+SSH binds wildcard IPv4/IPv6 22. This is socket evidence, not a fresh dependency
+authentication/health test or proof of external exposure/restriction.
+
+Memory output: 15 GiB total, 1.1 GiB used, 13 GiB free, 896 MiB buff/cache,
+14 GiB available, no swap. The earlier units result remains recorded; no expected
+application/Gateway/discovery/configuration/HTTP(S) listener appears in the supplied
+snapshot. Apply explicit JVM/cgroup limits during runtime setup, without assuming
+unbounded memory or adding swap as an unsolicited prerequisite.
+
+Next three checks advance the current checkpoint and runtime preparation together:
+bounded local JRMI transport handshake on 37663; metadata-only application/release
+directory and agent-marker inventory; Windows source-specific TCP reachability
+test of the same port. A 4e transport byte would not by itself establish JMX access
+control. No Kafka restart, JDK install, network change or secret-value display is
+requested. Do not repeat the completed ss/free/unit batch. Phase 8 IN PROGRESS.
+
+2026-11-02 installed-unit inventory received (one result from the current batch):
+the user supplied redis-server.service enabled/enabled as the only unit matching
+the requested application/server/gateway/agent/proxy patterns. No matching Sahha
+application, Azure Pipelines agent or Nginx unit was returned. This is a unit-file
+inventory, not proof of process absence, configuration-file absence or Redis
+runtime health. Retain it and request only the outstanding ss -ltnp and free -h
+outputs. No setup or service changes made; Phase 8 remains IN PROGRESS.
+
+2026-11-02 native deployment continuation:
+the user accepted that Docker/Kubernetes are unnecessary for the agreed V1 and
+requested continued work. Preserve the native Ubuntu/systemd/Azure DevOps plan.
+The successful filtered Kafka runtime output is retained; no repeated JVM flag
+query is necessary. Current socket output still has not been supplied, so the
+extra management-listener port remains unknown for PID 710.
+
+Prepared the next three-command Ubuntu batch: current TCP listeners with owners,
+RAM/swap capacity, and installed application/agent/proxy unit files. These are
+read-only checks and also establish inputs for JVM budgets and avoiding duplicate
+runtime service creation. Unit inventory does not establish service health,
+agent registration or absence of manually launched applications. No VM output,
+new application configuration or deployment success is claimed. Public origin,
+DevOps project inputs and final release/media gates remain open. Phase 8 stays
+IN PROGRESS; review the actual batch output before dependent runtime changes.
+
+2026-11-02 Kafka runtime output received and remaining deployment steps explained:
+the supplied script succeeded for Kafka PID 710 and Ubuntu OpenJDK 21.0.12.1 at
+/usr/lib/jvm/java-21-openjdk-amd64/bin/java. Selected management startup arguments
+show jmxremote=true, authenticate=false and ssl=false, with remote/RMI port,
+host, local.only and RMI hostname unset on the command line. Alternate management
+configuration request and extra Java-options environment are both False. The
+leading raise SystemExit source line is not a printed failure. This supersedes
+the old JVM PID 714; no current ss or external reachability output was supplied,
+so port 45313 must not be presumed current and the listener is not marked resolved.
+
+Reviewed primary OpenJDK connector/socket source. The flags are consistent with
+local management defaults; they do not establish effective live system settings,
+Kafka broker TLS/SCRAM configuration or external exposure. No JDK installation,
+service restart or security-setting change was made or requested for diagnosis.
+
+The user asked to understand remaining work. Recorded a plain-language delivery
+map: listener review; private application configuration and fixed JWT keys;
+existing agent registration/service; GitHub-to-Azure-DevOps build/test/artifact/
+promotion; supervised application startup/migrations; HTTPS frontend/Gateway/
+WebSocket publication; full synthetic workflow/denial, recovery and rollback
+acceptance; then presentation media. Retain previously verified infrastructure
+and inspect live state before configuring steps that might already exist.
+Known booking-retry-after-reschedule acceptance work remains explicit. Domain
+and DevOps inputs, final release and captures stay open. Phase 8 IN PROGRESS.
+
+2026-11-02 deployment resumed at the user's requested last checkpoint:
+the user switched from presentation work back to completing deployment, then
+explicitly asked to check where work last stopped and continue there. The last
+supplied deployment output is the October 25 post-restart SeaweedFS success
+(PID 3592, enabled/active, no automatic restarts, all eight listeners on loopback),
+followed by the missing matching jcmd stop. No management-status query ran.
+Kafka PID 714's wildcard 45313 listener remains unidentified in the saved evidence.
+
+Retain completed storage/database/Redis/Kafka setup. Resume with three read-only
+Ubuntu checks: current Kafka unit PID/state, current listener sockets, and guarded
+whitelisted management startup/runtime metadata without jcmd. Do not assume
+the recorded PID/ephemeral port is unchanged. Then identify the actual transport
+and source-specific external reachability before the publication gate. No JDK
+installation, service restart, credential rotation or network-rule change is
+needed merely to perform this diagnostic. Independent application preparation
+may proceed without treating unresolved flags as an established exposure.
+
+Re-read the deployment guide, runtime-profile source and last checkpoint. Direct
+agent SSH to the recorded IP again failed with connection-level Permission denied;
+no remote command ran and no new VM state is established. Existing shell tooling
+and connected tools do not provide usable Azure deployment access; a plugin
+search returned no suitable Azure DevOps capability. Asked for public hostname
+and DevOps organization/project inputs asynchronously. Continue through the user's
+working SSH terminal in the saved three-command format. Full native application,
+Azure DevOps CI/CD, HTTPS and acceptance scope remains active. Presentation media
+work stays open for after verified deployment. Phase 8 remains IN PROGRESS.
+
+2026-11-02 complete school brief received and presentation content rebuilt:
+the user supplied both local JPEG paths. Read both images: introduction; project
+context with company, problem, existing-baseline critique, proposed solution and
+method; actors and functional/non-functional requirements; technologies and their
+justification; architecture/design; implementation/demo; results, skills and
+perspectives. All 18 visible content bullets are now known. Sections 1–3 are no
+longer missing. The ten-minute limit is explicit; final lines below mail controls
+are still partially obscured and no separate Q&A allowance is assumed.
+
+The user supplied the host profile: a small startup developing custom web
+applications on demand, and requested professional wording. Described Peregrine
+IT as a small startup specialising in custom web applications tailored to client
+needs, with the already confirmed Bekalta location, supervisor and internship
+dates. Stored the user-sourced profile in internship_details.json. No staffing,
+client names, founding date, achievements or broader business claims were added.
+
+Replaced the rejected twelve-slide content with 18 concise main slides and eight
+hidden appendices per language. Each of the 18 brief bullets maps to actual main
+content in requirements_coverage.json and the generated requirements matrix.
+The existing-baseline study is grounded in the documented initial React prototype,
+not an invented external market/company audit. The introduction, company, problem,
+proposed solution, incremental method, needs, technology reasons, architecture
+and sequence now directly follow the school topics. Results address internship
+work and contribution rather than operating timestamps. Technical detail remains
+supporting material. Kept the approved palette, typography, motifs and soft frames.
+
+Revised timing: 540 seconds including a 120-second short demonstration, plus a
+60-second buffer inside 600 seconds. The complete eight-use-case recording remains
+separate (375 seconds of chapter budgets, excluding operations). Updated capture
+planning and both professional speaking scripts. English/French notes contain
+694/759 spoken words excluding the demo across 420 allocated seconds; these are
+script budgets, not a measured rehearsal. Real images, recording, release metadata
+and final cloud/whole-application acceptance remain pending and explicitly labelled.
+
+Current source exports use Sahha_Presentation_EN_Requirements and
+Sahha_Presentation_FR_Requirements, with full 26-page PDFs and 18-page main PDFs.
+Additional image-slide compatibility copies preserve each checked PNG. New Desktop
+delivery folder is C:\Users\LENOVO\Desktop\Sahha-Presentations\Requirements-Revision.
+It contains both variants/languages, PDFs, HTML, full text, notes, split previews,
+coverage, timing, validation and a combined ZIP. Earlier drafts are superseded;
+no previous user file was overwritten by the new delivery folder.
+
+Verification: 18/18 visible content requirements mapped with matching slide IDs
+and timing in EN/FR; 52 editable slides match preview text and notes; both complete
+PDFs have 26 pages and both main PDFs have 18; layout, shape/text bounds, color
+pairs, reduced motion and main/appendix navigation pass. All four 26-slide PPTX
+variants open in the SDK with zero schema errors. Both compatibility decks contain
+26 byte-identical PNG sources each. All 25 Desktop delivery-copy hashes match and
+ZIP CRC passes. Visual review of the main content and supporting contact sheets
+passes. Native PowerPoint acceptance remains separately unverified: the prior
+native failure was missed by schema checks. No app/VM/CI release changed, and
+Phase 8 remains IN PROGRESS. Next: obtain genuine release-identified demo media.
+
+2026-11-02 presentation content rejected; requirement-based correction:
+the user states that the deck does not answer the requirements in the earlier
+screenshots. Treat the content as rejected, retaining the approved visual style.
+Review identified an excessive emphasis on technical status/security, insufficient
+explanation of developed features, a results slide dominated by build/VM checks,
+and an unverified mapping of the opening to unknown school sections 1–3.
+
+The available school screenshot begins at section 4. Its actual architecture,
+design-diagram, implementation, demo, results, skills and perspective bullets
+are retained verbatim in the coverage mapping. Asked for the missing section
+1–3 text while independently rewriting every confirmed topic in EN/FR. Created
+content-review/REQUIREMENTS_MATRIX.md, REWRITE_EN.md and REWRITE_FR.md, with direct
+answers about the project layers/choices, meaningful design diagrams, concrete
+functions by user responsibility, the connected demo journey, internship work
+and results, acquired skills and future improvements. Shift internal operating
+checks to supporting evidence. Source facts come from PROJECT_CONTEXT, the
+existing report and recorded phase acceptance; do not invent company activity,
+formal methodology, measured outcomes or completed deployment/media.
+
+The content rewrite has seven matching section IDs in each language and covers
+all seven visible subject bullets. It remains text-only for the confirmed
+sections; no final rubric-compliance or completed presentation is claimed.
+Update the deck opening and exports once the missing source requirements arrive,
+rather than generating another guessed full presentation. Real screenshots/video,
+final release acceptance and native opening confirmation remain open. Phase 8
+stays IN PROGRESS. Next: receive sections 1–3 and complete the full content mapping.
+
+2026-11-02 native PowerPoint repair/close failure and rebuilt packages:
+the screenshot confirms PowerPoint found a problem with content in the actual
+Sahha-English.pptx, and the user reports that Repair closes it. This is a native
+opening failure despite the previous SDK zero-error result; withdraw any implied
+native-acceptance conclusion from structural validation. No document-control
+session or running PowerPoint instance is accessible to this execution session.
+
+Replaced the minimal package writer with a complete standard container from the
+MIT-licensed python-pptx default template, plus its full notes-master template.
+Fetched official source files through the connected GitHub tools, pinned blob
+SHAs/attribution and retained the license under scripts/presentation_templates.
+The rebuilt package preserves standard master/layout/theme/view relationships,
+complete note placeholders, correct package-control namespaces, slide metadata
+and current personal attribution. Native text, speaker notes, slide order and
+eight hidden appendices per language are retained. The exact original repair
+trigger is not established; full notes/master structure is a compatibility
+improvement rather than a proven single-cause diagnosis.
+
+Added build_presentation_compatibility.py: an additional 20-slide image-based
+deck in each language uses the checked PNGs with no embedded note structures.
+These copies preserve appearance; their slide text is not editable. Kept the
+editable variants and standalone speaking notes. Preserved the failed Desktop
+originals in the private repair state folder; refreshed Desktop delivery files,
+README, manifests and combined ZIP, retaining any locally changed copy.
+
+Validation: both editable exports pass text/preview and note-body round trips,
+language/appendix checks, all 40 previews/full PDFs and both 12-page main PDFs.
+All four rebuilt packages open in the SDK and have zero schema errors. Both
+compatibility decks have one PNG per slide with byte-identical preview sources,
+preserved order/hidden flags and ZIP/relationship integrity. Desktop hashes and
+ZIP CRC checks pass. Native PowerPoint opening still requires the user check;
+do not mark this defect resolved solely from the same schema validator. No Office,
+Trust Center, execution policy or file-association setting changed; no app/VM
+deployment work or media capture is declared complete. Phase 8 stays IN PROGRESS.
+
+2026-11-02 presentation opening report and local delivery fallback:
+the user reported that it will not open, without an exact error or confirmation
+whether this concerns the chat link, PowerPoint or PDF. Requested that distinction
+and continued independent read-only checks. All four previously linked files
+exist and are nonempty. Located Microsoft's Open XML SDK 2.5.4728.0 already
+installed with Office and validated both complete 20-slide PPTX files read-only:
+zero schema errors. Stored the actual result in
+docs/internship/presentation/openxml_validation.json. No malformed package or
+specific cause is established; native PowerPoint UI/rendering remains unverified.
+
+Created C:\Users\LENOVO\Desktop\Sahha-Presentations with short-name English and
+French PPTX, 12-page PDFs, complete PDFs, standalone HTML and notes. All ten
+delivery copies match source SHA-256 hashes. Added opening instructions, manifest,
+validation evidence and a CRC-checked ZIP. The original sources/content and
+captures remain unchanged. Provide Win+R / direct-folder instructions so opening
+does not depend on a chat link. No Office/file-association or execution-policy
+setting changed. A temporary on-disk validator script was not permitted by the
+existing script policy and was removed; allowed read-only interactive validation
+commands produced the recorded result without changing that policy. User-side
+opening and the exact failure remain pending; Phase 8 stays IN PROGRESS.
+
+2026-11-02 school brief and bilingual presentation drafts (user-directed):
+the supplied screenshot shows section 4 (architecture/design), section 5
+(implementation/application demo), conclusion (results, skills, improvements)
+and a ten-minute total. Sections 1–3 and the obscured bottom instructions remain
+unknown. The user explicitly requested both English and French; no language
+choice is pending. The opening context/problem/objective proposal is provisional
+against the incomplete brief, not an inferred school requirement.
+
+Built en/Sahha_Presentation_EN_Draft and fr/Sahha_Presentation_FR_Draft under
+docs/internship/presentation, each with 12 main slides, eight hidden appendix
+slides, native diagrams/editable text, language-specific embedded speaker notes,
+matching HTML, full 20-page PDF and 12-page main PDF. Retained the approved visual
+style and original 22-layout library. Added BRIEF_AND_TIMING.md, matching speaking
+scripts, machine-readable route and a 165-second short-video edit plan. Complete
+eight-use-case chapter budgets still total 375 seconds and remain a separate
+recording deliverable. All media, capture provenance and release evidence stay
+pending; no simulated screenshot or video is presented as genuine evidence.
+
+Both routes budget 540 seconds including the 165-second video, plus 60 seconds
+of buffer inside the 600-second limit. This is a budget; no measured rehearsal
+is claimed. Results distinguish repository acceptance, the local frontend build,
+prior VM storage evidence and open Azure application/CI/CD/HTTPS acceptance.
+Personal contribution/skills wording awaits the user's final review.
+
+Validation: both 20-slide packages pass ZIP/XML/relationship checks and native
+text/preview matching, 20 note-body round trips and eight hidden-appendix flags
+per language. All 40 slide previews and full PDF pages, both 12-page main PDFs,
+text/shape bounds, main/appendix navigation, reduced motion and semantic color
+pairs pass. Visual review of all four split contact sheets passes. EN/FR slide
+IDs/timing match; video chapters are contiguous and cover exactly 165 seconds.
+A 22-slide theme export regression check passes after optional notes/hidden-slide
+support was added to the shared writer. Desktop PowerPoint rendering remains
+unverified under the existing COM limitation. No app/VM/pipeline state changed;
+Phase 8 remains IN PROGRESS. Next: reconcile the opening with brief sections 1–3.
+
+2026-11-02 presentation design refinement (user-directed):
+the user approved the visual direction and requested a smoother style, restrained
+background motifs and more pages. Expanded the library from ten to 22 layouts,
+with rounded frames, low-opacity native vector rings/connection marks/dots,
+manual-advance PowerPoint fades and a reduced-motion-aware HTML crossfade.
+Retained the approved palette/fonts and all subject/media placeholders. Added
+outline, comparison, priorities, timeline, component, paired-capture, detail,
+statement, wide-diagram, measurement, next-step and appendix compositions.
+
+Current artifacts are Sahha_Visual_Theme_v2.pptx/.pdf/.html in
+docs/internship/presentation/design, plus full and split contact sheets. The
+original PowerPoint is retained. Verified all 22 preview slides and PDF pages,
+16:9 geometry, text/shape bounds, semantic color pairs, navigation and reduced
+motion. ZIP/XML/relationship checks and PPTX/SVG text matching pass; each slide
+has a native fade. Visual review of both contact sheets passed. Native desktop
+PowerPoint rendering remains unverified because the existing COM limitation
+persists; actual app screenshots/video and final subjects remain pending.
+
+Answered the user's Canva cost question using the official Canva connection
+guide: Canva Free can connect; selected paid actions still require an eligible
+plan. No purchase, installation, connection or Canva editing is claimed. Local
+presentation work does not depend on the optional integration. Phase 8 remains
+IN PROGRESS; next task is to apply the user's subjects to this revised theme.
+
+2026-11-02 presentation delivery and visual-system work (user-directed):
+the user extended delivery to tomorrow and added a full presentation containing
+screenshots and video captures of use cases. Exact time/language and deployment
+access/domain await reply. The user will supply the subjects and explicitly
+requested layout/colors first. Keep full deployment/CI/CD active; this additional
+work does not authorise omitted deployment gates or mock screens as live evidence.
+
+Created ten subject-neutral templates under docs/internship/presentation/design:
+native editable PPTX, SVG/HTML, Chrome-rendered PDF/PNGs, overview and style guide.
+Palette follows Sahha's ink/mint identity with ivory, deep teal and sand/copper;
+typography is local Georgia/Arial. Templates cover title, section, content,
+diagram, screenshot, actor/action/result, video, evidence and closing. All media
+is explicitly placeholder; actual use-case captures remain pending. The earlier
+deck_en.json is provisional content and does not lock the user's subjects.
+
+A disposable Chrome recording fixture converted to 1280x720 H.264 MP4 using the
+installed FFmpeg in a project-private encoder cache. This is tooling validation,
+not a Sahha use case or deployed recording. No app/global browser cache changed.
+Existing English report/diagrams and acceptance tooling remain reusable.
+
+Applied plugin-management for the requested recommendations. Optional Canva was
+suggested; installation/connection is unconfirmed and does not block local work.
+No website-layout skill is applied. PowerPoint is installed but COM activation
+is unavailable (0x80070520), so native package structure/editable shapes and
+Chrome visuals are checked separately; desktop PowerPoint rendering is pending.
+Final subjects, live screenshots/video, content assembly and full deployment
+acceptance remain pending. Phase 8 stays IN PROGRESS.
+
+2026-11-02 deadline feasibility review (user requests completion tonight):
+the existing approved scope remains native application deployment plus Azure
+DevOps CI/CD on the same VM. Do not silently substitute a manual application
+release or defer CI/CD without a user scope decision. Prior database/Redis/Kafka/
+SeaweedFS evidence is retained; no fresh November 2 VM state is established.
+The October 25 listener-identification results remain unreported and must be
+included in the network/publication gate, without blocking independent runtime
+configuration preparation.
+
+Review found no deployment profiles, application systemd definitions, reverse
+proxy configuration or pipeline YAML in the local source inventory. The connected
+default-branch GitHub root listings also have no pipeline root files; this is not
+an exhaustive claim about every remote branch or Azure DevOps UI configuration.
+Saved records leave agent registration/service, bounded release promotion,
+runtime signing keys/service secrets, application integration, HTTPS routing and
+release acceptance open. Domain, DevOps organization/project, hosted build access
+and the exact Tunisia-time deadline were requested; no credentials are requested.
+
+Fresh local checks: frontend npm.cmd run build passed TypeScript and Vite
+production bundling. A Java 21 Maven package preflight with tests skipped could
+not begin compilation: offline resolution lacked the required Boot parent, and
+the normal attempt failed Maven Central access with Permission denied: getsockopt.
+This is unresolved dependency/network access, not an established source-code
+failure or a backend test result. Direct SSH to the recorded VM likewise failed
+at connection-level Permission denied before remote execution. Logs are under
+infrastructure/.state/deployment-20261102/. No runtime or Azure resource changed.
+
+Critical path: establish source/access/DNS and fresh host state; prepare reviewed
+VM profiles, fixed signing keys and per-service secret/OS isolation; implement
+and validate the GitHub-to-Azure-DevOps build/artifact/deployment path; complete
+HTTPS/frontend/Gateway/WebSocket routing; then verify synthetic workflow/denials,
+restart/reboot recovery and rollback. Use tested bulk handoffs to reduce manual
+overhead while keeping the guided workflow and security boundaries. A working
+demo tonight is conditional on readiness and live results; full completion is
+not promised and no application/release gate is marked complete. Phase 8 stays
+IN PROGRESS.
+
+2026-10-25 post-restart storage passed; JVM diagnostic unavailable (supplied output):
+SeaweedFS is active/running and enabled as new PID 3592 with NRestarts=0 and
+MemoryCurrent=116064256 bytes (about 110.7 MiB). All eight weed listeners remain
+127.0.0.1 and belong to PID 3592, establishing the post-restart service/socket
+checkpoint. Kafka remains PID 714 with loopback 9092/9093 and wildcard *:45313.
+The guarded JVM query stops at Matching JDK diagnostic tool is unavailable:
+no ManagementAgent.status operation ran and no JMX status was established.
+This does not invalidate storage or establish Kafka authentication failure.
+
+Use existing tools only: a whitelist of Kafka JVM command-line properties and
+Java release metadata (not full arguments/environment); a seven-byte, bounded
+loopback JRMI transport handshake (no remote invocation); and a Windows TCP
+connection test to the recorded VM address/port. OpenJDK 21 defaults to a local
+management connector that may use a wildcard socket yet reject remote peers.
+That is a candidate explanation, not a conclusion about this VM; runtime/flags,
+protocol and actual source-specific reachability still require the next outputs.
+Startup flags are not a full live system-property dump; extra Java-option
+environment or alternate management configuration is reported only as booleans.
+No JDK package installation, Kafka restart, firewall/NSG change or agent start is
+requested. Local syntax, safe-output and handshake-fixture checks pass; no live
+VM or external connection test was executed by the agent. Phase 8 stays IN PROGRESS.
+
+2026-10-25 SeaweedFS retained-data restart/cleanup passed (user-confirmed):
+the user replied correct next after the three-command service restart, retained
+object verification and owned-object cleanup batch. Record matching bytes after
+a controlled SeaweedFS restart and cleanup's expected object-absence/state-removal
+check as user-confirmed; raw PASS output and the new PID were not supplied.
+This closes the service-restart synthetic-storage checkpoint by user report.
+Actual VM reboot recovery, the real File Service SDK/runtime integration and
+broader Phase 8 acceptance remain open. Do not rerun prepare/cleanup or rotate keys.
+
+Prepared three read-only checks: post-restart SeaweedFS properties, all current
+TCP listeners, and a narrow Kafka ManagementAgent.status query. The JVM query
+uses systemd's current nonzero Kafka MainPID, confirms kafka.Kafka in that
+process's command line without printing it, selects jcmd from the same JDK and
+runs only the low-impact status operation as kafka. It prints only explicit
+agent/connection/host and selected JMX binding/security properties, suppressing
+connector URLs, credential properties, full arguments and raw errors.
+Kafka's upstream launch defaults include management flags, so JMX is a candidate
+explanation for *:45313, not yet a VM-established conclusion or exposure finding.
+No Kafka restart, management-agent start/stop or configuration change is requested.
+Local syntax/filter/target-guard checks pass; actual VM diagnostics are pending.
+Phase 8 stays IN PROGRESS.
+
+2026-10-25 signed storage preparation passed (user-confirmed):
+the user replied correct after the helper upload, prepare mode and follow-up
+service-state batch. Record signed upload/download, anonymous object denial,
+wrong-key denial, signed foreign-bucket denial and retained synthetic-object
+creation as user-confirmed; raw helper output was not supplied. The follow-up
+active/running PID 2993 and NRestarts=0 are also user-confirmed against the
+previous raw baseline. Do not infer persistence from those pre-restart checks.
+
+Prepared the next three commands: restart only seaweedfs.service, wait five
+seconds for component startup then run verify against the existing object,
+and run cleanup only after verify passes. The existing helper/state and exact
+credential pair are reused; prepare/upload are not repeated. A slow or failed
+startup/readback must stop before cleanup so retained evidence remains available.
+The wait is not a readiness assertion: verify must actually return matching bytes.
+All helper tests and the real-curl fixture already passed; only handoff syntax
+is rechecked for this unchanged helper. Actual VM restart/readback/cleanup,
+post-restart service properties, full VM reboot recovery, real File Service SDK
+integration and Java wildcard-listener identification remain pending.
+Phase 8 stays IN PROGRESS.
+
+2026-10-25 SeaweedFS runtime/listener/anonymous checks passed (supplied output):
+the service is active/running as PID 2993, NRestarts=0, started at
+2026-10-25 08:25:49 UTC, with MemoryCurrent=29859840 bytes (about 28.5 MiB).
+All eight intended TCP listeners belong to weed PID 2993 and bind 127.0.0.1:
+8333, 9333, 18080, 18888, 18333, 19333, 28080 and 28888. No additional weed
+TCP listener appears in the supplied all-listeners output. Unauthenticated S3
+root GET returns HTTP 403. These live checkpoints pass from supplied evidence;
+signed credentials, object bytes, foreign-bucket scope and persistence are not
+inferred from them.
+
+The same socket output shows Java PID 714 owning loopback Kafka 9092/9093 and
+a wildcard listener *:45313. Its purpose and effective network exposure remain
+unverified. Record a separate follow-up to identify that listener and assess its
+binding/NSG boundary; do not label it JMX or change/stop Kafka without evidence.
+
+Added scripts/azure_storage.py: fixed loopback S3 endpoint/bucket, root-only
+operator execution, existing credential readback and native curl SigV4 signing.
+Credentials are passed via curl's stdin configuration, never command arguments
+or a new credential environment. Curl defaults/proxies/redirect following are
+excluded and time/response-size bounds apply. The helper checks signed byte
+roundtrip, anonymous and wrong-key object denials, and a signed foreign-bucket
+HEAD denial. It creates the intended bucket only if absent and retains one
+uniquely marked synthetic object plus root-only non-secret probe state for the
+subsequent restart check. Repeat prepare refuses existing state. Verify is
+read-only; cleanup accepts only the marked synthetic path/payload, verifies
+object absence and removes its own state, never deleting a bucket or unrelated
+objects. Failed checks retain the state for diagnosis/recovery.
+
+Validation: all 12 test_azure_storage.py contracts pass, including denial failures,
+corrupt byte detection (including CRLF changes), unrelated-object preservation,
+repeat refusal, secret-output suppression and credential argument separation.
+A disposable loopback fixture independently verified actual native curl SigV4
+signatures and completed prepare/verify/cleanup with expected three denials.
+Evidence: infrastructure/.state/seaweedfs-validation/storage-probe-validation.json.
+This is local synthetic fixture evidence, not actual SeaweedFS/Azure acceptance.
+The VM upload/prepare, controlled restart/retained verification/cleanup, VM reboot,
+real File Service SDK integration and Java wildcard-listener review remain open.
+Phase 8 stays IN PROGRESS.
+
+2026-10-25 SeaweedFS initial startup passed (user-confirmed):
+the user replied correct after verify/reload, enable --now and the selected
+state/identity/memory readback. Record loaded/enabled, active/running, nonzero
+MainPID, seaweedfs user/group, NRestarts=0 and the intended memory limits as
+user-confirmed. Raw output, the numeric PID and actual memory usage were not
+supplied. This confirms the initial startup checkpoint by user report only;
+it does not establish stable sockets, authentication or object persistence.
+
+Prepared three read-only checks: follow-up service state with start timestamp,
+restart count and memory use; all listening TCP sockets so unexpected SeaweedFS
+ports are visible; and a bounded unauthenticated GET to loopback S3 with the
+response body discarded. Expect active/running, NRestarts=0, the eight configured
+SeaweedFS TCP ports bound to 127.0.0.1, and HTTP 403. Existing infrastructure
+listeners are also displayed and are not restarted or altered. HTTP 000 or a
+connection/timeout error is not an access-denial pass. HTTP 403 checks only this
+anonymous request; signed access, bad-key/foreign-bucket denial, object roundtrip,
+restart persistence and VM reboot recovery remain separate pending gates.
+Local Bash syntax passes; no live request or VM command was executed by the agent.
+Phase 8 stays IN PROGRESS.
+
+2026-10-25 SeaweedFS port preflight passed (supplied VM output):
+the requested eight-port ss query returned only its column header, with no
+listeners. This verifies availability of the checked ports at that instant.
+The preceding unit-creation and systemd-analyze outputs were not separately
+supplied, so do not infer their success from the port result. The next batch
+gates daemon-reload on a successful unit verification, then enables/starts only
+seaweedfs.service and reads selected non-secret service properties.
+
+Expected initial state is loaded/enabled, active/running, nonzero MainPID,
+User/Group seaweedfs, NRestarts=0, MemoryHigh=805306368 and MemoryMax=1073741824.
+These are expectations, not supplied results. Startup/boot enablement, stable
+process behavior, live sockets, authentication/denials, object roundtrip,
+persistence and reboot recovery remain pending. No VM command was executed by
+the agent. Local Bash syntax validation passes; no Linux runtime result is
+claimed. Phase 8 stays IN PROGRESS.
+
+2026-10-25 S3 authentication-file preparation passed (user-confirmed):
+the user replied correct after the three-command creation/metadata batch.
+Record /etc/seaweedfs root:seaweedfs 0750 and s3.json root:seaweedfs 0640 as
+user-confirmed; raw output and secret values were not supplied. The generated
+bucket-scoped credentials are retained. This does not establish active S3 auth.
+
+Prepared a three-command systemd batch: exclusively create a root-owned 0644
+seaweedfs.service, verify it with systemd-analyze, and inspect all eight intended
+TCP ports for conflicts. The unit runs the existing 4.48 binary as seaweedfs,
+uses /var/lib/seaweedfs for volume/master/filer metadata, and explicitly binds
+127.0.0.1. HTTP ports are 8333/9333/18080/18888; gRPC ports are
+18333/19333/28080/28888. Unused Iceberg, Lance and IAM APIs are disabled.
+The unit references the existing S3 file without embedding credentials, captures
+logs on stderr, limits memory with GOMEMLIMIT=768MiB/MemoryHigh=768M/MemoryMax=1G,
+restricts persistent writes to its data directory, uses private temp/devices and
+adds localhost-only IP filtering. IP filtering is defense in depth; support and
+effective runtime behavior still require VM checks. No new data directory,
+credential rotation, application startup or Azure resource is introduced.
+
+Local checks cover Bash syntax, unit/ExecStart structure and port/flag intent,
+complete heredoc capture, and refusal to overwrite an existing unit. They do not
+run Linux systemd-analyze or establish live isolation/readiness. VM unit creation,
+verification/port results, reload/start/enablement, actual socket bindings, S3
+positive/negative checks, restart persistence and app handoff remain pending.
+Phase 8 stays IN PROGRESS.
+
+2026-10-25 SeaweedFS existing-state inventory reviewed (supplied VM output):
+systemctl lists zero unit files matching seaweed/weed names. The process query
+for weed/seaweedfs prints no matching process. The bounded maxdepth-4 filename
+search under /etc, /opt, /home/azureuser and /var/lib/seaweedfs prints no matches
+and no errors in the supplied transcript. Together with the prior stat errors,
+this confirms the expected S3 paths are absent and no matching service, process
+or candidate configuration was found in the checked inventory. It does not prove
+absence under arbitrary names or outside the searched depth/directories.
+
+Proceed with the previously validated three-command S3 configuration batch;
+no reinstall of the binary, account recreation or data-directory reset is needed.
+The exclusive creation guard remains, preserving an unexpectedly existing file.
+Creation/metadata output, systemd configuration, live S3 checks and persistence
+remain pending. No VM mutation was executed by the agent. Phase 8 stays IN PROGRESS.
+
+2026-10-25 expected S3 configuration path absent (supplied VM output):
+sudo stat reports No such file or directory for both /etc/seaweedfs and
+/etc/seaweedfs/s3.json. This verifies absence at those exact paths only; it does
+not establish absence of an existing configuration elsewhere, a service unit,
+or a running process. The JSON inspection at the missing path is redundant and
+is skipped. Next read-only inventory covers matching unit names, process names
+without arguments, and candidate filenames under bounded relevant directories.
+No credential creation, account changes, storage startup or deletion is requested
+before reviewing that inventory. Phase 8 remains IN PROGRESS.
+
+2026-10-25 existing-state correction (user-directed):
+the user believes the S3 configuration steps may already have been completed
+and requested inspection. The saved records establish a prepared creation
+batch and local dry-run checks, not absence on the VM. Defer the creation
+batch until existing state is established; preserve any existing credentials.
+An agent read-only SSH attempt using the recorded key/address, strict host
+verification and noninteractive authentication failed before connection with
+ssh: connect to host 158.158.50.10 port 22: Permission denied. No remote
+command ran; this does not establish a missing file or failed SSH credentials.
+Prepared three read-only Ubuntu checks for file metadata, JSON identity/action
+summary and credential-presence booleans without secret values, and matching
+service-unit inventory. VM results are pending. Phase 8 remains IN PROGRESS.
+
+2026-10-25 SeaweedFS installation checks passed (user-confirmed):
+after the installed-version, account-record and filesystem-metadata checks,
+the user confirmed that SeaweedFS is correct and requested continuation.
+Treat the 4.48 installed binary, non-login account and protected persistent
+directory as user-confirmed; raw command output and numeric UID/GID were not
+supplied. This does not establish a running storage server or authenticated S3.
+
+Prepared a three-command batch to create /etc/seaweedfs as root:seaweedfs 0750,
+generate independent S3 credentials in an exclusively created root-managed
+s3.json, and inspect metadata without printing credentials. The one identity
+has Admin:sahha-medical-files only, preserving the File Service's existing
+head/create-bucket workflow while restricting its storage scope. The file is
+initially root-only 0600 and becomes root:seaweedfs 0640 after writing; an
+existing file is refused rather than overwritten or rotated. No anonymous
+identity or local-development credentials are used.
+
+Local validation covers Python/Bash syntax, JSON/credential shape, one-bucket
+scope, no secret output, exclusive creation and unchanged contents on a repeat
+attempt. Linux ownership/mode, actual creation, loopback listeners, systemd
+isolation, authenticated S3, persistence and application handoff remain VM gates.
+No VM command, service startup or new Azure resource was executed by the agent.
+Phase 8 remains IN PROGRESS.
+
+2026-10-18 Kafka provisioning/live verification passed (supplied VM output):
+the repaired verify run reports Plan: 0 new topics, 0 new service identities,
+0 missing ACL entries. All eight service logins and cluster-administration
+denials pass. The eight foreign-topic write denials, service publish/consume
+roundtrip and foreign-group denial pass, followed by the exact final Kafka
+application provisioning/checks PASS. This closes the operator provisioning and
+live-check checkpoint for the existing eight topics/identities/35 scoped ACLs.
+The helper's final ACL check and synthetic cleanup path completed without a STOP;
+do not infer a separate raw resource inventory or new cluster counters.
+
+Kafka no longer needs setup/retry commands. Per-service Spring Boot credential
+handoff and real domain event workflows remain deployment/integration work;
+VM reboot recovery and Phase 8 release exits remain open. All 19 local helper
+tests passed in the preceding repair task; no code changed or repeated test run
+is necessary for this supplied-success checkpoint.
+
+Historical 2026-10-18 installation handoff (user-confirmed on 2026-10-25):
+resume the preserved SeaweedFS 4.48 staging path
+/home/azureuser/sahha-seaweedfs-4.48.u9JNnC/weed. Installation/account/data-folder
+results were not supplied before Kafka was prioritized. Prepare three Ubuntu
+commands: root-owned executable installation, account lookup/create if absent,
+and service-owned persistent-directory creation. An existing seaweedfs account
+is preserved and displayed rather than deleted/recreated. Binary/account/file
+metadata and storage configuration/startup/authentication remain pending.
+No local app service or new Azure resource was started. Phase 8 stays IN PROGRESS.
+
+2026-10-18 Kafka helper ran on VM; consume assertion failed (supplied output):
+all eight auth/clinical/communication/file/notification/organisation/patient/
+scheduling login and cluster-administration denial lines are PASS. The helper
+then reports STOP: Synthetic service consume failed. This resolves the earlier
+execution ambiguity: the VM helper did run. It does not establish final message
+roundtrip/group-denial/cleanup acceptance or overall Kafka provisioning completion.
+The successful service lines also follow the helper's complete ACL/topic checks;
+this is code-path evidence, not a separately supplied full resource inventory.
+
+Found a deterministic verifier defect in the Kafka 4.3.1 CLI interaction:
+deprecated consumer.config/consumer-property aliases print notices to stdout,
+which the strict single-payload assertion rejects. Upstream ConsoleConsumerOptions
+source confirms this; the observed stop alone does not prove that the actual
+message was received. Corrected the helper to use command-config/command-property
+for producer and consumer calls, retaining exact payload and denial checks.
+No broker settings, passwords, permissions or data were loosened to fix the test.
+
+Added a regression model of CLI notice emission. Before the fix, the dedicated
+test failed and the existing full verification model raised the same consume
+STOP. After the fix, all 19 local unittest cases pass. Validated a small guarded
+VM patch: exact expected occurrences required, Python syntax compiled before
+write, corrected result equals repository helper, and unexpected input is left
+unchanged. Bash syntax also passes. Evidence:
+infrastructure/.state/kafka-tls-validation/cli-repair-validation.json.
+Prepared three commands: preserve helper backup, patch only its CLI flags, then
+run verify (not apply). Refreshed the complete paste artifact with corrected
+source for future fresh handoffs. Actual VM repair/message/group/final-PASS results
+remain pending. Existing accounts/passwords/business topics are retained; no local
+service starts, certificate/reformat round or further SeaweedFS step is requested.
+Phase 8 remains IN PROGRESS.
+
+2026-10-18 user requested the full Kafka script directly in chat:
+the user explicitly wants to paste/run the provisioning helper and finish Kafka
+before continuing SeaweedFS. This resolves the delivery-format ambiguity; no
+successful VM apply run is assumed. Prepared one Bash heredoc block that writes
+/home/azureuser/azure_kafka.py and runs its apply mode only if writing succeeds.
+The block contains the exact tested scripts/azure_kafka.py source; the quoted
+delimiter stays in column one, preserving Python indentation and literal secret
+provider references. No SCP upload or repository checkout is needed on the VM.
+This full-script request supersedes the three-command format for this handoff.
+
+Added non-secret progress at preflight and every five installed ACL entries to
+make the multiple CLI operations visible. All 18 local tests pass after this
+change. Python parsing, Bash wrapper parsing, delimiter placement and exact
+embedded-source equality passed. Paste artifact:
+infrastructure/.state/kafka-tls-validation/paste-kafka-setup.sh (473 lines).
+The artifact contains code only, no real credentials. No VM command was executed
+by the agent and no local app process was started. Live setup/verification and
+runtime credential handoff remain pending; Phase 8 remains IN PROGRESS.
+SeaweedFS's supplied archive/version checks are retained. Its system-install
+commands are not marked executed and further storage work waits for Kafka PASS.
+
+2026-10-18 SeaweedFS archive and binary version passed (supplied VM output):
+the SHA-256 check reports OK for
+/home/azureuser/sahha-seaweedfs-4.48.u9JNnC/linux_amd64.tar.gz. The extracted
+binary reports version 30GB 4.48 530be3e37337488ecc34d58441e0bc476e121c93
+linux amd64. This verifies archive integrity, extraction and version execution;
+it does not start storage or show a 30GB disk allocation.
+Prepared a three-command batch installing /opt/seaweedfs-4.48/weed as root:root
+0755, creating seaweedfs as a non-login system account/group and creating
+/var/lib/seaweedfs as seaweedfs:seaweedfs 0750. Command syntax is checked locally;
+actual VM creation/metadata results remain pending. Independent S3 credentials,
+loopback/systemd configuration, live storage/persistence and app integration are
+still open. The separate question about whether Kafka apply ran is pending;
+storage preparation can continue independently and does not establish Kafka
+application provisioning. All 18 local helper tests were rerun successfully.
+Phase 8 remains IN PROGRESS; no local service or new Azure resource was started.
+
+2026-10-18 Kafka evidence clarification after test-script location request:
+the user asked where the script for the "remaining 18 local tests" is located.
+Confirmed scripts/test_azure_kafka.py and scripts/azure_kafka.py exist and reran
+all 18 local tests successfully (18 tests, OK). These are portable helper tests,
+not 18 outstanding VM checks. The earlier "it passed correctly" was interpreted
+as a VM apply result without explicit command/final-PASS confirmation. That
+interpretation is now uncertain: bundled VM application topic/account/ACL
+provisioning must remain unverified until the user confirms the actual apply run.
+Previously established Kafka foundation/SASL evidence is unchanged. Asked whether
+the VM helper returned its final PASS; no destructive rerun/rotation requested.
+Storage architecture/disk/port evidence remains valid; SeaweedFS download and
+runtime outputs are still pending. Phase 8 remains IN PROGRESS.
+
+2026-10-18 storage preflight passed (supplied VM output):
+uname reports x86_64. The /var/lib filesystem is /dev/root with 61G total,
+3.9G used, 58G available and 7% usage. The supplied socket query contains only
+headers: no TCP listeners on 8333/9333/18080/18888/19333/28080/28888 at that time.
+Architecture, free-space and intended-port checks pass; no storage daemon has
+been installed or started by this work.
+
+Selected upstream SeaweedFS 4.48 for the VM, preserving local Windows 4.41.
+Reviewed the official latest-release redirect, release assets/digests and
+version-command source. Pinned linux_amd64.tar.gz and its published SHA-256
+4a7d108384d044d95212d1342cdda9533fa55842c1c9b41f606ca3c8a9561124.
+Prepared three single-line Ubuntu commands: fresh private directory plus HTTPS
+download, SHA-256 check, then extraction/version only after a matching digest.
+Commands run without sudo and do not install/start a system service. Actual
+download, hash and Linux binary execution remain pending. Command syntax is
+checked locally; live storage authentication/persistence/File Service integration
+and Phase 8 exit criteria remain open. No new Azure resource or local app startup.
+
+2026-10-18 bundled Kafka provisioning passed (user-confirmed):
+the user reported "it passed correctly" after the consolidated helper handoff.
+Record the bundled step as passed at that reported evidence level; no raw plan,
+resource inventory or verification output was supplied. Do not invent individual
+new runtime counters or independently verified logs. Kafka application topic,
+identity and scoped-ACL provisioning is no longer the active guided setup task.
+Spring Boot credential handoff and real domain event flows remain unverified
+until application runtime deployment. Phase 8 stays IN PROGRESS.
+
+Next dependency is private S3-compatible storage for File Service. Existing code
+uses SeaweedFS via the AWS S3 SDK; browsers access files through Gateway and File
+Service, not storage endpoints. Inspected FileStorageConfiguration,
+SeaweedFsObjectStorage, application properties and docs/LOCAL_SEAWEEDFS.md.
+Reuse the non-conflicting local layout: S3 8333, master 9333, volume 18080 and
+filer 18888; check associated internal ports 19333, 28080 and 28888 too. Config
+Server retains 8888 and Gateway 8080. No storage installation or startup has been
+performed. Prepare a three-command Ubuntu read-only architecture/disk/socket
+batch; outputs, release selection, authentication, systemd and signed/anonymous
+storage tests remain pending. Existing development credentials must not be reused
+on the VM. No new Azure service or application process is started.
+
+2026-10-18 Kafka setup consolidated after the user requested faster progress:
+the post-SASL service-state, controller no-certificate and wrong-SCRAM-password
+checks passed at the user's confirmation level; no raw counters/output were
+provided. Kafka installation, TLS/controller protection and technical SCRAM
+accounts are established. Application integration is still pending.
+
+Added scripts/azure_kafka.py with plan/apply/verify modes for the existing named
+VM and cluster only. Application source inspection identifies eight business
+topics, seven producer services and scheduling/notification consumers, requiring
+eight service identities. Audit has no Kafka integration in the current code.
+The helper creates missing one-partition/one-replica topics, independent root-only
+credentials and 35 exact loopback/literal ACL entries, including producer-only
+IdempotentWrite. It grants no topic Create, wildcard, administrative or superuser
+access to applications. Existing data, broker settings, credentials and unrelated
+ACLs are preserved; unexpected managed ACLs/topology/credentials stop the run.
+Reruns reuse saved secrets and do not re-register existing identities.
+
+Apply includes live checks for all eight logins/topic metadata and cluster-admin
+denials, eight foreign-topic write denials, an auth-to-notification synthetic
+message roundtrip and a foreign-group denial. Temporary test permissions, topic
+and any persisted test group target random resources created by that run and are
+cleaned up; no test payload enters a business topic. CLI errors/timeouts are not
+accepted as authorization passes. No restart, formatting or dependency install.
+Passwords travel only through root-private files or CLI stdin, never argv/env or
+console output. Service runtime access to these staged credentials remains open.
+
+Validation: 18 portable unittest checks passed on Windows, covering repository
+contracts, scoped ACLs, preserved credentials, no mutation in plan, apply reruns,
+secret transport, inventory parsing, denial classification and failure cleanup.
+POSIX ownership checks use fixtures/mocks and Kafka workflows use an API model;
+this is not live Kafka 4.3.1/Linux verification. The guide supplies a three-command
+PowerShell upload/remote-plan/remote-apply batch using the user's existing SSH key.
+Remaining Kafka operator time estimated at 30-60 minutes if the VM checks pass;
+this does not estimate the entire deployment or mark Phase 8 complete.
+
+2026-10-18 SASL activation/admin quorum passed (user-confirmed):
+the user confirmed expected installation/restart and administrator quorum results
+without raw output. Record positive TLS/SCRAM/admin-authorization/quorum evidence
+at that reported level; do not invent new PID, epoch or watermark values. Prepared
+three checks after this runtime change: service state/restarts, renewed controller
+no-certificate denial and broker wrong-password rejection using the existing admin
+identity/CA/hostname settings but a deliberately incorrect connection-only password.
+
+The password probe substitutes exactly one provider reference in memory and sends
+the modified client properties via stdin to a root administrative CLI. It neither
+reads/rotates the real password nor modifies the saved client file. It reports
+PASS only for nonzero exit plus SaslAuthenticationException and invalid-credential
+message evidence; success, timeout, connection failure and other SASL failures
+are not accepted. Unexpected output is retained under the root-only admin directory.
+Local mocked checks passed this classification, unchanged source client and
+missing-reference rejection. Linux/live rejection was subsequently user-confirmed
+on 2026-10-18 without raw output.
+Evidence: infrastructure/.state/kafka-tls-validation/wrong-scram-password-validation.json.
+Application identities/scoped ACLs and Phase 8 release acceptance remain open.
+
+2026-10-18 SASL artifact review passed (supplied VM output):
+server.sasl.properties is root:kafka 640 and the admin client.properties is
+root:root 600. The complete diff contains only the intended map change to
+BROKER:SASL_SSL/CONTROLLER:SSL, SCRAM-SHA-512 broker/inter-broker settings,
+listener-specific client-certificate requirements, broker JAAS secret reference,
+and node/broker/admin technical superusers. Existing default deny and other
+node/quorum/data/retention/TLS settings are preserved. Administrator allowlisted
+settings show SASL_SSL, SCRAM-SHA-512, the root-only secrets path, PEM trust at
+/etc/kafka/tls/ca.crt and https hostname verification.
+
+Prepared three activation commands: install the reviewed stage as root:kafka 640,
+restart Kafka, and query quorum status using the root-only SCRAM admin client.
+The admin CLI runs with a private cwd/LOG_DIR and a 90-second limit. Expect the
+existing cluster/voter with leader 1 and zero lag; epoch/watermark may advance.
+Actual activation and SCRAM authentication/authorization output remain pending.
+The before-scram TLS checkpoint is retained; no credential rotation or storage
+format is requested. A client error requires diagnosis before more changes and
+does not itself prove the broker failed. Negative login/ACL tests, application
+identities/integration and Phase 8 exit criteria remain open.
+
+2026-10-18 SASL staging/parser batch passed (user-confirmed):
+the user confirmed the expected broker stage/admin client creation and Kafka
+4.3.1 storage-info results without raw output. Creation and parser/storage
+recognition pass at that reported evidence level; exact new file metadata and
+full diff remain to be supplied. Prepared three read-only commands: stat both
+files, compare the broker stage with before-scram, and select non-secret client
+protocol/mechanism/provider-path/CA/hostname settings. The selection excludes
+JAAS/password fields. Expected diff includes only the intended SASL map,
+mechanism/JAAS, per-listener client-auth and technical-superuser changes.
+No active installation, restart, live SASL login or scoped ACL result is claimed.
+Phase 8 remains IN PROGRESS; activation follows actual artifact review.
+
+2026-10-18 SCRAM registration passed (user-confirmed):
+the user confirmed both technical registrations and the expected credential
+inventory without raw output. Record sahha-kafka-broker and sahha-kafka-admin
+with SCRAM-SHA-512/8192 iterations at that evidence level. Authentication via
+SASL_SSL is not yet enabled or tested. Prepared a three-command stage-only batch:
+create root:kafka 640 server.sasl.properties from the current TLS configuration,
+create root:root 600 administrator client.properties, then inspect the stage
+with the installed Kafka 4.3.1 storage tool. Neither file overwrites an existing
+stage; current config must still match before-scram before staging.
+
+The staged map uses BROKER:SASL_SSL and CONTROLLER:SSL. Broker client-certificate
+auth is explicitly none because clients authenticate with SCRAM; controller auth
+is explicitly required and keeps the node TLS identity/trust. Broker JAAS uses
+its password-provider reference. Technical superusers are the node CN, broker
+and Kafka administrator; no application service is a superuser. Default deny and
+all existing node/quorum/data/retention settings are retained. The separate admin
+client uses root-only SCRAM credentials, public CA trust and hostname verification,
+without the node private key or keystore password. SASL activation is deferred
+until staged metadata/diff/parser review; no restart is requested in this batch.
+
+Local fixture checks passed preservation, listener separation, bounded secret
+references, technical superusers, no overwrite and changed-checkpoint rejection.
+Actual Kafka clients 4.2.1 JAAS parsing on Java 21.0.12 accepted both login strings
+with synthetic secrets; this is not a Kafka 4.3.1 broker/runtime or real-password
+login test. POSIX owner/mode calls were mocked on Windows. Evidence:
+infrastructure/.state/kafka-tls-validation/sasl-staging-validation.json.
+VM creation/parser evidence, live SASL logins/denials/scoped ACLs and Phase 8
+exit criteria remain pending.
+
+2026-10-18 SCRAM password preparation passed (user-confirmed):
+the user confirmed expected checkpoint equality, independent secret-file creation
+and metadata results without pasting raw output. Retain that evidence level:
+checkpoint root:kafka 640, broker password root:kafka 640/64 bytes, administrator
+directory root:root 700 and admin password root:root 600/64 bytes. Prepared two
+separate registrations for sahha-kafka-broker and sahha-kafka-admin using
+SCRAM-SHA-512/8192 iterations, then a non-secret credential inventory.
+
+Registration uses root administrative CLI subprocesses, private cwd/LOG_DIR,
+umask 077 and the existing mTLS bootstrap client. Passwords are validated as exact
+64-character lowercase hex and sent only through stdin to --add-config-file
+/dev/stdin; no temporary credential file, secret argument or secret environment
+value is created. Kafka 4.3 source confirms file values use unbracketed
+iterations=8192,password=... (unlike --add-config shell syntax). Subprocess output
+is captured; failures save password-redacted diagnostics under the root-only
+admin directory and stop. Successful commands print only public identity summaries.
+
+Local mocked subprocess checks passed stdin format/identity/TLS arguments, no
+secret argv/output, redacted failure logs and malformed-secret rejection before
+network calls for both roles. Actual Linux stdin/CLI/API mutation is not yet
+verified. Evidence: infrastructure/.state/kafka-tls-validation/scram-registration-validation.json.
+This batch will change SCRAM records in Kafka metadata; it does not enable SASL
+listeners, grant new superuser privileges, restart or reformat Kafka. VM outputs,
+actual SCRAM logins/scoped ACLs and Phase 8 exits remain pending.
+
+2026-10-18 controller/hostname negative tests passed (supplied VM output):
+controller port 9093 negotiated TLS 1.3 with verified node certificate, then
+rejected the absent client certificate with alert 116/certificate required.
+Broker wrong-host.invalid verification failed with error 62/hostname mismatch
+and certificate verify failed. These are the intended specific rejections;
+server Verification: OK alone was not used as denial proof. The protected
+before-scram copy command completed without output; byte equality and metadata
+will now be verified, since non-overwriting copy can preserve an existing target.
+
+Prepared three commands: compare current/checkpoint bytes, generate independent
+32-byte random secrets encoded as 64 ASCII hex characters without printing them,
+and stat the checkpoint/secret paths. Broker password is root:kafka 640 under
+/etc/kafka/secrets; admin password is root:root 600 under root:root 700
+/etc/sahha/kafka-admin. Existing password files cause a stop before generation;
+exclusive opens also refuse overwrite. These are filesystem credentials for
+later technical identities sahha-kafka-broker and sahha-kafka-admin, not yet
+registered Kafka SCRAM users or application service accounts. No listener,
+service, cluster metadata or ACL change is requested in this batch.
+
+Local checks passed distinct 64-byte hex secrets, no newline/disclosure and
+preservation of existing files, including an admin-only partial existing state.
+POSIX owner/mode calls were mocked on Windows; actual VM stat is required.
+Evidence: infrastructure/.state/kafka-tls-validation/scram-password-preparation-validation.json.
+VM checkpoint/secret outputs, SCRAM provisioning and Phase 8 exits remain open.
+
+2026-10-18 service/socket/broker certificate denial passed (user-confirmed):
+the user confirmed the expected results of all three checks; raw output was not
+pasted. Record active/running and zero automatic restarts, loopback-only Kafka
+ports, and the intended broker certificate-required alert at that evidence level.
+Prepared controller no-certificate and broker wrong-hostname probes (10-second
+bounds), plus a non-overwriting before-scram configuration checkpoint. Expected
+errors are deliberate test outcomes; timeout/refusal alone is not passing proof.
+OpenSSL 3.0 hostname verification/abort semantics were reviewed. VM probe/copy
+results and checkpoint byte equality/metadata remain pending; no restart or
+credential provisioning is requested. SCRAM, application ACLs and Phase 8 exits
+remain open.
+
+2026-10-18 initial live TLS quorum check passed (supplied VM output):
+metadata-quorum.sh with the SSL bootstrap client configuration returned cluster
+8GgFebaBSvCO9YkQUXSiNg, leader 1, epoch 5, high watermark 44177, follower lag 0
+and lag time 0. CurrentVoters contains only node 1, directory
+VlrLTBNKQYaDtb3NUabsWQ at CONTROLLER://127.0.0.1:9093; observers are empty.
+This is live positive TLS/AdminClient/quorum evidence using the existing node
+identity, protected keystore password, explicit CA trust and hostname checking.
+Individual install/restart outputs were not pasted; do not separately claim
+observed execution/status of those commands. Runtime stability/socket exposure
+and mandatory client-certificate denial are the next checks; full TLS/ACL/SCRAM
+acceptance and Phase 8 exits remain open.
+
+Prepared a three-command read-only batch: systemctl state/PID/start/restarts,
+loopback port bindings for 9092/9093, and a bounded OpenSSL TLS 1.3 connection with
+CA/IP verification but no client certificate. The negative test keeps reading
+past stdin EOF to observe the server alert, with a 10-second external timeout.
+Expected alert is certificate required (TLS alert 116); a generic timeout,
+connection refusal or server-verification error is not passing rejection proof.
+A preliminary Verification: OK line refers to server trust and does not by itself
+show client rejection. OpenSSL 3.0 docs and OpenJDK 21 TLS 1.3 source were reviewed
+for these semantics. No VM negative test was executed locally or claimed passed.
+
+2026-10-18 staged cleanup and final diff review passed (supplied VM output):
+exact cleanup removed the three confirmed listener fragments. Refreshed Kafka
+storage info reports unchanged cluster 8GgFebaBSvCO9YkQUXSiNg, directory
+VlrLTBNKQYaDtb3NUabsWQ, node 1/version 1 without problems. The complete supplied
+unified diff contains only old listener/fragment removal and the intended TLS
+bootstrap block. Other process/node/quorum/data/internal-topic/retention settings
+are preserved. The new block binds broker/controller to loopback, maps both to
+SSL, advertises only BROKER, requires client certificates, uses the bounded
+password provider and existing PKCS12/PEM material, and enables StandardAuthorizer
+with default deny and only User:CN=sahha-kafka-node as bootstrap superuser.
+
+Prepared three VM commands: install the reviewed stage as active root:kafka 640,
+restart only Kafka, then describe the quorum using bootstrap-client.properties
+through the broker endpoint. Official Kafka 4.3 source confirms --command-config
+is a top-level option before describe and is passed to the AdminClient. This
+batch now requests actual activation; it is not claimed executed yet. Expect the
+existing cluster/leader/voter identity and zero follower lag; epoch/watermark may
+advance. A successful client status is initial positive TLS/client-auth/quorum
+evidence, not completion of plaintext/no-cert/hostname/ACL denial tests or SCRAM.
+
+The original before-auth backup, source PKI and initialized data are retained.
+A restart briefly interrupts Kafka; stop on command errors and diagnose actual
+service/client results before further security changes. No data formatting,
+credential provisioning or release/Phase 8 completion is requested or claimed.
+
+2026-10-18 explicit TLS client recovery passed (supplied VM output):
+source diagnostics identify staged listener fragments at line 8 ':9093', line 10
+'//127.0.0.1:9093', and line 12 'ER:PLAINTEXT', each with leading spaces. These
+are consistent with the earlier split/truncated listener edits and explain the
+custom '='-only reader failure. Explicit client creation completed successfully.
+Both server.tls-bootstrap.properties and bootstrap-client.properties are now
+verified root:kafka 640. This verifies artifact creation/metadata, not live TLS.
+
+Prepared a three-command batch to remove only the three exact reported fragment
+lines from the stage, re-run Kafka storage info on that changed configuration,
+and review the full unified diff against the retained before-auth backup. The
+cleanup requires each reported fragment exactly once and aborts before writing
+if that precondition fails. All other bytes are preserved; actual listener and
+protocol values, comments and password references must remain. No active config
+or original backup is edited and no restart/format operation is requested.
+
+Local disposable checks passed exact-line removal and preservation of settings,
+comments and provider references; missing/duplicate fragment cases were rejected
+without modifying the staged fixture. Evidence is at
+infrastructure/.state/kafka-tls-validation/listener-fragment-cleanup-validation.json.
+VM cleanup, refreshed parser/storage results and full diff review remain pending.
+A diff exit code of 1 is expected for these changes; no live TLS/ACL/SCRAM or
+Phase 8 completion is claimed.
+
+2026-10-18 bootstrap client creation failed (supplied VM traceback):
+the previous inline Python reader raised ValueError: dictionary update sequence
+element #3 has length 1; 2 is required. It attempted to split every nonblank,
+non-comment line on '='; at least one selected line lacked that separator.
+The actual line/content is not yet known and must not be assumed to be EOF,
+a BOM or another specific artifact. Failure occurred while building settings,
+before os.open or any write in this attempt. Metadata/diff outputs were not
+supplied and remain pending. Existing staged parsing success still stands, but
+does not establish that every source line matches the custom reader's assumption.
+
+Prepared a three-command recovery: list numbered nonblank/non-comment lines
+without '=', create the TLS client directly from explicit reviewed settings
+without parsing the broker file, and stat the staged/client configuration files.
+Password references and bounded provider/CA/hostname settings are retained.
+Exclusive creation still refuses to overwrite an existing client file. Diagnose
+and review the complete staged configuration before active installation/restart;
+do not silently remove unknown lines or claim runtime security is verified.
+
+Local reproduction matched the separatorless-line ValueError at sequence element
+3 and confirmed failure before output-file creation. The corrected command passed
+explicit TLS settings, literal password references, bounded provider, preservation
+of broker source and refusal to overwrite an existing client. POSIX owner/mode
+operations were mocked on Windows; actual VM metadata and live TLS remain pending.
+Evidence: infrastructure/.state/kafka-tls-validation/bootstrap-client-parser-repair-validation.json.
+
+2026-10-18 mutual-TLS staging passed (supplied VM output):
+secret directory is root:kafka 750 and keystore.password is root:kafka 640.
+The staging command completed with TLS bootstrap configuration staged. Kafka
+4.3.1 storage info successfully parsed the staged configuration as kafka and
+found existing /var/lib/kafka/data metadata: cluster 8GgFebaBSvCO9YkQUXSiNg,
+directory VlrLTBNKQYaDtb3NUabsWQ, node 1, version 1, with no reported problems.
+This verifies configuration parsing and storage recognition, not live TLS or
+ACL enforcement. Staged file metadata remains to be supplied independently.
+
+Prepared a three-command batch to create a protected bootstrap TLS client file
+from the staged provider/keystore/trust/hostname settings, stat both configuration
+files, and review a unified diff against the original backup. The client file
+contains password references rather than secret values; existing node identity
+is for internal/bootstrap use, not application services. Creation is exclusive,
+missing required source settings fail before a file is created. A diff exit code
+of 1 means differences were found and is expected in this review. No active
+configuration installation, restart or SCRAM provisioning is requested yet.
+
+Local disposable checks passed explicit TLS identity/CA/hostname settings,
+literal password references, bounded provider settings, exclusion of broker-only
+properties, existing-file preservation and incomplete-source rejection. Unix
+owner/mode calls were mocked on Windows; actual VM metadata/client authentication
+remain pending. Evidence: infrastructure/.state/kafka-tls-validation/bootstrap-client-validation.json.
+Phase 8 stays IN PROGRESS; its existing end-to-end/CI/reproducibility exits remain
+open. The next controlled restart will follow review of these prepared artifacts.
+
+2026-10-18 unattended keystore/backup/SCRAM preflight passed (supplied VM output):
+Java keytool as kafka read the existing password file without a password prompt
+and reported the expected sahha-kafka-node PrivateKeyEntry and chain length 2.
+Node/CA fingerprints and certificate details match the prior runtime inspection.
+Silent cmp confirms active and before-auth backup bytes match; the completed
+Kafka user inventory returned no entries or errors, establishing no existing
+SCRAM credentials listed. Secret-file ownership/modes still need supplied stat
+output. Prepared a three-command batch to inspect those modes, create a separate
+server.tls-bootstrap.properties, then run Kafka storage info against that staged
+configuration without formatting or starting a second broker.
+
+Security decision: first use mutually authenticated TLS on both loopback broker
+and controller listeners, with StandardAuthorizer/default deny and only the
+existing node certificate principal as bootstrap superuser. This enables later
+SCRAM provisioning over authenticated TLS, then SASL_SSL application access;
+application services will not receive the node private key or superuser access.
+The staged configuration advertises only the broker listener, retains existing
+node/quorum/data/retention settings, and resolves the keystore password through
+the bounded DirectoryConfigProvider. It refuses an existing stage destination or
+an active config that differs from the original backup. No live configuration
+replacement, restart or credential provisioning occurs in this batch.
+
+Synthetic local checks passed retention/data preservation, unique security
+replacements, literal provider references, active/backup preservation, no stage
+overwrite and rejection after active-config modification. POSIX owner/mode calls
+were mocked on Windows; actual VM stat and Kafka parser results remain required.
+Evidence: infrastructure/.state/kafka-tls-validation/stage-tls-validation.json.
+Live TLS/ACL behavior and all Phase 8 exit criteria remain open.
+
+2026-10-18 password-file preparation handoff (results not supplied):
+the user requested the next step after the protected secret-file batch without
+pasting creation/stat output. Do not yet mark file creation or Linux metadata as
+verified. Prepared Java keytool access as kafka using -storepass:file, a fresh
+comparison of active configuration with the retained before-auth backup, and a
+read-only Kafka SCRAM identity inventory. Official Java 21 documentation confirms
+file-based password input; Apache Kafka 4.3 documentation/source confirms that
+user descriptions list mechanisms/iterations without passwords. No output from
+cmp is the expected equality result; no SCRAM entries are expected if none exist.
+All VM results remain pending. No broker configuration, storage, credentials,
+listener security or ACL enforcement is changed or claimed complete.
+
+2026-10-17 broker preflight passed (supplied VM output):
+combined broker/controller node 1 uses loopback PLAINTEXT ports 9092/9093,
+controller bootstrap 127.0.0.1:9093 and /var/lib/kafka/data. Advertised listeners
+currently include both endpoints. Kafka is active/running, PID 709, NRestarts 0;
+active and before-auth backup files are root:kafka 640. Prepared root-managed
+/etc/kafka/secrets and hidden password capture into keystore.password, validated
+against the installed PKCS#12 before exclusive creation. DirectoryConfigProvider
+will later read the exact file contents with an explicit allowed-path restriction.
+Local synthetic tests passed correct/wrong/empty password handling, no overwrite,
+exact bytes/no newline and non-disclosure; Unix owner/mode operations were simulated
+on Windows and require actual VM stat verification. Private evidence is under
+infrastructure/.state/kafka-tls-validation/password-store-validation.json.
+Password-file creation and provider/TLS/SCRAM/ACL activation remain pending;
+no live broker configuration is changed in this preparation batch.
+
+2026-10-17 runtime node keystore recovery verified (supplied VM output):
+the corrected runtime .p12 is root:kafka 640, 5780 bytes. Java keytool executed
+as kafka from /var/lib/kafka reports alias sahha-kafka-node, PrivateKeyEntry and
+chain length 2. Supplied certificate details match the inspected node/CA identities,
+4096-bit RSA keys, SHA256withRSA, localhost/127.0.0.1/::1 SANs, node CA:false,
+serverAuth/clientAuth and signing/encipherment usage; the CA has CA:true/pathlen:0
+and certificate/CRL signing usage. Runtime installation, effective account access
+and Java recognition now pass on actual output. The .p1/source files are retained.
+Prepared three read-only broker preflight commands selecting non-secret connection
+settings, service state and active/backup metadata. Reviewed Kafka 4.3 listener
+separation and support for PKCS12 keys with PEM CA trust. No broker TLS/SCRAM/ACL
+configuration or live authentication result is claimed yet.
+
+2026-10-17 runtime keystore filename mismatch identified (supplied VM output):
+the staged kafka-node.p12 exists as root:root 600, 5780 bytes; /etc/kafka/tls is
+root:kafka 750. The directory listing shows runtime kafka-node.p1, while the
+expected kafka-node.p12 is absent. The differently named file's contents have
+not been verified. Prepared copying the previously verified staging keystore to
+the correct runtime .p12 name with root:kafka 640, followed by size/metadata and
+Java-account readback checks. Preserve the .p1 file and all existing source
+material; no key regeneration or rename of unverified files is necessary.
+Recovery and runtime checks remain pending; live TLS/SCRAM/ACLs are unchanged.
+
+2026-10-17 runtime keystore verification failed (supplied VM output):
+stat reports /etc/kafka/tls/kafka-node.p12: No such file or directory. This
+overrides the earlier installation acknowledgement: runtime installation is not
+verified. Stop the previous cmp/keytool batch and diagnose the actual paths.
+Prepared independent read-only checks of the staged .p12, runtime directory and
+one-level file listings to distinguish a missing copy, filename mismatch or
+missing directory. Actual diagnostics are pending; no key regeneration,
+certificate reissue, Kafka reformat or runtime configuration change is required
+by this inspection. Existing source material is retained.
+
+2026-10-17 node keystore installation reported (later verification failed):
+the user initially confirmed the runtime copy was installed. Raw installation
+output was not supplied; subsequent stat output shows the destination is missing.
+At the user's explicit request, continue with batches of three
+commands, explaining only each command's purpose, why it is needed and expected
+output; this replaces the earlier one-command/flag-by-flag presentation.
+Prepared read-only runtime keystore checks: root:kafka 640 metadata, cmp against
+the verified staging copy and Java keytool readback as kafka from /var/lib/kafka.
+Batch results and all live TLS/SCRAM/ACL verification remain pending. The current
+deployment estimate remains a planning range; batching reduces handoff overhead
+without establishing faster integration or completed acceptance gates.
+
+2026-10-17 Kafka Java keystore inspection passed (user-confirmed):
+the user confirmed the expected node alias, PrivateKeyEntry and two-certificate
+chain; raw output was not pasted. Prepared installation from root-only PKI
+staging to /etc/kafka/tls/kafka-node.p12 with root:kafka 640. Installation,
+runtime metadata/access and all live TLS/authentication checks remain pending.
+At the user's request, recorded a planning estimate of 20-35 focused hours for
+remaining VM integration, HTTPS, Azure DevOps CI/CD and deployment acceptance.
+This is an estimate for the existing demonstration scope, conditional on access,
+DNS readiness and integration/fix effort; it is not a completion commitment.
+The known booking-retry-after-rescheduling gate and other Phase 8 exits stay open.
+
+2026-10-17 Kafka keystore integrity/structure inspection passed (user-confirmed):
+the user confirmed the expected OpenSSL summary without errors; raw output was
+not pasted. Password/integrity and container structure checks pass at that
+evidence level. Prepared Java keytool -list -v inspection of the same PKCS#12
+alias to confirm Java recognises a private-key entry and its two-certificate
+chain. The password remains private and is entered only at the tool's prompt.
+VM Java inspection, metadata, runtime installation and live TLS remain pending.
+
+2026-10-17 Kafka node keystore export completed (user-confirmed):
+the user confirmed the expected interactive export result; no raw output or
+password was supplied. Prepared read-only OpenSSL PKCS#12 integrity/structure
+inspection with -info -noout. It uses the same password at a hidden import prompt
+and should show MAC/algorithm details, two certificate bags and a shrouded key
+bag. This does not expose key material or establish live broker TLS. The VM
+inspection result, metadata, Java inspection and runtime installation remain
+pending; the staging directory remains root-only.
+
+2026-10-17 Kafka-account CA readback passed (user-confirmed):
+the user confirmed the expected Sahha Kafka Demo CA subject/issuer readback as
+the kafka OS account; raw output was not pasted. Effective account read access
+and public-certificate parsing pass from that confirmation. Prepared interactive
+PKCS#12 export of the existing node material, with public CA chain and alias
+sahha-kafka-node, staged under /etc/sahha/kafka-pki. The password is entered at
+OpenSSL's hidden prompts and retained privately for later runtime configuration.
+Reviewed OpenSSL 3.0 export options. A disposable local OpenSSL 3.6.0/Java 21
+check passed export, integrity read, Java private-key entry, alias, two-certificate
+chain and wrong-password denial; test material was removed. Private evidence is
+in infrastructure/.state/kafka-tls-validation/pkcs12-export-validation.json.
+VM OpenSSL 3.0.13 export, keystore inspection/installation and live TLS remain
+pending; local validation is not a claim of VM completion.
+
+2026-10-17 Kafka runtime CA metadata verified (user-confirmed):
+the user confirmed root:kafka 640 for /etc/kafka/tls/ca.crt; raw output was not
+pasted. Prepared a read-only OpenSSL x509 readback under sudo -u kafka to check
+effective file access and parse the public certificate's subject/issuer.
+The readback result and all runtime TLS listener/authentication configuration
+remain pending. Source CA signing material remains in the root-only PKI directory.
+
+2026-10-17 Kafka runtime TLS directory verified (user-confirmed):
+the user confirmed the expected root:kafka 750 metadata; raw output was not
+pasted. Prepared installation of the public ca.crt into that separate directory
+with root:kafka 640. Only public CA material is copied; ca.key and the source
+PKI permissions remain root-controlled. The copy, its runtime metadata/readback
+and all broker TLS/authentication configuration remain pending user evidence.
+
+2026-10-17 Kafka PKI ownership and permission check passed (supplied output):
+the user supplied root:root 700 for /etc/sahha/kafka-pki, root:root 600 for both
+private keys and root:root 644 for both public certificates. Root-only PKI access
+and private-key modes are verified. Prepared creation of /etc/kafka/tls with
+root:kafka 750 so root manages the directory and Kafka can read/traverse it.
+Directory creation and metadata verification remain pending user evidence;
+no source PKI permissions, keys or broker configuration are changed by this task.
+
+2026-10-17 Kafka certificate checks completed by user confirmation:
+the user confirmed the expected error from the deliberately incorrect hostname
+check; raw error text was not pasted. Together with the previous positive
+confirmations, the planned certificate-file checks are complete at that evidence
+level. Prepared read-only metadata inspection of the PKI directory, both private
+keys and both public certificates. The CA signing key remains root-only; Kafka
+will receive separate runtime node credentials and public trust material.
+Metadata output, runtime TLS files, broker authentication and ACLs remain pending.
+
+2026-10-17 Kafka TLS client-purpose verification passed (user-confirmed):
+the user confirmed the expected OK result of the strict sslclient-purpose check;
+full output was not pasted. Prepared the final certificate identity check with
+the deliberately absent hostname wrong-host.invalid. Hostname mismatch and
+verification failure are the expected passing evidence for this negative case;
+the VM result is pending. Certificate inspection and the positive checks do not
+establish live Kafka TLS, client authentication or ACL enforcement.
+
+2026-10-17 Kafka IPv6 certificate verification passed (user-confirmed):
+the user confirmed the expected OK result of strict chain, TLS server-purpose
+and ::1 IP SAN verification; full output was not pasted. Server identity checks
+for localhost, 127.0.0.1 and ::1 are now user-confirmed. Prepared the separate
+sslclient-purpose check, reviewed against official OpenSSL 3.0 usage requirements.
+Its VM result and the negative-name check remain pending. No runtime TLS or
+Kafka authentication configuration is changed or claimed verified.
+
+2026-10-17 Kafka IPv4 certificate verification passed (user-confirmed):
+the user confirmed the expected OK result for strict chain, TLS server-purpose
+and 127.0.0.1 IP SAN verification; full output was not pasted. Prepared the
+equivalent ::1 IPv6 check using the same documented -verify_ip option.
+Its VM result, client-purpose and negative-name checks remain pending. These
+are certificate-file checks, not runtime TLS/authentication acceptance.
+
+2026-10-17 Kafka localhost certificate verification passed (user-confirmed):
+the user confirmed the expected OK result of the strict chain, TLS server-purpose
+and localhost hostname check. Full command output was not pasted. Recorded that
+confirmation without claiming runtime TLS installation. Prepared the separate
+127.0.0.1 IP SAN check, reviewed against OpenSSL 3.0 verification documentation;
+its VM result is pending. IPv6/client-purpose/negative-name checks follow.
+Existing keys, certificates, Kafka storage and running configuration are retained.
+
+2026-10-17 manual Azure deployment resumed (user-requested):
+reviewed the project scope, Phase 8 exit criteria and saved VM checkpoint.
+The existing Kafka endpoint certificate passed contents inspection on October 12;
+chain, server-purpose and localhost identity verification remain the next VM step.
+Rechecked the prepared command against OpenSSL 3.0 documentation and clarified
+that -CAfile supplies the Sahha CA without disabling other default trust sources.
+No command has been executed on the VM in this resumed session; no keys,
+certificates, Kafka data or runtime configuration have been changed. Continue
+one command at a time, with explanations and user-supplied output as evidence.
+
+2026-10-14 attestation mobile-viewer compatibility repair completed:
+the user's latest Downloads image shows garbled characters only in the two
+edited lines of the previous export. Those lines reused extracted Type 1 subsets
+as composite fonts; desktop rendering had not revealed the phone-viewer problem.
+Rebuilt them from the untouched original with a complete embedded Times New Roman
+TrueType font and WinAnsi encoding. Saved the replacement as
+Downloads/Mohamed_Fares_JEBALI_attestation_final.pdf. Both MuPDF and independent
+PDFium render and extract the corrected text; all other text and unaffected
+regions are preserved, and the original hash is unchanged. Visually inspected
+the PDFium result; an actual phone retest remains unverified. Evidence is under
+infrastructure/.state/pdf-correction/mobile-repair. The earlier _corrige copy is
+superseded. No runtime/VM changes; the saved VM resume task remains unchanged.
+
+2026-10-14 internship attestation correction completed (user-requested):
+created Downloads/Mohamed Fares JEBALI_corrige.pdf from the supplied one-page
+attestation. Replaced both Monastir references with Tunis and removed the entire
+HR-director/administration title; retained the signature/stamp label. Preserved
+the original PDF. Validation confirms one page, both replacements, title removal,
+all remaining text and identical pixels outside the edited lines. Inspected the
+rendered result; private evidence is in infrastructure/.state/pdf-correction.
+No application/runtime or VM changes; the saved VM resume task remains unchanged.
+
+2026-10-14 local project shutdown completed (user-requested):
+stopped the verified Vite process and all twelve ownership-checked native backend
+services. Shut down the user-owned Redis helper and stopped the verified SeaweedFS
+process; the recorded Kafka JVM/batch launcher had already exited. No listeners
+remain on project/frontend or session-helper ports. Existing PostgreSQL Windows
+service is retained, along with all database/object/broker data and logs.
+Recorded private evidence in infrastructure/.state/local-run/shutdown-summary.json.
+Native status reports all twelve services DOWN/unmanaged; no application code or
+VM changes are part of shutdown. The saved VM resume task remains unchanged.
+
+2026-10-14 internship cover wording revision completed (user-requested):
+replaced graduation/degree headings with Engineering Internship Report and
+Engineering Internship; removed the academic-supervisor field from the current
+PDF/Word cover, administrative source and English Markdown. Updated the baseline
+generator's footer and cover-structure check so regeneration retains this choice.
+Current filenames end in _ESPRIT_Internship. Native opaque document shapes cover
+the old wording embedded in the original artwork; the original file is retained.
+Validation: 30 PDF pages/bookmarks; all 29 body pages remain textually and visually
+identical; Word body XML is unchanged. Filled fields, editable replacement
+headings, removal checks, page bounds, original/baseline hashes and Word structure
+pass. Rendered cover was inspected. Existing report body and runtime are unchanged.
+
+2026-10-14 ESPRIT cover update completed (user-requested):
+located Downloads/Page Garde Rapport Stage(Ang).docx. Its third-page cover uses
+the embedded ESPRIT artwork and six anchored objects; two stored page boundaries
+identify it after the approval form and second page. Working from a private copy
+with the original hash recorded. Word's isolated read-only renderer stalled and
+was closed without touching the user's Word windows. Reusing original artwork,
+native text boxes and their positions. Created English PDF/Word files ending in
+_ESPRIT, cover artwork/geometry assets and validation_esprit_cover.json, with
+scripts/apply_esprit_report_cover.py for regeneration. Filled Sahha title, student
+name/ID/class, company, supervisor contacts and the confirmed two-month period.
+Academic supervisor remains unspecified; academic-year confirmation is still open.
+The company-name/contact block replaces the unsupplied company-logo placeholder.
+Validation: exact 30 PDF pages and 30 bookmarks, all 29 body pages identical in
+text and pixels, Word body XML unchanged and native editable cover fields present.
+Original template and previous English PDF/Word hashes are unchanged. Cover text
+fits its boxes/page; rendered cover was visually inspected. Word section and
+image relationships pass structural checks; its rendered pagination is not claimed.
+No application, local runtime or VM changes are part of this document revision.
+
+2026-10-13 local startup completed (user-requested):
+PostgreSQL 18 was already running; packaged backend sources pass the timestamp
+freshness preflight. Started user-owned loopback Redis after Windows denied
+Memurai service control, existing SeaweedFS with retained objects, native Kafka
+and the Vite frontend. Kafka recovery required clearing read-only attributes on
+168 checkpoint/deleted files and runtime-only retention/cleaner overrides to
+avoid its Windows index-renaming failure; no manual data deletion or reformat.
+Kafka quorum has leader 1 and zero follower lag. Browser login renders HTTP 200
+with zero page errors; the Vite-to-Gateway session request returns the expected
+401 without credentials. All twelve managed backends report liveness, readiness
+and aggregate health UP, discovery registrations and native-v1 configuration.
+All 108 existing read-only operational assertions pass, including denial of
+non-public Actuator paths. Documented event publishers/consumers are enabled;
+the synthetic clean hook is disabled for this interactive run. Frontend runs at
+http://localhost:5173/login and Gateway at 127.0.0.1:8079. Runtime PID records,
+logs, health evidence and screenshot are under infrastructure/.state/local-run
+and native. Existing PostgreSQL databases and SeaweedFS filer metadata are reused.
+No new build, full clinical workflow acceptance or VM validation is claimed.
+
+2026-10-12 English report translation completed (user-requested):
+created report_30_pages_en.md, Sahha_Internship_Report_30_Pages_EN.pdf and
+Sahha_Internship_Report_Editable_EN.docx. All chapters, tables, captions, diagram
+labels, headers and metadata are English; ten English SVG/PNG diagrams are under
+diagrams/en. Confirmed student/company/supervisor details, two-month period,
+scope and dated evidence are retained. French source/PDF/Word and diagrams remain
+references; SHA-256 checks confirm the French PDF/Word are unchanged. Preserved
+the French validation record as validation_fr.json and updated the current index
+in English. Added --report-only to reuse and revalidate the already open journal.
+Validation: exactly 30 PDF pages, 30 bookmarks, 29 explicit Word page breaks and
+ten Word illustrations; every heading, paragraph and table cell is rendered in
+PDF and Word. French/English chapter/block structures, table dimensions/figures,
+diagram identities and reference URLs match. English SVG labels/fonts/XML,
+page bounds, supplied identity fields, journal and template preservation pass.
+Reviewed all pages in a montage and full-size cover, permissions, private-file,
+results, deployment, CI/CD and references pages. Word's rendered pagination is
+editor-dependent; the PDF remains the 30-page reference. No VM/application work.
+
+2026-10-12 student name and class update completed (user-confirmed):
+filled Mohamed Fares Jebali and class 4SAE2 in the journal, French PDF/Word report
+and editable sources; retained level 4SAE, identifier, company, supervisor and
+two-month period. The current journal filename ends in
+_211JMT4937_Mohamed_Fares_Jebali_EN.pdf; prior opened copies are retained.
+Validation passes ten administrative values across all three deliverables,
+student-name placeholder removal, author metadata, exact 30/6 page counts, 45
+dated entries, ten diagrams and original/supervisor preservation. Both covers
+were visually inspected. Academic supervisor, academic-year confirmation and
+signatures remain open; no VM or application change occurred.
+
+2026-10-12 supervisor clarification completed (user-confirmed):
+the user confirmed that Zouaii.tarek@gmail.com and the same supplied contact
+phone, 97 889 425, belong to company supervisor Zouaii Tarek. Assigned these
+values to the supervisor fields in the journal and French PDF/Word report and
+updated the editable JSON, Markdown and README. The new journal filename ends
+in _211JMT4937_supervisor_EN.pdf, retaining previously opened copies. The company
+telephone remains 29 586 525; student name and academic supervisor are still
+unspecified. Validation passes eight administrative fields across the journal,
+report PDF and Word; clipped-field checks confirm the supervisor name/email/
+phone are in the correct journal fields and the contact-owner placeholder is
+removed. Existing page/day/diagram, bounds and original/supervisor preservation
+checks pass. Both rendered covers were visually inspected. No VM change occurred.
+
+2026-10-12 administrative document update completed (user-requested):
+the user supplied Peregrine IT, its Bekalta address and company telephone,
+student identifier 211JMT4937, level 4SAE and the exact two-month 2026 period.
+Filled the current English journal and French PDF/Word report; added editable
+internship_details.json and updated the Markdown sources and document README.
+The personalized journal filename now includes 211JMT4937; the previously opened
+unpersonalized PDF was locked by its viewer and is retained as a reference copy.
+Replaced the template's default level with 4SAE in the filled copy. The supplied
+email and second telephone are retained as an additional contact, with ownership
+pending clarification. Student and supervisor names, academic year confirmation,
+evaluation, stamp and signatures remain open. Validation: generator passes all
+seven supplied ID/level/company/contact fields in the journal/report PDF and Word,
+30/6 page counts, 45 dated entries, ten diagrams and existing layout/preservation
+checks. Rendered updated journal/report covers were visually inspected; original
+template and supervisor pages remain unchanged. No VM/application change occurred.
+
+2026-10-12 English journal revision completed (user-requested):
+the user confirmed 15 July to 15 September, English and dd/mm/yyyy dates, and
+reiterated that the journal must cover the full two-month period. The year 2026
+follows the existing project/session year. Created internship_journal_en.md and
+Internship_Journal_Sahha_15-07-2026_to_15-09-2026_EN.pdf under docs/internship.
+All 45 Monday-Friday dates are included across three daily pages, adding one
+continuation to the original template; the resulting journal has six pages.
+The cover labels the duration two months. Weekends are omitted; holidays and
+absences were not supplied. Daily activity allocation remains a retrospective
+draft. Later Azure installation and late-September shared-treatment/attachment
+acceptance are excluded; deployment requirements appear as planning. The report
+remains French, with its cover period aligned to these dates. Unknown identity
+fields remain placeholders; supervisor evaluation, stamp and signature remain
+untouched. Original French journal files are retained as superseded references.
+Validation: generator passes exact 30/6 report/journal page counts, 45 sequential
+dated entries, complete weekday coverage, dd/mm/yyyy dates, all text/cell bounds,
+ten diagrams and Word structure. Original-template SHA-256, supervisor pages and
+cover signature area are unchanged. Rendered English cover, first daily page and
+last daily page were visually inspected. This is document validation only.
+
+2026-10-12 internship-document deliverables prepared:
+created docs/internship/journal_8_semaines.md (40 detailed entries), a separate
+five-page filled copy of the user's ESPRIT template, rapport_30_pages.md, a
+30-page French PDF, an editable DOCX and ten vector diagrams with Word images.
+The report covers context, functional/non-functional requirements, actors,
+architecture, data ownership, sessions/permissions, patient/scheduling/clinical
+flows, files, collaboration, events, frontend, dated tests and the full Azure
+delivery design. The target deployment is described in architectural present;
+the pending VM/CI/CD acceptance remains explicit rather than falsely completed.
+Exact internship dates/identity fields still await user confirmation; the daily
+allocation is provisional, with unknown fields marked and supervisor evaluation,
+stamp/signature untouched. Page 5 says "completed manually, then scanned";
+it does not explicitly use "handwritten". Treating handwriting as mandatory was
+an interpretation, not an established school rule. Acceptance of typed entries
+printed, signed and scanned is not resolved by the template's wording alone.
+Validation: document generator passes exact 30/5 page counts, 40 sequential days,
+ten diagrams, bounded page/cell layout, embedded Word illustrations and 29 page
+breaks. SHA-256 confirms the original Downloads PDF is unchanged; the supervisor
+and recommendations pages remain textually and visually identical. Rendered
+montage, journal cover/daily page and detailed report pages were inspected.
+Word pagination is editor-dependent and not claimed to be exactly 30 rendered
+pages. No new application build, VM command, service change or pipeline execution
+is part of document generation. Existing test figures retain their dated scope.
+
+2026-10-12 internship-document task and VM stopping point:
+the user supplied the endpoint certificate inspection. Subject is
+CN=sahha-kafka-node, issuer CN=Sahha Kafka Demo CA, validity
+2026-10-12 02:39:13 to 2027-10-12 02:39:13 GMT, SANs localhost/127.0.0.1/::1,
+critical CA:FALSE and Digital Signature/Key Encipherment, with TLS server/client
+extended usages. These inspected settings pass; VM chain, purpose/address
+verification and runtime TLS/SCRAM/ACL installation remain pending.
+The user stopped the manual VM session and requested a two-month daily journal
+using Downloads/journal_stage_4_en.pdf and a detailed 30-page project report.
+Exact internship dates and identification fields are requested asynchronously;
+until confirmed, eight weeks/40 working days are an explicitly provisional
+reconstruction, not a verified dated attendance record. Supervisor evaluation,
+stamp and signature stay blank. The report describes the completed deployment
+design without claiming unfinished deployment acceptance has passed.
+
+2026-10-12 Kafka endpoint issuance handoff (user-confirmed):
+the user confirmed the expected signing-command result. Prepared read-only
+inspection of the resulting public certificate before trusting its VM contents.
+Expect subject CN=sahha-kafka-node, issuer CN=Sahha Kafka Demo CA, 365-day
+validity, critical CA:FALSE and Digital Signature/Key Encipherment, server/client
+TLS usages and SANs localhost, 127.0.0.1 and ::1. Actual VM certificate parsing,
+inspected settings, chain/address/purpose validation and runtime installation
+remain pending. The local synthetic command check is not a substitute for these
+VM checks. Existing keys and running Kafka configuration are retained.
+
+2026-10-12 Kafka CSR verification checkpoint (user-confirmed):
+the user confirmed the expected request-signature verification and subject
+CN=sahha-kafka-node. CSR existence, signature and inspected name pass. Prepared
+OpenSSL req -CA/-CAkey issuance with SHA-256, 365-day validity, copied CSR SANs,
+critical CA:FALSE and digitalSignature/keyEncipherment, serverAuth/clientAuth,
+and explicit subject/authority key identifiers. The combined node acts as TLS
+server and client; no CA signing rights are granted to its endpoint certificate.
+Reviewed OpenSSL 3.0 docs and the 3.0.13 req source's extension replacement logic.
+A disposable local OpenSSL 3.5.4 check with RSA 2048 test keys and a v3_ca-style
+default configuration passed issuance, CA:FALSE override, copied SANs, strict
+server/client purpose checks, all three address checks and wrong-hostname denial.
+Temporary test files were removed. This is local command validation, not evidence
+of VM issuance under OpenSSL 3.0.13. VM certificate creation/inspection/chain and
+address checks, explicit runtime installation and Kafka TLS/auth remain pending.
+
+2026-10-12 Kafka CSR creation handoff:
+the user continued after the CSR instructions without supplying output or an
+exit status. Prepared a read-only request-signature check and subject display.
+This checks the signature against the request's included public key; it does
+not validate an issued certificate or enable TLS. CSR existence/signature/name
+remain pending output. SANs will also be inspected in the issued certificate;
+CA issuance, trust installation and broker security remain pending.
+
+2026-10-12 Kafka node-key consistency checkpoint (user-confirmed):
+the user reported valid for the OpenSSL pkey check. Node-key consistency passes
+alongside its confirmed root:root 600 metadata. Prepared a SHA-256-signed CSR
+containing the node public key, descriptive CN and DNS/IP SANs for local TLS
+connections. IP:::1 is the IP: prefix followed by IPv6 loopback ::1. Reviewed
+OpenSSL 3.0 req/SAN syntax. The existing private key is retained; leaf CA/key-
+usage constraints will be set explicitly during issuance. CSR creation/signature
+verification, certificate issuance and Kafka TLS/authentication remain pending.
+
+2026-10-12 Kafka node-key metadata checkpoint (user-confirmed):
+the user confirmed the expected root:root 600 and nonzero-size stat result for
+the corrected kafka-node.key path. File existence and intended ownership/mode
+pass; the exact byte count was not supplied. Prepared a read-only OpenSSL key
+consistency check with encoded key output suppressed. Key consistency, CSR/
+certificate creation and Kafka runtime TLS/authentication remain pending.
+
+2026-10-12 Kafka node-key rename handoff:
+the user acknowledged the filename-correction instructions without supplying
+output or metadata. Prepared a read-only stat of the intended .key path; do not
+treat a quiet mv -n as proof of the result. Corrected-path existence/metadata
+and cryptographic key consistency remain pending user evidence. No key
+regeneration, certificate issuance or running broker change is proposed.
+
+2026-10-12 Kafka node-key filename mismatch (user-supplied output):
+the supplied genpkey command used -out /etc/sahha/kafka-pki/kafka-node.ke,
+printed normal generation progress and returned to the prompt. Both subsequent
+stat checks targeted kafka-node.key and reported No such file or directory.
+The supplied filename mismatch explains the checks against the absent .key path.
+Prepared a non-overwriting rename from .ke to .key, followed by metadata and
+consistency verification. Source metadata/key validity and rename outcome remain
+pending; do not regenerate the key or modify the CA/broker configuration.
+
+2026-10-12 Kafka node-key generation handoff:
+the user asked to continue after the separate node-key generation instructions
+without supplying output or an exit status. Verify file existence, ownership,
+mode and size before the key-consistency check and certificate-request step.
+Generation/metadata are not yet verified; do not regenerate an existing key to
+check it. CA verification remains passed; broker TLS/authentication is pending.
+
+2026-10-12 Kafka CA verification checkpoint (user-confirmed):
+the user confirmed the expected ca.crt: OK result from verify with check_ss_sig.
+CA self-signature and current-time validation pass with the explicitly supplied
+CA trust anchor. Prepared a separate RSA key for the combined Kafka broker/
+controller; the CA signing key must not become Kafka's endpoint key. New node
+material is initially staged in the root-only PKI directory. Only node runtime
+material will later be installed for Kafka; ca.key stays root-only. Node-key
+generation/metadata/validity, endpoint certificate issuance and Kafka TLS/SCRAM/
+ACL configuration remain pending. No running broker change is made by this step.
+
+2026-10-12 Kafka CA-certificate inspection checkpoint (user-supplied output):
+ca.crt parses successfully. Subject and issuer are CN = Sahha Kafka Demo CA;
+notBefore is 2026-10-12 02:08:19 GMT and notAfter is 2036-10-09 02:08:19 GMT.
+Critical Basic Constraints show CA:TRUE, pathlen:0, and critical Key Usage shows
+Certificate Sign, CRL Sign. Certificate creation and intended inspected settings
+pass from this output. Prepared a read-only verify check with the certificate
+explicitly trusted for this command and root self-signature verification enabled.
+Reviewed OpenSSL 3.0 verification options. Self-signature/current-time validation,
+endpoint certificates, client trust and Kafka TLS/SCRAM/ACL remain pending.
+
+2026-10-12 Kafka CA-certificate generation handoff:
+the user supplied the intended req command while asking to continue. Its explicit
+CA settings match the plan, but no certificate output or generation exit status
+was supplied. Prepared a read-only x509 inspection for the common name, issuer,
+start/end dates, critical CA:TRUE/pathlen:0 constraints and critical signing usage.
+Matching subject/issuer names alone do not prove the certificate's self-signature;
+cryptographic verification follows inspection. Reviewed the OpenSSL 3.0 x509
+reference. Certificate existence/settings and subsequent trust/TLS/auth work
+remain pending user evidence; no key regeneration or broker edit is proposed.
+
+2026-10-12 Kafka CA-key consistency checkpoint (user-confirmed):
+the user confirmed OpenSSL's expected Key is valid result. The existing key
+passes the consistency check; ownership/mode/nonzero-size checks also passed.
+Prepared a self-signed CA certificate with SHA-256, a 3650-day validity period,
+subject CN=Sahha Kafka Demo CA, critical CA:TRUE/pathlen:0 constraints and critical
+keyCertSign/cRLSign usage. This CA directly issues endpoint certificates; no
+subordinate CA is planned. Reviewed OpenSSL 3.0 req and X.509 extension references.
+Certificate creation/inspection and explicit Kafka trust distribution remain
+pending. No global OS trust, listener, credential or ACL changes are made here.
+
+2026-10-12 Kafka CA-key metadata checkpoint (user-confirmed):
+the user confirmed the expected stat result: root:root 600 and nonzero size for
+/etc/sahha/kafka-pki/ca.key. File existence and access restrictions pass; the
+exact byte count was not supplied. Prepared OpenSSL pkey -check -noout to check
+the public/private components' consistency while suppressing key output.
+Reviewed the OpenSSL 3.0 command reference. Key validity, CA certificate creation,
+trust and all Kafka TLS/SCRAM/ACL changes remain pending.
+
+2026-10-12 Kafka CA-key generation confirmation:
+the user confirmed the expected completion after the missing-file recovery
+command. Verify the resulting file's metadata next; ownership, permissions,
+nonzero size and cryptographic key validity are not yet established. Do not
+regenerate the key for verification. Certificates and broker security remain pending.
+
+2026-10-12 Kafka CA-key missing-file result (user-supplied output):
+sudo stat reported No such file or directory for /etc/sahha/kafka-pki/ca.key.
+The requested key file is absent; no cause or successful prior generation is
+established. Return to the RSA 4096-bit key-generation command and capture any
+error before resuming metadata/cryptographic checks. The directory's previously
+supplied root:root 700 empty listing remains the latest directory evidence.
+CA key, certificates and all Kafka TLS/authentication work remain incomplete.
+
+2026-10-12 Kafka CA-key generation handoff:
+the user continued after genpkey instructions without supplying generation
+output or exit status. Prepared a read-only stat check for root:root ownership,
+mode 600 and nonzero file size. These metadata checks do not establish that the
+key is cryptographically valid; a separate OpenSSL key check follows a successful
+metadata result. Key creation/metadata and all certificates, trust and Kafka
+TLS/SCRAM/ACL changes remain unverified. Do not regenerate the key to verify it.
+
+2026-10-12 Kafka PKI directory checkpoint (user-supplied output):
+sudo ls -la showed only . and .., both drwx------ root:root, with no key or
+certificate files present. The private PKI directory is empty and its ownership/
+700 mode pass. Prepared OpenSSL genpkey with RSA and rsa_keygen_bits:4096 to
+write ca.key inside that protected directory. This local CA signing key will be
+used to issue Kafka certificates; it is not an application credential. Reviewed
+the OpenSSL 3.0 command reference. Key generation/metadata, certificates/trust
+and Kafka TLS/SCRAM/ACL changes remain pending; no broker configuration changes.
+
+2026-10-12 Kafka PKI directory handoff:
+the user continued after the directory-creation instructions without supplying
+output or metadata. Prepared a read-only listing to check the directory itself
+is root:root 700 and whether any files already exist. Existing key material must
+be inspected before generating a CA key; install -d retains directory contents.
+Directory verification and all key/certificate/broker security work remain pending.
+
+2026-10-12 OpenSSL tooling checkpoint (user-supplied output):
+OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024) is available
+on the VM. Prepared a root-only Kafka PKI directory under the already protected
+/etc/sahha parent. Its future CA private key signs Kafka certificates and must
+remain separate from the public CA certificate distributed to clients; neither
+deployment-agent access nor global system trust is granted by directory creation.
+Directory creation/metadata, key generation, certificates/trust and Kafka TLS/
+SCRAM/ACL configuration remain pending. The existing broker is unchanged.
+
+2026-10-12 Kafka backup-content checkpoint and TLS preparation:
+the user confirmed the expected cmp result: no differences/errors between the
+active server.properties and server.properties.before-auth. Backup existence
+and byte-for-byte content match pass from that confirmation; backup ownership/
+mode are not established by cmp. Reviewed Kafka 4.3 SASL/SCRAM and TLS guidance:
+SCRAM authentication must use TLS encryption. Plan TLS-protected SCRAM identities
+with service-specific ACLs; do not add credentials to the current cleartext
+listener. Prepared openssl version as the next read-only tooling check. Tool
+version, certificate generation/trust, credential provisioning, configuration
+edits and authenticated/denied-client checks remain pending. No broker restart,
+certificate, secret or storage-format change is made by the version check.
+
+2026-10-12 Kafka configuration-backup handoff:
+the user acknowledged the backup instructions without supplying copy output or
+an exit status. The non-overwriting copy can retain an older existing backup,
+so verify its contents against the current working configuration with cmp.
+Prepared a read-only comparison that prints nothing for equal files and reports
+differences or read errors. Backup-content verification and all Kafka security
+changes remain pending. No active configuration edit or broker restart proposed.
+
+2026-10-12 Agent basic-startup checkpoint (user-confirmed):
+the user confirmed the expected Agent.Listener --version output, 5.279.0, under
+sahha-deploy with the agent directory as working directory. Basic executable/
+bundled-runtime startup passes from that confirmation; complete worker/native
+dependency and network readiness are not established by this check. No agent
+registration or systemd agent-service installation has occurred. Continue the
+approved VM-first order: finish host/runtime prerequisites before registration
+and full pipeline implementation. Resume the earlier unverified Kafka before-auth
+backup, keeping the working broker configuration while preparing authentication
+and service-specific ACLs. Backup creation/readback and all Kafka security edits
+remain pending; no Kafka restart or data reset is proposed in this step.
+
+2026-10-12 Extracted agent-file metadata checkpoint (user-confirmed):
+the user confirmed the expected three stat lines: sahha-deploy:sahha-deploy
+ownership, agent directory mode 700, config.sh and bin/Agent.Listener mode 755.
+File presence and this post-extraction metadata pass from that confirmation.
+Verified the pinned agent source handles --version by printing its package
+version and returning success before registration or job execution. Prepared a
+version-only startup check as the deployment identity with its agent directory
+as the working directory. Runtime startup, full dependency/job readiness, Azure
+DevOps registration and systemd agent-service installation remain pending.
+
+2026-10-12 Agent extraction handoff:
+the user requested the next step after tar instructions; no extraction output
+or exit status was supplied. Prepared stat readback for the private agent root,
+setup script and listener executable. Expect deployment-account ownership,
+root-directory mode 700 and executable file modes (typically 755). File presence,
+post-extraction metadata, native runtime startup and registration remain pending.
+This check only reads metadata and does not start a listener or accept jobs.
+
+2026-10-12 Agent archive integrity checkpoint (user-confirmed):
+the user confirmed sha256sum returned the same published digest for agent.tgz:
+7b57dcfb9aa3da9e5f45cef8072c918f4eeeccfa217fc48eeaa84faf53b3a4c5.
+The archive hash matches Microsoft's pinned 5.279.0 Linux x64 pipelines-agent
+release from that confirmation. Prepared extraction under sahha-deploy using
+GNU tar --no-overwrite-dir so archived directory metadata does not replace the
+existing agent directory's 700 permissions. Extraction, post-extraction metadata,
+native runtime dependencies, agent execution and registration remain pending.
+No root extraction, application release or pipeline registration is proposed.
+
+2026-10-12 Agent archive download handoff (user-reported):
+the user reported the curl step done. Transfer output and exit status were not
+pasted; the archive's integrity has not been verified. Prepared sha256sum under
+the deployment identity against the exact downloaded path, expecting Microsoft's
+published 7b57dcfb9aa3da9e5f45cef8072c918f4eeeccfa217fc48eeaa84faf53b3a4c5.
+Checksum match, extraction, native dependencies and registration remain pending.
+No archive has been executed and no agent-runtime or deployment pass is claimed.
+
+2026-10-12 Private agent-directory and package-selection checkpoint:
+the user confirmed the expected stat output: sahha-deploy:sahha-deploy 700 on
+/var/lib/sahha-deploy/agent. Directory metadata passes from that confirmation.
+Checked Microsoft's current version-5 guidance (Ubuntu 24.04 x64 supported,
+self-contained .NET 10) and official non-prerelease 5.279.0 release metadata.
+Select pipelines-agent-linux-x64-5.279.0.tar.gz, omitting legacy Node 6/10 runners
+which planned deployment tasks do not require. Official SHA-256:
+7b57dcfb9aa3da9e5f45cef8072c918f4eeeccfa217fc48eeaa84faf53b3a4c5.
+Prepared an HTTPS curl download to /var/lib/sahha-deploy/agent/agent.tgz under
+the deployment identity. No archive is downloaded on the VM by the agent here;
+user download, checksum match, extraction, native dependencies and registration
+remain pending. The earlier generic 4.x documentation does not determine this
+new installation; the current version-5 support guidance governs the selection.
+
+2026-10-12 Private agent-directory handoff:
+the user requested the next step after mkdir instructions without supplying
+command output. Creation is acknowledged as a handoff, not a verified metadata
+result. Prepared a read-only stat check expecting sahha-deploy:sahha-deploy 700
+on /var/lib/sahha-deploy/agent. No permission adjustment, package download or
+agent registration is performed by this check; those steps remain pending.
+
+2026-10-12 Git-version checkpoint (user-supplied output):
+git version 2.43.0 meets Microsoft's documented Linux-agent minimum of 2.9.0.
+This prerequisite passes from the supplied VM output. Prepared a private agent
+subdirectory under the verified deployment home, separate from artifact staging.
+The agent will later store registration credentials here; owner-only access is
+planned before those files exist. Directory creation, package selection/download,
+native runtime dependencies and registration remain pending. No agent installation
+or complete host-readiness pass is claimed, and service-local state stays deferred.
+
+2026-10-12 Basic agent-tool availability checkpoint (user-confirmed):
+the user confirmed the expected command -v output for curl, tar, gzip and git.
+All four tools resolve in the SSH shell's command search path; no installation
+was needed in this step. This establishes availability, not version/runtime or
+network readiness. Microsoft's current Linux-agent documentation requires Git
+2.9.0 or newer. Prepared git --version as the next read-only check; the installed
+version, certificate trust, native agent dependencies and registration are pending.
+
+2026-10-12 Deployment-directory metadata checkpoint (user-confirmed):
+the user confirmed the expected stat results: deployment home and staging owned
+by sahha-deploy:sahha-deploy, staging mode 750, home within the stated 700/750
+expectation. The exact home mode was not pasted; do not assign a specific value.
+Prepared a read-only lookup of download/archive/Git tools. Microsoft documents
+Git as a Linux-agent prerequisite; version, native runtime dependencies and
+certificate trust still require checks. No agent has been installed/registered
+and no command lookup or complete agent-prerequisite pass is yet claimed.
+
+2026-10-12 Deployment-account home and shell checkpoint (user-confirmed):
+the user confirmed the expected getent passwd output for sahha-deploy: UID 997,
+GID 987, home /var/lib/sahha-deploy and shell /usr/sbin/nologin. These account
+fields pass from that confirmation. Home-directory ownership/mode and staging
+ownership still require readback; staging mode 750 was previously confirmed.
+Prepared a read-only stat command covering both directories. The agent is not
+installed or registered; no permission change or deployment-readiness pass claimed.
+
+2026-10-12 Service-local state directories deferred (user-directed):
+the user explicitly chose to skip /var/lib/sahha after discussing the difference
+between application state in existing infrastructure and local service files.
+No persistent local-state requirement has been established for the Java services;
+create writable service directories only when an actual runtime need is verified.
+The earlier parent-directory creation instruction is superseded, with no VM
+creation or deletion claimed. Dedicated application identities and protected
+runtime configuration remain planned independently of local state directories.
+Next inspect the existing sahha-deploy account's home and shell; UID/GID/group
+membership were supplied previously, but these fields have not been read back.
+The agent is not installed or registered and application integration is pending.
+
+2026-10-12 Protected service-configuration directories checkpoint:
+the user confirmed the expected stat output: root:root 700 on /etc/sahha and
+/etc/sahha/services. These directory metadata checks pass from that confirmation;
+no runtime configuration files or secrets have yet been created by these steps.
+Prepared /var/lib/sahha as a root-owned parent, with service-owned subdirectories
+to follow. Application accounts must not write another service's state directory.
+Parent creation/metadata, application identities and per-service state-directory
+permissions remain pending. Agent installation and application deployment are
+still unconfigured; no overall VM-readiness pass is claimed.
+
+2026-10-12 Release-directory checkpoint (user-confirmed expected output):
+the user confirmed the requested stat results: root:root 755 for /opt/sahha
+and /opt/sahha/releases. Both release-path metadata checks pass from that
+confirmation; no artifacts or release helper have been installed. Prepared
+/etc/sahha/services as root:root 700 to keep per-service runtime settings outside
+release archives and inaccessible to the deployment account. Existing database
+credentials under /etc/sahha/database remain separate. Directory creation,
+runtime secret files, isolated application users and deployment execution remain
+pending. Systemd will later read each service's root-managed configuration.
+
+2026-10-12 Deployment staging permissions checkpoint (user-confirmed):
+the user advanced after mkdir and then confirmed 750 from the requested stat
+check. Staging permissions are confirmed from that report; owner/group values
+were not separately pasted. Prepared /opt/sahha/releases as root:root 755,
+containing only promoted non-secret JAR/frontend artifacts. Root ownership keeps
+release promotion under the future controlled helper rather than direct agent
+writes. Release-directory creation, metadata and helper implementation remain
+pending. Runtime credentials remain outside releases under protected /etc/sahha.
+
+2026-10-12 Deployment-account identity checkpoint (user-supplied id output):
+uid=997(sahha-deploy), gid=987(sahha-deploy), groups=987(sahha-deploy).
+The account exists with the intended primary group and no supplementary group
+membership in the supplied output. Home-directory metadata and shell have not
+been separately verified. Prepared staging-directory creation under the deploy
+identity, without root file ownership or privileged deployment grants. Staging
+creation/permissions and agent installation remain pending user evidence.
+
+2026-10-12 Deployment-account command input correction:
+the supplied useradd invocation placed backslashes before spaces on the same
+line instead of immediately before newlines. useradd printed usage; no successful
+creation is claimed. Replaced the next copyable command with a single line using
+-rUm, -d and -s, preserving the intended account/group/home/non-login behavior.
+Creation and identity verification remain pending user output.
+
+2026-10-12 Deployment-account lookup checkpoint (user-confirmed):
+the user reported no output from getent passwd sahha-deploy. No matching account
+was returned by the configured account databases. Proceed with the already
+prepared useradd command. Account creation, directory metadata, deployment
+permissions and agent installation remain unverified.
+
+2026-10-12 Deployment-account continuation checkpoint:
+the user requested continuation without confirming execution of the earlier
+useradd command. Inspect the account record first rather than assume creation
+or repeat it. getent is read-only; account existence, home metadata and deployment
+permissions remain unverified until the user supplies the result.
+
+2026-10-12 CI/CD-compatible VM preparation decision (user-directed):
+the user explicitly requested configuring this VM for the project and a CI/CD
+pipeline. Continue the existing VM-first, Azure DevOps/GitHub, no-Docker scope
+one explained command at a time. Inspected the Maven reactor (Java 21), React
+build, platform/config-server profiles, storage settings and Phase 8 gates.
+Prepare Microsoft-hosted CI for builds/tests and a dedicated deployment-only
+agent registered as an Azure Pipelines Environment VM resource after host
+prerequisites are ready. Agent transport and organization/project registration
+remain unconfigured. The deployment account must not run application services,
+receive all database secrets or have unrestricted sudo. Prepare versioned JAR/
+frontend releases, a current-release pointer, root-managed per-service secrets,
+isolated service users, controlled promotion/restart, health checks and rollback.
+The first command creates only sahha-deploy and its home; no agent, pipeline,
+sudo rule, application deployment or new Azure resource is installed/created.
+The earlier Kafka authentication backup was proposed but not user-confirmed;
+authentication/ACLs remain required, along with private storage, stable signing
+keys, reviewed runtime settings and HTTPS. No VM/Phase 8 completion is claimed.
+
+2026-10-12 Kafka cleanup and authentication preparation checkpoint:
+the user confirmed no output from the exact-name filtered topic listing. The
+temporary sahha.synthetic.probe.v1 topic is absent; cleanup is verified from
+that report. Broker startup, local sockets, quorum, message roundtrip and
+controlled restart persistence were verified previously. Client authentication,
+ACLs and application integration remain open. Inspected existing service Kafka
+properties: bootstrap endpoints and producer/consumer settings are present;
+explicit SASL settings were not found in the inspected application properties.
+Prepared a metadata-preserving, non-overwriting configuration backup as the next
+single VM command. Backup creation and all authentication changes remain pending.
+
+2026-10-11 Kafka probe-deletion handoff:
+the user reported the targeted delete command done. Acknowledgement is recorded;
+topic absence is not yet verified. Prepared a read-only exact-name filtered
+topic listing. Kafka client authentication/ACLs, application topic provisioning
+and application integration remain open after this infrastructure smoke test.
+
+2026-10-11 Infrastructure-running and cleanup checkpoint:
+the user reports Kafka, Redis and PostgreSQL running correctly. Kafka startup,
+loopback sockets, quorum, message roundtrip and controlled restart persistence
+have evidence above. Redis authentication/settings and PostgreSQL account
+isolation were verified earlier; this latest statement is not a new integration
+test. The user advanced after is-enabled instructions without supplying its
+output; startup-link creation is confirmed but no VM reboot test is claimed.
+Prepared exact-name deletion of only sahha.synthetic.probe.v1 and its synthetic
+test message; no application topics or other service data are targeted. Cleanup
+result remains pending. Kafka client authentication/ACLs and application runtime
+integration are still required before considering the deployment complete.
+
+2026-10-11 Kafka boot-link checkpoint (user-confirmed):
+the user reported the expected Created symlink output for
+/etc/systemd/system/multi-user.target.wants/kafka.service. Startup-link creation
+is confirmed from that report. Explicit is-enabled output and a real VM reboot
+test remain pending. This command did not restart the running broker.
+
+2026-10-11 Kafka restart-persistence checkpoint (user-confirmed expected output):
+the user confirmed the post-restart consumer again returned the original
+sahha-kafka-check-20261011-01 marker and one processed message. No additional
+producer command was instructed between the initial and subsequent reads.
+Combined with new PID 5694 and the later start timestamp, this verifies the
+record survived a controlled service restart. It does not establish power-loss
+durability, redundancy or full application integration. Boot enablement and
+probe-topic cleanup remain pending, as do application topics and client security.
+
+2026-10-11 Kafka restart recovery checkpoint (user-supplied properties):
+after the user acknowledged the restart, systemctl show reports MainPID=5694,
+NRestarts=0, ExecMainStartTimestamp=Sun 2026-10-11 16:03:51 UTC,
+ActiveState=active and SubState=running. The PID changed from 3440 and the
+start timestamp advanced, verifying process replacement and running state.
+No automatic restart is reported. Existing-message readback is still required
+before claiming persistence across restart; do not produce another marker.
+
+2026-10-11 Kafka message-roundtrip checkpoint (user-confirmed expected output):
+the user confirmed the consumer output matches sahha-kafka-check-20261011-01
+and Processed a total of 1 messages. The synthetic producer/consumer roundtrip
+passes based on that confirmation. The marker remains in partition 0 of
+sahha.synthetic.probe.v1 for a controlled restart check. Do not resend it before
+post-restart readback. Restart persistence, boot enablement, probe cleanup,
+application topic provisioning and client-security checks remain pending.
+
+2026-10-11 Kafka producer handoff:
+the user acknowledged the producer step and requested continuation without
+supplying output or exit status. Prepared a consumer with explicit partition 0,
+earliest offset, one-message limit and a 10000 ms no-message timeout. Message
+delivery remains pending exact readback; acknowledgement alone is not counted
+as a verified roundtrip. Restart persistence and boot enablement remain pending.
+
+2026-10-11 Kafka probe-topic handoff:
+the user requested the next step after topic creation instructions without
+supplying the creation output. Prepared a single-line synthetic message sent
+through stdin to the console producer with --sync and --request-required-acks all.
+The producer exits after input EOF and waits for acknowledgement; with one
+replica this is not redundant storage. Topic creation output, send result,
+consumer readback and restart persistence remain unverified. No application
+topic or profile is changed. Inspect any prior topic-creation error first.
+
+2026-10-11 Kafka live quorum checkpoint (user-supplied output):
+the broker endpoint returned cluster ID 8GgFebaBSvCO9YkQUXSiNg, leader 1,
+leader epoch 1, high watermark 845, follower lag/time both zero and no observers.
+Its single voter is node 1 with directory ID VlrLTBNKQYaDtb3NUabsWQ and endpoint
+CONTROLLER://127.0.0.1:9093. Live protocol access and expected quorum identity
+are verified. This single-node result does not prove redundant replication.
+Prepared explicit creation of the existing repository probe-topic name for a
+synthetic-only CLI message test. No application profile is activated. Topic
+creation, message roundtrip, restart, boot enablement and client security remain
+pending; test topic cleanup will follow the message/restart checks.
+
+2026-10-11 Kafka loopback listener checkpoint (user-supplied ss output):
+both 9092 and 9093 listen at [::ffff:127.0.0.1], owned by Java PID 3440 (file
+descriptors 165 and 135 respectively). This is IPv4-mapped IPv6 loopback, not a
+wildcard local bind. Peer Address *:* does not change the local bind restriction.
+Socket isolation for the two configured listeners passes. Metadata-quorum query,
+producer/consumer roundtrip, restart, boot enablement and client-security checks
+remain pending; loopback binding alone does not authenticate local clients.
+
+2026-10-11 Kafka first-start checkpoint (user-supplied status and logs):
+kafka.service is loaded and active (running), started at 15:52:03 UTC with Java
+PID 3440, still running 49 seconds later. Command line confirms -Xms256m -Xmx512m,
+/var/log/kafka diagnostics and /etc/kafka/server.properties. Reported service
+memory is 354.4M at that instant, not a sustained-load measurement. Logs show
+broker 1 listening on 127.0.0.1:9092, transition STARTING to STARTED, Kafka 4.3.1
+and Kafka Server started at 15:52:06 UTC. First broker startup is verified.
+Boot enablement remains disabled despite preset: enabled. Independent socket
+inspection, broker protocol/roundtrip, restart and client-security checks remain
+pending. Startup output alone does not complete those gates.
+
+2026-10-11 Kafka systemd reload handoff:
+the user requested the next step after daemon-reload instructions without
+supplying output or exit status. Prepared the first service-start command;
+no start result, listener check or broker readiness is yet verified. Starting
+the unit runs Kafka as kafka with the saved configuration and existing storage;
+it does not format storage or enable startup at boot. Review any earlier
+verification/reload errors before starting.
+
+2026-10-11 Kafka unit verification handoff:
+the user requested the next step after systemd-analyze verify instructions but
+did not supply its output or exit status. Advancement is acknowledged; a captured
+verification pass is not claimed. Prepared daemon-reload to load unit definitions;
+it does not start or enable Kafka. Any verification diagnostics require review
+before proceeding. Reload result and all runtime checks remain pending.
+
+2026-10-11 Kafka unit cleanup checkpoint (user-confirmed):
+the user reported no output from the targeted sed command removing EOF-only
+lines. Command completion is acknowledged; post-edit contents and systemd
+validation are not yet supplied. Next perform static unit verification, which
+does not start the broker. Reload, start, enable and runtime checks remain pending.
+
+2026-10-11 Kafka unit-file write checkpoint (user-supplied transcript):
+the corrected tee heredoc completed after an unindented closing EOF and returned
+to the normal prompt. Its printed contents include the intended service settings
+plus an earlier indented EOF line that became literal file content. Prepared a
+targeted sed edit deleting only lines consisting of EOF and optional whitespace.
+File cleanup and systemd validation remain pending; no start/enable is claimed.
+
+2026-10-11 Kafka service-file input recovery checkpoint (user-supplied transcript):
+the tee command was entered without its heredoc opener on the same line, so tee
+continued reading terminal input instead of stopping at the typed EOF. The user
+confirmed Ctrl+C restored the normal prompt. The unit may contain literal
+delimiter lines and is not validated. Prepared a shorter tee command with its
+heredoc opener attached and visible output; it replaces only this incomplete
+unit file. Storage metadata is unaffected; no service start or enable is claimed.
+
+2026-10-11 Kafka metadata-readback checkpoint (user-supplied output):
+storage info returned cluster.id=8GgFebaBSvCO9YkQUXSiNg, node.id=1,
+directory.id=VlrLTBNKQYaDtb3NUabsWQ and version=1. The persisted cluster/node
+identity matches the intended configuration. No reformat is needed.
+Prepared a systemd unit using Type=exec, kafka:kafka, /var/lib/kafka working
+directory, /var/log/kafka diagnostics and Java heap 256 MiB initial/512 MiB max.
+This heap limit is not a total process-memory cap. Basic filesystem restrictions
+allow persistent writes to Kafka data/log paths; local PLAINTEXT client security
+remains a separate gate. Unit creation, verification, startup and broker readiness
+remain pending VM evidence.
+
+2026-10-11 Kafka initial-format checkpoint (user-supplied output):
+the format command printed bootstrap feature metadata and reported formatting
+the dynamic metadata voter directory /var/lib/kafka/data with metadata.version
+4.3-IV0 (feature level 30). No error was included. Initial formatting is recorded
+from this output; stored identity readback and broker runtime remain unverified.
+Do not repeat format. Inspect the existing metadata next before supervision/startup.
+
+2026-10-11 Kafka cluster-ID checkpoint (user-supplied output):
+random-uuid returned 8GgFebaBSvCO9YkQUXSiNg. Recorded this non-secret identifier
+for the first KRaft format. Configuration parsing and empty-directory inspection
+are already verified above/below; format and broker startup remain unverified.
+The prepared command uses /etc/kafka/server.properties, the kafka identity,
+/var/lib/kafka working directory and /var/log/kafka diagnostic logs, without
+--ignore-formatted. It writes initial Kafka metadata, not a filesystem format.
+
+2026-10-11 Kafka empty-directory checkpoint (user-confirmed):
+the initial find command reported failure restoring /home/azureuser because the
+kafka account cannot access that directory. Repeating it with env
+--chdir=/var/lib/kafka produced no output according to the user. The corrected
+check lists immediate entries including hidden files in /var/lib/kafka/data;
+this confirms the directory is empty and readable at inspection time. No home
+permissions were changed. Storage remains unformatted; cluster ID generation,
+formatting and broker startup have not yet been verified.
+
+2026-10-11 Kafka configuration inspection checkpoint (user-supplied output):
+after reconnecting and correcting a shell line-break error, kafka-storage.sh info
+ran as kafka with /var/lib/kafka working directory and /var/log/kafka LOG_DIR.
+It parsed the repaired configuration and reported the sole log directory
+/var/lib/kafka/data as not formatted. The original protocol-map parse error is
+resolved. This does not prove that the directory is empty or writable, and does
+not establish broker readiness. No formatting or broker start has been performed.
+
+2026-10-11 Kafka listener repair checkpoint (user-supplied output):
+the initial storage inspection failed parsing listener.security.protocol.map.
+After three sed repairs, grep confirms complete listeners and advertised.listeners
+on loopback 9092/9093 and PLAINTEXT:PLAINTEXT,CONTROLLER:PLAINTEXT for the map.
+Full parser validation remains pending. Leading whitespace explains the earlier
+anchored search returning nothing; Java properties allow that whitespace.
+Ubuntu announced power-off at 2026-10-10 17:27:40 UTC and SSH closed. The trigger
+and Azure allocation state are unknown. No successful storage inspection,
+empty-data check, formatting or broker start is claimed.
+
+2026-10-10 Kafka configuration-file permissions checkpoint (user-confirmed):
+after the editor, chown and chmod steps, the user confirmed root:kafka 750 on
+/etc/kafka and root:kafka 640 on /etc/kafka/server.properties. This verifies the
+reported metadata only; the exact saved contents and Kafka parser result are
+not yet established. The next storage-info command constructs KafkaConfig and
+inspects configured storage without formatting or starting a broker.
+Expected for the new data directory: /var/lib/kafka/data exists but is not
+formatted, reported as a problem with exit status 1. Only that specific result
+is expected; configuration/permission/Java errors or existing cluster metadata
+require review. Missing meta.properties alone does not prove an empty directory.
+The tool runs without root service privileges and may emit diagnostic logging.
+No parser, data-emptiness, KRaft formatting or runtime readiness pass is claimed.
+
+2026-10-10 Kafka configuration preparation checkpoint:
+the user advanced after the /etc/kafka creation command; creation success is
+user-reported but directory metadata has not yet been separately supplied.
+Prepared 25 settings for one combined KRaft broker/controller, explicit loopback
+listeners/advertisements at 9092/9093, /var/lib/kafka/data, explicit topic creation,
+single-partition/single-replica internal topics and finite event retention.
+Retention defaults are seven days or 512 MiB per partition, with 64 MiB segments,
+24-hour rolls and five-minute eligibility checks. These are segment-based policy
+thresholds, not a total disk quota or a seven-day delivery guarantee; compacted
+internal topics and overrides differ. The Windows indefinite-retention/disabled
+cleaner overrides are not reused.
+This is a local PLAINTEXT bootstrap with no Kafka authentication/encryption/ACL
+isolation. Loopback alone does not authenticate local services; client security
+remains a gate before application deployment, and 9092/9093 stay closed in the NSG.
+The later file/permission confirmation is recorded above. No broker parse,
+KRaft format, listener, topic or roundtrip pass is claimed. LOG_DIR=/var/log/kafka and bounded JVM heap belong to the later service
+unit, not server.properties. Continue with one explained command at a time.
+
+2026-10-10 Kafka runtime-directory checkpoint (user-confirmed):
+the user confirmed all three expected stat results: kafka:kafka 750 for
+/var/lib/kafka, /var/lib/kafka/data and /var/log/kafka. This verifies the named
+directory ownership/mode checkpoint from the user's report. No data formatting
+or broker launch is implied. Keep binaries root-owned, persistent event/KRaft
+data under /var/lib/kafka/data, and diagnostic logs under /var/log/kafka.
+The configuration directory must be root-owned and kafka-readable, without
+write permission for the service group. The subsequent creation command was
+acknowledged by the user; the later configuration-file metadata check is above,
+while saved-content/runtime checks remain pending.
+
+2026-10-10 Kafka program installation checkpoint (user-confirmed):
+after archive extraction into /opt, the user confirmed the expected stat output:
+root:root 755 for /opt/kafka_2.13-4.3.1 and its bin/kafka-server-start.sh.
+This confirms those two ownership/mode checks from the user's response, not
+a recursive permission audit or broker execution as kafka. Program installation
+is recorded; the later data/log directory checkpoint is above. Protected
+configuration, KRaft formatting, supervision and live broker checks remain pending.
+The planned data path is /var/lib/kafka/data; operational logs use /var/log/kafka.
+Later configuration must explicitly set log.dirs and LOG_DIR to those paths.
+
+2026-10-10 Kafka service-account checkpoint (user-reported):
+after useradd, the user reported UID 999, primary GID 988 and membership only in
+GID 988 for kafka. They then confirmed getent passwd kafka matches the expected
+record, including /var/lib/kafka and /usr/sbin/nologin. Different UID/GID numbers
+are normal. This confirms the service identity from the user's responses, not
+an agent-run VM check. The account has not yet been used to start Kafka and
+/var/lib/kafka is now confirmed by the later directory checkpoint above.
+Do not recreate or renumber the service account.
+
+2026-10-10 Kafka extraction/CLI checkpoint (user-reported):
+after the guarded extraction step, the user confirmed the CLI version is correct
+for 4.3.1. This records successful extraction and CLI launch from the retained
+staging directory based on the user's confirmation, not raw CLI output or an
+agent-run VM session. The broker is not yet configured or running. The later
+service-account checkpoint above supersedes the earlier pending account step.
+
+2026-10-10 Kafka download/checksum checkpoint (user-supplied VM output):
+the archive is /home/azureuser/sahha-kafka-4.3.1.aztWII/kafka_2.13-4.3.1.tgz.
+Its supplied 128-character SHA-512 matches Apache's published 4.3.1 archive
+checksum exactly, rechecked against the official HTTPS checksum file. This
+verifies archive integrity from supplied terminal evidence, not an agent SSH
+session or an independent signature check. Retain this directory and archive;
+do not repeat the download. The later extraction/CLI confirmation is recorded
+above; program installation is now user-confirmed, while broker configuration
+and service startup remain unverified.
+
+2026-10-10 recursive Kafka search checkpoint (user-supplied VM output):
+the initial command was split after -iname and failed without changing files.
+The corrected single-line command returned no matches and no displayed errors
+across /opt, /usr/local, /home, /root, /etc, /var/lib, /tmp and /var/tmp. Together
+with the initial inventory this found no existing Kafka installation in the
+searched locations, but is not proof about all paths or renamed installations.
+Proceed with isolated acquisition, preserving any unrelated files. The guide
+now supplies three separately explained single-line commands and waits for
+the archive hash before extraction. That earlier pending state is superseded
+by the matching archive checksum recorded above.
+
+2026-10-10 Kafka inventory checkpoint (user-supplied VM output):
+systemctl returned 0 matching Kafka-named unit files; ss showed only its header
+for TCP listeners on 9092/9093; the top-level /opt and /home/azureuser glob listing
+printed no matches. The latter command suppressed errors. These checks do not
+establish absence of Kafka elsewhere or under a different unit name/port.
+The subsequent recursive search is recorded above; neither inventory step
+performed installation, configuration, storage formatting or service startup.
+
+User working preference: supply one command at a time and explain its purpose,
+arguments/options, side effects and expected output. Wait for the user's result
+before advancing to the next command.
+
+2026-10-10 Redis authentication/memory checkpoint (user-supplied VM output):
+after configuration and service restart, redis-server is active, an unauthenticated
+PING returns NOAUTH and the hidden-password connection returns PONG. CONFIG GET
+confirms bind 127.0.0.1 -::1, protected-mode yes, maxmemory 268435456, noeviction,
+empty snapshot save schedules and appendonly no. Both listeners are loopback only.
+Following the VM shutdown on October 9 and reconnection on October 10, the supplied
+ss output again shows only IPv4/IPv6 loopback Redis listeners with a new PID.
+The shutdown trigger is unknown; neither Azure auto-shutdown nor deallocation is
+established by this transcript. Authentication/settings were checked after the
+Redis restart, but not repeated after the later VM boot. Only this Redis host
+configuration gate is complete; application credentials/integration remain open.
+
+Kafka acquisition instructions now pin the existing native test baseline 4.3.1
+and Apache's published archive checksum, verified against official sources on
+October 10. The initial combined commands have been superseded by the explained
+download/hash-only steps; extraction and CLI checks follow a matching checksum.
+No broker startup, storage formatting, topic
+creation or VM Kafka verification is claimed. Subsequent installation needs a
+dedicated OS account, loopback broker/controller listeners, persistent KRaft data,
+bounded retention, systemd supervision and producer/consumer/restart checks.
+VM preparation still precedes Azure DevOps pipeline work.
+
+2026-10-09 Redis installation/listener checkpoint (user-supplied VM output):
+redis-server and redis-tools are both 5:7.0.15-1ubuntu0.24.04.5; redis-server is
+active and loopback PING returns PONG. The final corrected ss command shows only
+127.0.0.1:6379 and [::1]:6379 in the Local Address column. Wildcards in the Peer
+Address column do not indicate public listening. Initial command typos were
+corrected; no install or listener defect is indicated by the final output.
+At this earlier checkpoint password enforcement, memory policy and restart
+verification were pending; the October 10 evidence above supersedes that state.
+The VM policy is 256 MiB with noeviction, preserving expiring rate-limit
+counters rather than dropping them under memory pressure. Redis writes can fail
+at that limit; inspected Auth code falls back to in-memory throttling and its
+authoritative session store, and Communication cache errors use its database
+lookup. No live cloud application/fallback verification is claimed. Snapshot/AOF
+persistence is disabled for this disposable demo cache. This differs from
+the older Windows allkeys-lru example and is not a hard cap on total process RSS.
+
+2026-10-09 VM database provisioning verified through user-supplied command output:
+the user ran azure_database.py init as sudo on sahha-demo-vm and supplied its PASS
+summary: nine own-database logins, nine wrong-password denials, all 72 cross-service
+connection denials, and restricted-role/schema checks. Credentials were reported
+saved privately under /etc/sahha/database. This completes the one-time empty
+service-database/account provisioning check on the VM, based on supplied terminal
+evidence rather than an agent SSH session. No application tables, Flyway migrations,
+app accounts or app services were created/started by that helper. Do not rerun init
+or regenerate those credentials. Redis is next; its install, authentication,
+memory settings and application integration are not yet verified. Full VM readiness
+and CI/CD remain open, with VM preparation still preceding pipeline work.
+
+2026-10-09 deployment sequencing decision: the user confirmed finishing VM
+preparation first, then building the full CI/CD pipeline. Use Azure DevOps
+Pipelines with the existing GitHub source repositories, superseding the earlier
+GitHub Actions choice. VM preparation covers database isolation, native private
+Redis/Kafka/file storage, protected runtime secrets, service supervision and
+HTTPS/Gateway hosting prerequisites; no Docker. Build/test/artifact publication,
+approved deployment and post-deployment health checks belong to the subsequent
+pipeline task. No pipeline or VM-readiness completion is claimed by this decision.
+
+2026-10-09 automatic database preparation (local verification only): the user
+approved automatic credential/database provisioning followed by Flyway on service
+startup. Added a self-contained Python 3 helper for the named Ubuntu demo VM and
+PostgreSQL 18/main, plus docs/AZURE_DEMO_DEPLOYMENT.md. It creates only nine empty
+databases and restricted owners, saves distinct generated credentials in root-only
+/etc/sahha/database files before database writes, passes SCRAM verifiers rather
+than clear passwords in role SQL, and revokes public database/schema access.
+It rejects existing names/state instead of adopting, resetting or rotating them;
+partial setup is retained for review. Verify checks cluster identity, private file
+metadata, role/ownership/schema boundaries, nine valid logins, nine wrong-password
+denials and all 72 cross-service connection denials. It never runs migrations,
+seeds app users, changes PostgreSQL/HBA settings or starts application services.
+
+Validation: 15 portable security/contract tests and one real disposable PostgreSQL
+18 integration test pass (16/16, 36.655 seconds). Integration runs both complete
+90-connection verification passes, proves repeat-init refusal and confirms zero
+application tables. The first test attempt hit Windows pg_ctl inherited-pipe
+blocking; the exact temporary cluster was stopped and the harness fixed to avoid
+capturing a long-lived descendant's pipes. The fresh rerun passes, stops its own
+cluster and removes only temporary test data; shared PostgreSQL and project app
+services were untouched. Tracker/patch whitespace checks pass. Linux root/sudo,
+peer authentication and actual VM execution remain unverified until the user
+runs the uploaded helper; no Azure database setup or application release is
+marked complete. Existing unrelated changes and open Phase 6/7/8 gates remain.
+
+2026-10-09 Azure bootstrap checkpoint (user-reported, not remotely verified):
+the user has explicitly started the on-demand Azure for Students demonstration
+deployment, with a USD 100 credit budget, no Docker, and synthetic data only.
+The VM is sahha-demo-vm in sahha-demo-rg, Spain Central: Standard D4s_v4,
+Ubuntu 24.04 LTS x64, and a 64 GiB Standard SSD managed OS disk. The portal
+quoted USD 0.214/hour for compute; disk, public IP and other charges are extra.
+The final portal review includes a dedicated NSG and deletion of the NIC/public
+IP with the VM. SSH was instructed to allow only the user's source IP; the
+effective rules have not been independently inspected.
+
+The user reports successful SSH access after matching the host fingerprint
+against Azure Run Command, package updates/reboot, Java 21, four CPUs, roughly
+15 GiB usable memory (14 GiB available), and a 61 GiB root filesystem (59 GiB
+available). The user also reports the PostgreSQL 18/main checks are correct:
+online cluster, version 18, and localhost-only listening. No agent-side remote
+authentication, database permissions, migrations, or application tests have
+been run. Separate service databases and credentials are not yet verified.
+
+Auto-shutdown is unavailable according to the user's portal; manually stop and
+confirm Stopped (deallocated) after each session. Budget alerts remain to be
+configured and do not impose a spending cap. No app artifacts, cloud runtime
+configuration, application secrets, or application services were deployed by
+the agent. Existing local/synthetic profiles are not approved for public cloud
+use. Earlier no-cloud checkpoints are historical: the user now authorises this
+guided demo bootstrap, not a production release or a claim of full readiness.
+The Phase 6 joint-treatment browser/history/document gate and all-ten-stage
+acceptance rerun remain open, as do the other Phase 7/8 exit criteria; central
+audit history remains explicitly deferred. Dashboard completion states are
+unchanged.
+
+2026-10-07 drawer repair verified: extended the existing page-containing-block
+exception to ManagementDrawer in both workspace shells. Organisation creation,
+departments, staff invitations and patient registration now use viewport-sized
+drawers with reachable fields/actions, preserving the design, component markup,
+API contracts and focus/scroll handlers. The new npm run test:management-drawers
+command first reproduced the unfixed 1366x768 geometry, then passed all 28 real
+Chromium scenarios: four forms at 1366x768, 1440x960, 1280x600, 390x844, 375x667,
+800x480, plus reduced motion at 390x844. Checks include every field's actionability,
+footer reachability before/after validation, horizontal fit, focus wrapping,
+Escape/Cancel, focus return and body-scroll restoration. Synthetic API responses
+are intercepted; unexpected requests or writes fail. This verifies frontend
+layout/integration, not a fresh live-backend business-flow acceptance run.
+All 364 frontend tests across 54 files and the TypeScript/production build pass.
+Script syntax and git diff --check pass. Temporary browser/Vite stopped; all 24
+project setup ports are closed. Backend services/databases were not started or
+changed. No cloud provisioning, push or wider Phase 6/8 completion is claimed.
+
+2026-10-07 initial diagnosis (before the verified repair above): the user reported seeing only part of an
+organisation creation form. An isolated real-Chromium layout diagnostic with
+intercepted synthetic API responses reproduced inaccessible bottom controls at
+1366x768, 1280x600 and 390x844. ManagementDrawer is rendered inside the animated
+page; its retained workspaceIn transform makes the fixed overlay page-bound,
+while page overflow:hidden and the modal's body-scroll lock prevent recovery.
+At 390x844, the panel is 1508px tall and cannot scroll internally; its footer
+ends at y=1374. At 1366x768 the footer still ends at y=797 after panel scrolling.
+An ephemeral browser-only style probe releasing the page transform/clipping
+restored viewport-sized panels and reachable footer controls in all four tested
+viewports (also 1440x960). No production CSS/component change was applied.
+The existing live-workspace.css exception covers WorkflowDrawer only, not
+ManagementDrawer. Department, staff-invitation and patient-registration forms
+also use ManagementDrawer and require regression checks; their failure has not
+yet been independently reproduced. Temporary Chromium/Vite were closed and all
+24 project setup ports verified closed. This is a UI defect, not a backend login
+or organisation-creation API failure; full acceptance/cloud readiness remain open.
+
+2026-10-05 shutdown checkpoint: the user requested stopping everything after
+manual testing. Verified the exact manual launcher identity, requested its
+graceful stop and observed successful reverse-order cleanup. The frontend, all
+twelve applications, synthetic PostgreSQL, Redis, Kafka and SeaweedFS are stopped.
+All 24 setup ports are closed, the launcher exited, the generation lock is
+released and no application ownership records remain. Data and account files
+were retained. Shared PostgreSQL on 5432 remains running and was not changed.
+No application fixes or acceptance completion are claimed by this shutdown.
+
+2026-10-05 manual-testing checkpoint: at the user's request, started and left
+running all twelve backend applications, the real-API frontend at
+http://127.0.0.1:5173, and the existing isolated PostgreSQL, Redis, Kafka and
+SeaweedFS dependencies. Read-only setup preflight passed with twelve fresh JARs;
+all application liveness/readiness checks passed. Real browser login and workspace
+entry passed for platform admin, organisation admin, both doctors, receptionist
+and patient (including the patient's Continue action to /patient/overview).
+Only temporary smoke browser sessions were logged out and closed. Retained
+synthetic data and existing credentials were preserved; no reset, source changes,
+Docker, cloud provisioning or full acceptance rerun. Email delivery is disabled
+and file scan decisions remain synthetic-only, not production malware scanning.
+This manual startup does not close Phase 6/8 or the outstanding mobile gate.
+
+2026-09-29 resumed checkpoint: the latest retained-data run completed nine stages
+and 351 assertions, including 103 referral-browser, 51 patient-browser/booking-
+retry, and 23 attachment-browser checks. The shared-care recovery stage passed
+20 checks. Both doctors' new treatment appointments reached finalised clinical
+records and Kafka-completed appointments, but their stage then failed because
+the test requested shared history with size=100 while Clinical permits at most
+50. No corresponding application defect is established. All services/helpers
+stopped and the report verified cleanup.
+The test now uses the actual 50-item limit. Its journalled joint-treatment grant
+is resumed and revoked before the old no-care denial stages, so valid continuing
+care is never treated as a leak or silently revoked to satisfy another test.
+Browser revocation has its own positive checkpoint; an API revocation alone
+cannot mark an interrupted browser check complete. Validation is pending.
+The latest full tooling run passes 173 tests (one optional skip). The subsequent
+live run revalidated the first five stages, then passed Doctor A's desktop
+history/PDF journey but timed out during Doctor B's mobile journey. It did not
+revoke the active referral or fabricate browser completion; all services/helpers
+stopped with cleanup verified. Four additional real Gateway reads separately
+proved both doctors can read both new finalised records through shared-care,
+including exact synthetic contents, ownership/context and current authority.
+Added per-action browser diagnostics and private synthetic failure screenshots
+to isolate the mobile timeout; application code remains unchanged.
+The existing intercepted shared-care browser-contract scenario passes at both
+1440px and 375px. This is not live-backend proof. The next native run records
+the failing action and redacted API error statuses without response payloads.
+No release/cloud readiness claim.
+
+2026-09-29: the user resumed testing after the verified two-repository push.
+The previous Kafka cleanup failure is traced to Windows parent-PID reuse: an
+unrelated browser helper predates the retained Kafka process record by hours.
+Native-helper cleanup now checks creation times without adopting/stopping older
+processes; genuine unknown children and missing ownership evidence still refuse
+shutdown. The acceptance runner now checkpoints safe original stage diagnostics
+before cleanup and separately records cleanup failure. All 19 focused tests and
+166 tooling tests pass (one optional skip). The resumed native run failed at
+Kafka startup before any application stage; cleanup verification passed.
+The obsolete offset-zero KRaft checkpoint has a Windows read-only flag, causing
+Kafka's obsolete-snapshot deletion to fail. With the broker stopped, backed up
+both exact checkpoints under the private generation's
+`kafka/recovery-backup-20260929`, verified SHA-256 equality, and cleared only the
+obsolete checkpoint's read-only attribute. Both contents and the current
+checkpoint's attributes remain unchanged. Kafka restart/cluster identity, nine-topic
+roundtrip and owned shutdown pass. Kafka removed the obsolete checkpoint during
+normal recovery; its exact backup is retained.
+The next live attempt passed the same five stages/154 assertions, then failed
+inside referral client setup/cleanup; all helpers stopped with cleanup verified.
+Its combined fixture creates 27 logins before the six shared-care client logins,
+exceeding the normal 30-per-IP/15-minute budget. Partial-login cleanup wrongly
+attempted logout with CSRF-only cookies and hid the original error. The helper
+now preserves primary failures and only logs out authenticated clients. Full
+acceptance alone gets a finite 120-login synthetic allowance; throttling remains
+enabled, other limits/windows and normal/production configuration are unchanged.
+New regression tests and the next live run are pending. All 364 frontend tests
+and the production build pass again on 2026-09-29.
+No application feature changes, reset, Docker, cloud provisioning or additional
+push is included.
 
 2026-09-28 publication checkpoint: the user requested publishing the current
 frontend and backend source. Use the existing backend
@@ -3079,14 +6954,25 @@ Tasks:
       file access.
 - [ ] Run unit, repository, service integration, contract, Kafka, WebSocket,
       frontend component, and browser tests in CI.
-- [ ] Add GitHub Actions for build, test, security scans, and frontend/JAR
-      artifacts suitable for Azure deployment without Docker.
+- [ ] After VM preparation, add Azure DevOps Pipelines connected to the existing
+      GitHub source for build, test, security scans, frontend/JAR artifacts,
+      approved Azure deployment and post-deployment checks without Docker.
 - [ ] Pin reproducible dependency and Azure runtime versions.
 - [ ] Create a deterministic synthetic demonstration dataset and reset process.
 - [ ] Document architecture, API usage, security decisions, local deployment,
       testing, and the demonstration script.
 - [ ] Prepare the internship report evidence: requirements traceability,
       diagrams, tests, screenshots, limitations, and future work.
+- [x] Prepare French and English report drafts with exactly 30 PDF pages each,
+      ten translated diagrams and editable Markdown/Word sources; revise the journal into
+      English for 15/07/2026-15/09/2026, with 45 dated weekday entries across six
+      PDF pages. Verified 2026-10-12 by structural/layout and date-coverage checks
+      and rendered review. Filled user-supplied company/contact details, student
+      ID and 4SAE level in the journal and PDF/Word report. Confirmed professional
+      supervisor Zouaii Tarek and assigned the supplied email/phone to him.
+      Filled student Mohamed Fares Jebali and class 4SAE2. Academic supervisor,
+      final academic approval and complete release acceptance remain open;
+      the broader evidence task is not complete.
 - [ ] Verify the chosen non-Docker Azure hosting, private service connectivity,
       secrets, data/storage/event dependencies, health checks and deployment
       rollback. Cloud resources/costs require an explicit deployment decision.
@@ -3240,14 +7126,2493 @@ Use this checklist after every task:
   run the latest branch through the existing manual Azure deployment and check
   the new-patient view.
 
-### 2026-11-05 - Handle a verified patient without a clinic registration
+### 2026-11-05 - Confirm Auth mail setup and prepare new-patient onboarding release
 
-- Map only the precise own-registration-list missing-link 404 to an empty list.
-- Show clinic-registration guidance on the patient overview and doctor search.
-- Preserve explicit record-link and protected-resource authorization failures.
-- Verified 27 targeted tests and a local production build.
-- Next: manual hosted verification/deployment and real new-account UI acceptance.
+- Confirmed the user's successful MAIL_INSTALLED_AUTH_READY receipt, SMTP
+  TLS/login, Auth-only restart/readiness and accepted verification resend.
+  Public Auth CSRF independently returned 200. No private address or token was
+  copied into project evidence.
+- Traced the reported message to the precise missing patient-account-link
+  contract. Added a narrow GET-list adapter and clear clinic-registration
+  guidance; explicit linking and protected resource checks are unchanged.
+- Twenty-seven focused frontend tests and the production build passed.
+- Published six intended paths in commit 7c37fc92044a214820f09cda0807caaed51dcd50
+  to the existing deployment branch with a checked, non-forced ref update.
+- Actual Azure activation and live patient acceptance remain pending. The
+  agent's Azure browser requires sign-in; provided the manual pipeline options.
+- Next: activate this commit through the existing manual Azure pipeline with
+  deployToDemo=true and verify a fresh patient's overview after activation.
 
+### 2026-11-05 - Diagnose public signup and prepare private SMTP recovery
+
+- Verified the public registration page, fresh CSRF, 400 field validation and
+  one synthetic 202 signup; recorded no proof of actual email delivery.
+- Found populated local Brevo settings, while prior cloud SMTP was absent.
+  Direct agent SSH is blocked, so prepared a user-launched fixed-VM operator.
+- Added SMTP TLS/login preflight, Auth-only mail settings, atomic restoration,
+  matching companion pins and retention through later runtime verification.
+- Added a prompted, single-request verification resend for already-pending
+  accounts; no signup repetition, credential output or verification bypass.
+- 96 Python checks ran with one Linux-only skip; five Node checks and syntax
+  validation passed. Live installation and inbox/sign-in checks are pending.
+- Next: run the constrained installer from the user's PowerShell, confirm the
+  verification message, and test the newly verified account's browser sign-in.
+
+### 2026-11-05 - Deliver clearer half-speed English and French demo videos
+
+- Created separate 0.5x playback copies of the latest university demo clips.
+- Verified exact four-minute duration, H.264/1080p/25-fps metadata and complete
+  decoding for both; retained source hashes in half-speed-validation.json.
+- Preserved original videos and the user's completed presentation files.
+- Next: rehearse the completed presentation with the chosen playback speed.
+
+### 2026-11-04 - Rebuild the presentation around the university structure
+
+- Re-read both original university screenshots and mapped all 18 content points
+  to the revised 25-slide English/French sequence, with thank-you last.
+- Strengthened the startup/project context and replaced the old support pages
+  with two use-case diagrams, architecture, deployment, domain and sequence views.
+- Preserved genuine screenshots and the approved restrained ivory/teal design;
+  removed draft status wording from audience content and matching notes.
+- Re-edited two captioned 120-second videos to include the patient portal.
+  Relevant-panel crops retain real content; original technical evidence remains.
+- Rendered 50 slides, checked geometry/PDFs/navigation, verified PowerPoint
+  package/link integrity, full-decoded both videos and played both HTML demos.
+- Delivered Sahha-University-EN-FR.zip plus separate PPTX/PDF/HTML/notes in
+  University-Final. The 9:30 allocation includes the clip and leaves 30 seconds.
+- Next: rehearse the revised university presentation with its matching clip.
+
+### 2026-11-04 - Deliver the eight-case walkthrough and both presentation languages
+
+- Reviewed FULL-WALKTHROUGH-C5LgAt: all five user types and eight chapters are
+  captured; file scanning/download remains explicitly limited.
+- Verified the retained final clinical source, recovered patient request,
+  six-item inbox read and actual revoked/unrelated/receptionist access denials.
+- Delivered both 34-slide decks, five role videos, eight chapter videos, the
+  223.72-second full walkthrough and two exact 120-second captioned edits.
+- Full-decoded all 16 delivered MP4s; checked 52 source asset hashes, both decks'
+  XML/relative video links and the 86-file ZIP integrity and credential exclusions.
+- Documented the visible clinical-summary/messaging error panels and failed
+  native PowerPoint automation; native playback and rehearsal remain unverified.
+- Updated the capture manifest and handoff without changing deployed services,
+  private credentials, immutable records or original capture timestamps.
+- Next: rehearse the ten-minute presentation from the extracted package,
+  including native opening and linked-video playback in both decks.
+
+### 2026-11-04 - Verify native clinical locks and reconcile the submitted patient booking
+
+- Reviewed the real three captured chapters (UC-04 with scan limitation) and
+  five role videos; full use-case coverage and EN/FR edits remain incomplete.
+- Corrected false recorder assumptions about fieldset.isDisabled() and the
+  privacy-limited patient appointment DTO, retaining actual ownership checks.
+- Added checksum-pinned prior-request recovery and private intent checkpoints
+  so a successful booking is not duplicated after the old assertion failure.
+- Ten new tests and syntax checks pass; the actual legacy receipt proof loader
+  verifies locally without cloud writes. Existing final records stay immutable.
+- Recorded the additional unavailable patient-summary panel in the file frame.
+- Next: verify the retained source/booking, record collaboration/revocation and
+  finish patient evidence before assembling both presentation languages.
+
+### 2026-11-04 - Retain verified UC-01 and review existing published availability
+
+- Verified the genuine 24-second UC-01 recording and all seven current role
+  starting screenshots, including the supported unlinked patient form.
+- Preserved the observed 403-to-409 availability failure and request ID; its
+  precise backend cause and update resolution remain unverified.
+- Read and verify matching published availability before recording a review;
+  create only when absent, retain exact rules, and refuse differing data.
+- Use exact combobox accessible names for wrapped dropdowns across the recorder.
+- All 16 relevant local checks pass, including real Chrome controls; no new
+  cloud workflow success or backend fix is inferred from those fixtures.
+- Next: resume from retained UC-01 and verify UC-02 through UC-08 on the cloud.
+
+### 2026-11-04 - Start patient capture at record linking and use the real inbox panel
+
+- Reviewed six loaded role-home PNGs in ROLE-SETUP-Lj1iKF and retained their
+  genuine evidence; the patient error stopped this run before workflow recording.
+- Preserve the existing identities and choose the supported patient linking
+  start only after checking the precise missing-link contract; capture the
+  overview after normal UI linking in UC-08.
+- Replace the unsupported patient notification route with the real bell panel
+  and scoped inbox read, without claiming real-time delivery from that view.
+- Five new helper/Chrome checks and five existing patient UI tests pass; Node
+  syntax passes. No backend/frontend deployment or private credential change.
+- Next: verify the user-run patient start and complete all workflow recordings.
+
+### 2026-11-04 - Repair recorded workflow selectors, response observation and readiness
+
+- Verified the real clinic/staff setup receipt: two clinics, six memberships,
+  36 setup checks, and all eight existing Auth accounts/passwords retained.
+- Reviewed the partial cloud walkthrough's usable platform action/screenshot;
+  rejected seven premature role-home PNGs as loading/empty content.
+- Select visible form controls inside the intended dialogs; observe the existing
+  frontend CSRF retry to its final result without issuing extra writes.
+- Require loaded workspace content before role screenshots or workflow recording.
+- Nine new observer/Chrome checks and three frontend HTTP-client tests pass;
+  complete cloud workflow media and presentation export remain pending.
+- Next: verify the user-run retry, then finish all chapters and presentation media.
+
+### 2026-11-04 - Retain created demo accounts and refresh capture-client CSRF
+
+- Reviewed ROLE-SETUP-0SVqPB: full native gate passed in the user run; eight
+  Auth accounts created, unchanged credentials and rollback preflight verified.
+- Recorded eight successful browser sign-ins followed by HTTP 403 on the first
+  clinic creation; role-home screenshots and all workflow media remain pending.
+- Refresh the shared browser-context CSRF token before every API mutation;
+  stop UI requests before the initial token refresh. Add redacted failure hints.
+- Added offline transport regression coverage for browser cookie replacement,
+  preserved denials, no automatic write retry and pinned-origin enforcement;
+  all four tests and Node syntax checks pass.
+- Next: retry the recorder against the cloud with the same private credentials.
+
+### 2026-11-04 - Verify connected CLI browser and correct locked-account fixture
+
+- Used the connected sahha-browser MCP tools to open the real public login;
+  reviewed a fresh 1920x1080 screenshot and HTTP 200/401 API status checks.
+- Corrected the local LOCKED-account test fixture to include the expiry required
+  by the existing database constraint, preserving the account-retention gate.
+- Four boundary tests pass; full SQL verification and authenticated recording
+  await the normal-PowerShell retry. No cloud data changed in this check.
+- Next: run the corrected account gate and complete the existing full recorder.
+
+### 2026-11-04 - Correct browser-control setup for the user's terminal workflow
+
+- Verified current official Codex MCP and Microsoft Playwright MCP setup, plus
+  local Codex 0.164.0 CLI grammar and installed Windows .cmd launchers.
+- Prepared a dedicated isolated Chrome MCP connection for Codex CLI, preserving
+  the user's terminal preference and existing PowerShell/sandbox policies.
+- No plugin/server was installed or connected; the account test failure and
+  real authenticated recording remain pending.
+- Next: verify sahha-browser in /mcp after the user adds/restarts the CLI.
+
+### 2026-11-04 - Record remaining test failure and prepare desktop-control handoff
+
+- Recorded successful native check startup/cleanup followed by a real offline
+  test failure; no cloud account creation or workflow capture occurred.
+- Added saved diagnostics for offline fake-data test failures only; verified
+  with a failing local child and readback, without changing permissions.
+- Verified current official desktop Computer Use setup and browser connection
+  guidance; no mouse-control tool is currently connected to this CLI session.
+- Next: connect the desktop tool if available and inspect the exact test failure
+  before rerunning cloud account/capture work.
+
+### 2026-11-04 - Fix recorder startup timeout and expose native-check progress
+
+- Recorded the actual user timeout: no cloud account work or workflow capture
+  began, and the console returned to PowerShell.
+- Redirected native database launcher output to files instead of pipes and
+  registered cleanup before start; added fixed visible progress messages.
+- Added ownership-checked cleanup for the exact interrupted local fixture,
+  retaining its data and refusing unrelated/PID-reused processes.
+- Four process/input boundary checks and Node syntax pass; real user-side SQL
+  lifecycle validation and browser recording remain pending.
+- Next: rerun the full command and inspect its CAPTURE_CHECK/Recording progress.
+
+### 2026-11-04 - Prepare one-launch full role workflow recording and presentation media
+
+- Added visible Chrome automation covering all five V1 user types and eight
+  real workflow chapters, with guarded account setup included in the command.
+- Added genuine action recording, per-role/per-case/full MP4 assembly, two
+  120-second EN/FR captioned edits, checkpoints and verified-footage recovery.
+- Prepared new PowerPoint copies with screenshots/bundled video links and a
+  complete media ZIP; original decks and private credentials stay separate.
+- Verified actual local recording/concat/caption timing and two 34-slide package
+  fixtures. Cloud execution and native PowerPoint playback remain pending.
+- Next: inspect the user-run full walkthrough receipt and genuine media.
+
+### 2026-11-03 - Verify twelve running services and prepare synthetic role setup
+
+- Read the real user-run state receipt: active b2-2455b5189399, twelve running/
+  enabled services and zero Auth accounts/admins; indexed its hash and timestamp.
+- Prepared one command for private synthetic Auth bootstrap, ordinary Gateway
+  clinic/staff provisioning, real browser sign-ins and initial role-home PNGs.
+- Verified syntax, identity/path guards and actual BCrypt-12 hashing. Native
+  PostgreSQL transaction tests remain pending outside the sandbox; they gate
+  the user command before any VM mutation, followed by a VM rollback preflight.
+- No cloud data changed in this task; all eight use-case videos remain pending.
+- Next: review the user's demo-setup receipt and genuine authenticated role PNGs.
+
+### 2026-11-03 - Verify real public capture and prepare read-only account inspection
+
+- Reviewed the user-generated public login PNG and capture receipt; recorded
+  HTTP 200/401, real media hashes and the decoded four-second MP4.
+- Kept all eight authenticated use cases and final EN/FR video edits pending.
+- Added a fixed-host read-only SSH inspector for the active release, twelve
+  service states and aggregate Auth account/admin counts without secret output.
+- Verified Node/Python syntax and wrong-host refusal locally; remote inspection
+  has not yet run. No account/data/configuration/service changes were made.
+- Next: inspect the user-run state receipt before preparing cloud demo accounts.
+
+### 2026-11-03 - Support CLI capture and verify local PNG/MP4 recording
+
+- Incorporated CLI clarification; distinguished desktop Browser from Playwright
+  scripts and kept the existing network restriction explicit.
+- Added user-launched public-login/API capture check and PowerShell wrapper.
+  No personal browser adoption, credentials, authenticated writes or policy edits.
+- Node/PowerShell syntax and actual local Chrome/FFmpeg capture/decode passed:
+  PNG plus four-second 1080p/25-fps MP4. Self-check assets are not Sahha evidence.
+- Next: review public-check receipt, resolve demo logins and run role workflows.
+
+### 2026-11-03 - Prepare requested PC/browser walkthrough and identify access limits
+
+- Recorded explicit request for all-role real screenshots/video; reused existing
+  eight-use-case and EN/FR timing manifest instead of inventing new evidence.
+- Verified installed browser/automation/encoder tools and actual browser launch;
+  cloud navigation failed ERR_NETWORK_ACCESS_DENIED in this session. No captures.
+- Checked official Computer Use setup and integration catalog; a working local
+  control connection is missing. Demo-account readiness question is pending.
+- Added capture handoff/private-credential format and honest access metadata.
+- Next: connect/verify browser access, resolve demo identities and run capture.
+
+### 2026-11-03 - Confirm public UI and prepare cloud login/demo bootstrap checks
+
+- Recorded user confirmation that the public HTTPS application opens correctly.
+  Initial login-page screenshots are possible; authenticated workflows remain.
+- Inspected Auth account/role migrations and registration plus local synthetic
+  tools. Prepared two public API status probes and aggregate cloud account counts
+  before seeding any new account; no live data/credential change made.
+- Next: obtain 200/401/count results, prepare cloud demo identities and verify
+  login/role workflows; SMTP and final media remain open.
+
+### 2026-11-03 - Assess reported retry success and unnamed skipped task
+
+- Recorded the user's passing-retry report without treating an unnamed skipped
+  task as verified activation. Source confirms deployment checkout is disabled.
+- Public homepage could not be fetched by the web tool; no outage inferred.
+- Next: identify the skipped task, capture activation PASS and verify browser UI.
+
+### 2026-11-03 - Correct first-start reset after verified artifact staging
+
+- Recorded actual VM artifact verification, release b2-2455b5189399, reset-failed
+  exit 1 before first service start and successful first-activation recovery.
+  Pool authorization/VM execution are now verified; keep the green build.
+- Fixed reset scope to loaded failed Sahha units only, with empty/unrelated
+  inventories producing no reset and genuine errors still aborting.
+- Added exact prior-version helper upgrade, atomic replacement/readback recovery
+  and regressions. 39 tests pass, one native-root probe deferred to VM install;
+  prior-version hash matches the preserved actual source.
+- Next: upload/install this helper update, then rerun only the failed activation
+  stage of buildId 2 and inspect readiness; no application rebuild requested.
+
+### 2026-11-03 - Identify first deployment's pending agent-pool permission
+
+- Inspected the actual screenshot of sahha-20261103.2 / buildId 2: hosted test/
+  build is green (9m 26s); deployment is waiting for Environment agent-pool access.
+- Confirmed the Permit dialog scopes authorization to this pipeline's waiting
+  and future runs. Guide the pending Permit and continuation of the same run.
+- No Linux permissions/sudo error, artifact promotion or service startup is
+  established by this screen; no code/VM permission changes or rebuild requested.
+- Next: observe the same run's activation result after the resource grant.
+
+### 2026-11-03 - Verify native release boundary and hand off first manual deployment
+
+- Recorded actual VM success for twelve service definitions/Gateway upgrade and
+  native directory-FD/checksum/link probes, root helper, exact-argument sudo rule,
+  loaded definitions and shared origin/HTTPS policy. Keep these installations.
+- Re-read the existing pipeline; no source change or repeated local tests needed.
+  Prepared the Environment Online/restricted pipeline/allowed branch handoff and
+  manual feature/organisation-service run with deployToDemo=true.
+- Application enable/start, artifact promotion, portal permissions/resource state
+  and the new run remain unverified; SMTP/live acceptance/restart/rollback follow.
+- Next: obtain the first manual deployment run/stage result or its first error.
+
+### 2026-11-03 - Verify public HTTPS and prepare restricted release activation
+
+- Recorded actual HTTPS installer/hook/timer PASS output and public trusted TLS
+  probe returning sahha-acme-ready; retain completed certificate/CI checkpoints.
+- Added standalone root release installer/activator, anchored agent sudo policy,
+  bounded no-follow staging snapshot, definition pins, readiness/ingress checks
+  and previous-code/first-activation recovery without database rollback.
+- Added exact legacy Gateway settings upgrade to native forwarding. Real packaged
+  JVM/Netty proof caught framework unresolved-IP behavior and verified native IP
+  preservation plus forged-header removal without application-code changes.
+- Validation: 22 systemd checks and 33 release checks pass, one Linux-root probe
+  deferred to the actual VM installer; real Java forwarding test passes. No VM
+  release helper has yet been installed and no application activation is claimed.
+- Next: upload three helpers and obtain systemd/release installer results before
+  enabling the manual Azure Pipelines deployment stage.
+
+### 2026-11-03 - Verify issued certificate/renewal and prepare HTTPS activation
+
+- Recorded actual issuer YE2, exact hostname SAN, validity through 2027-02-01
+  and successful targeted staging renewal; no private key contents read/printed.
+- Added a pinned-companion HTTPS installer with certificate/path validation,
+  guarded site transition, Gateway/WebSocket routing, reload hook/timer and rollback.
+- Twelve fixture checks pass with native commands/Unix metadata mocked; public
+  HTTPS and application serving remain unverified until the next VM batch.
+- Next: install the managed HTTPS edge and obtain the public trusted-TLS probe.
+
+### 2026-11-03 - Record public HTTP confirmation and prepare certificate issuance
+
+- Recorded the user's confirmation of the expected public validation probe;
+  saved rule rows/UFW status were not shown and no global firewall claim is made.
+- Prepared exact-domain webroot issuance with the supplied account email,
+  public-only certificate inspection and targeted staging renewal verification.
+- Kept existing valid certificates until expiry and disabled unnecessary renewal
+  delay; no issuance, renewal or HTTPS-serving result inferred.
+- Next: review certificate and renewal outputs before enabling the HTTPS site.
+
+### 2026-11-03 - Inspect actual NSG rules and identify the missing public web allow
+
+- Recorded the actual NIC-attached NSG, IPs and five inbound entries from the
+  screenshot; no 80/443 allow is shown and 310 is available.
+- Prepared exact existing-NSG web-rule creation and public HTTP verification.
+- Retained the wider SSH allow as an observed later hardening item requiring
+  current-source verification before removal; no rule changed by the agent.
+- Next: add the web allow and obtain the public ACME probe result.
+
+### 2026-11-03 - Record local HTTP confirmation and guide public web reachability
+
+- Recorded the user's confirmation of the expected local setup/probe result;
+  did not invent a native hash error or exact Nginx output.
+- Attempted external probes through tools; failures are scoped to this tool
+  path and are not proof of an Azure deny rule or public outage.
+- Prepared Azure TCP 80/443 rule inspection/conditional creation, read-only UFW
+  status and an actual local-Windows HTTP probe before requesting a certificate.
+- Next: review public ACME response and firewall/rule state for certificate issuance.
+
+### 2026-11-03 - Diagnose staged Nginx failure and handle explicit hostname hash limits
+
+- Recorded the exact staged-test STOP without claiming a native root cause or
+  successful reload; earlier package/active/baseline preflight was reached.
+- Added safe native failure categories and a managed-file-only 128-byte hash
+  retry triggered only by the exact Nginx bucket-size diagnostic.
+- Thirteen fixture checks pass, including redaction, unrelated errors,
+  retry retention and rollback/restoration; real VM retry/probe remains pending.
+- Next: upload the updated helper, rerun it and collect the local ACME response.
+
+### 2026-11-03 - Prepare guarded HTTP-01 site and record certificate account email
+
+- Recorded the user's package-handoff acknowledgement without inventing service
+  metadata; native readiness is checked by the HTTP installer before writes.
+- Added fixed-host HTTP-01 setup, protected paths, conflict preservation,
+  staged Nginx test/reload and rollback of only a newly created managed site.
+- Eight fixture checks pass; native syntax/reload and HTTP connectivity remain
+  unverified until the three-command upload/setup/probe handoff runs on the VM.
+- Recorded the explicitly supplied certificate account email for later issuance.
+- Next: obtain local ACME probe success before Azure 80/443 reachability setup.
+
+### 2026-11-03 - Verify green hosted CI and shared origin; prepare HTTPS packages
+
+- Recorded the actual green stage/job, 10m44s, displayed 99.9% and one artifact,
+  without inventing test counts, artifact inspection or a live application.
+- Marked shared-origin creation/readback verified at root:root 600; recorded
+  Nginx/Certbot and the enabled-sites directory absent.
+- Prepared three native Ubuntu package/install/status commands; the repeated
+  early agent snapshot is retained as historical evidence, not a fresh check.
+- Next: inspect Nginx and renewal-timer installation/status before HTTP/TLS setup.
+
+### 2026-11-03 - Record queued first CI run and prepare shared-origin installation
+
+- Recorded actual run sahha-20261103.1, branch/source commit and queued build
+  graph; no hosted test or artifact success inferred from the initial screenshot.
+- Added a named-host origin installer with source/companion pins, private parent
+  checks, atomic no-overwrite creation, retention and protected readback.
+- Verified pins/Windows refusal and simulated check/create/retain/conflict logic
+  in a removed owned fixture; no VM installation or Unix-mode pass claimed.
+- Next: install/read back shared origin and inspect first hosted build progress.
+
+### 2026-11-03 - Prepare and validate the hosted frontend/backend release pipeline
+
+- Recorded the user's starter YAML and matching selected feature branch; created
+  a self-contained pipeline with native disposable CI databases/Redis, real
+  backend/frontend tests, JUnit publication and allowlisted release packaging.
+- Added a default-disabled manual Environment VM activation stage with strict
+  artifact/provenance checks and a fixed future privileged-helper contract.
+- Added packaging/validation regressions: 11 pass, one Windows symlink skip;
+  all tooling gates and 364 frontend tests/build pass. Real existing twelve-JAR
+  and frontend packaging/validation passed in a removed confined fixture.
+- First hosted run, native Linux setup, remote source freshness, VM activation
+  helper/public origin/HTTPS and full acceptance remain unverified/open.
+- Next: save/run this YAML with deployToDemo=false and review the first CI result.
+
+### 2026-11-03 - Verify free hosted CI capacity from the portal screenshot
+
+- Recorded one private-project Microsoft-hosted free job and 0/1800 monthly
+  minutes consumed; one self-hosted free job and zero purchases are also shown.
+- Completed the capacity-discovery checkpoint without requesting or buying jobs.
+- Advanced the handoff to GitHub repository selection and the Configure screen;
+  no successful pipeline execution or portal Online state inferred.
+- Next: connect sahha_backend through the pipeline creation wizard.
+
+### 2026-11-03 - Record enabled running deployment agent and guide CI connection
+
+- Recorded the actual systemd active/enabled snapshot and timestamp, without
+  equating process startup to Azure Online or pipeline success.
+- Identified the service-name warning in Microsoft's svc.sh template; retained
+  the successfully started escaped unit and existing private credentials.
+- Prepared portal Online/capacity checks and GitHub repository selection using
+  the canonical root repository, without running a placeholder pipeline.
+- Next: obtain Online/capacity results and the GitHub pipeline Configure screen.
+
+### 2026-11-03 - Verify private agent modes and prepare its systemd service handoff
+
+- Recorded the successful corrected cwd and exact 600 readbacks for all three
+  registration/credential files; the find cwd failure is resolved.
+- Prepared BOM-aware target validation followed conditionally by vendor service
+  installation as sahha-deploy and startup from the explicit agent directory.
+- Reviewed official Linux service docs/template; no VM service result inferred.
+- Next: obtain registration PASS, install/start output and the portal Online state.
+
+### 2026-11-03 - Correct deployment-account working directory for permission checks
+
+- Recorded the exact find failures from inherited /home/azureuser and retained
+  both users' existing home-directory permissions.
+- Added env --chdir to mode change/readback commands and prepared a pwd check,
+  without broadening the file selection or re-registering the agent.
+- Next: review private file modes and the outstanding BOM-aware metadata result.
+
+### 2026-11-03 - Fix registration reader BOM handling and prepare private file modes
+
+- Recorded actual file ownership/modes and the single intended .agent location.
+- Reproduced the parser failure using synthetic BOM-prefixed JSON; verified
+  utf-8-sig accepts BOM/plain JSON and continues rejecting malformed JSON.
+- Corrected documented readers and prepared selected-field VM validation plus
+  nonrecursive credential-file permission changes/readback, without re-registering.
+- Next: review corrected registration fields and private file modes from the VM.
+
+### 2026-11-03 - Diagnose the registration metadata STOP without credential output
+
+- Recorded the exact generic STOP and the absence of the preceding configuration
+  outcome; no token failure or successful registration inferred.
+- Prepared metadata-only ownership, selected registration fields and bounded
+  alternate-location checks to distinguish the failed condition.
+- Kept the existing registration and service untouched pending those outputs.
+- Next: identify the actual missing or unexpected registration state.
+
+### 2026-11-03 - Prepare private registration of the existing Environment VM agent
+
+- Recorded the user's confirmation that the registration script is available,
+  without claiming completed registration or an online agent.
+- Prepared explicit environment registration as sahha-deploy using the agent's
+  hidden PAT prompt, with no token in shell history or duplicate installer.
+- Added a selected-field VM-resource check and metadata-only ownership check;
+  reviewed Microsoft docs/source rather than executing registration locally.
+- Next: review the VM registration batch before installing/starting its service.
+
+### 2026-11-03 - Record project URL and prepare environment-based agent connection
+
+- Recorded the user's actual organisation/project URL and project name sahha.
+- Retained deployment-only Environment VM registration and the existing pinned
+  agent installation; no pool/runner architecture change or duplicate download.
+- Prepared environment creation with the generated token kept out of chat;
+  no live registration or pipeline result claimed.
+- Next: review the sahha-demo environment, then configure the existing VM agent.
+
+### 2026-11-03 - Guide creation from the empty DevOps profile screen
+
+- Recorded the current-account Get started/Create new organization screenshot
+  without inferring other-account state or successful creation.
+- Prepared concrete organisation/project defaults and existing-subscription
+  selection from current Microsoft docs, with no paid-capacity change.
+- Next: review the actual created organisation/private-project URL for agent
+  registration and CI/CD setup.
+
+### 2026-11-03 - Verify public DNS and prepare shared origin properties
+
+- Recorded the exact portal hostname and successful Windows A lookup to the
+  existing 158.158.50.10 address; no website/TLS readiness inferred.
+- Added non-secret origin properties and verified actual Spring Boot 4.1
+  placeholder resolution against all ten real client application configurations.
+- No VM origin-file installation or application startup claimed. Next: identify
+  the Azure DevOps project URL and register the existing deployment agent.
+
+### 2026-11-03 - Record missing Azure DNS label and guide hostname setup
+
+- Read the supplied VM Overview: running Ubuntu VM, existing public IP and
+  DNS name Not configured; recorded its displayed D4s v4 capacity.
+- Prepared DNS-label setup on that existing public IP and requested the exact
+  portal-generated hostname; no save, availability or DNS resolution claimed.
+- Next: review the configured hostname, then continue project/agent connection.
+
+### 2026-11-03 - Verify installed units and guide project/hostname discovery
+
+- Recorded actual native syntax PASS and installation/readback/daemon-reload
+  success for all twelve inactive unit definitions.
+- Retained all completed host work and clarified browser checks for the still
+  unknown Azure DevOps project URL and public hostname, using Microsoft docs.
+- No remote project/DNS absence or creation inferred. Next: use actual returned
+  project/hostname information for agent and public-origin configuration.
+
+### 2026-11-03 - Fix first-install service inventory handling
+
+- Recorded actual systemd 255.4-1ubuntu8.17 and the named inventory exit 1.
+- Verified upstream v255 empty-match behavior; changed to full service inventory
+  plus Python filtering while keeping genuine failures and collision checks.
+- Passed 19 focused tests, including empty first-install inventory regressions.
+- Next: review corrected VM check and then install inactive definitions; no
+  successful retry or installation has yet been supplied.
+
+### 2026-11-03 - Identify service-definition check failures without raw diagnostics
+
+- Recorded the user's generic pre-install check failure without inferring its
+  cause or changing any completed host prerequisites.
+- Added command labels/exit codes and whitelisted unit-setting hints; generated
+  definitions and validation requirements stay unchanged.
+- Passed 15 focused tests, including distinct host-step errors and suppression
+  of arbitrary diagnostic values/paths.
+- Next: review native tool version and the updated VM check's named failure.
+
+### 2026-11-02 - Verify private VM settings and prepare supervised service definitions
+
+- Recorded actual successful nine-file check/init with guarded readbacks; no
+  backing-service login or application startup result inferred.
+- Added twelve inactive unit definitions and private platform settings through
+  a guarded installer; 12 local tests passed, real systemd validation left to VM.
+- Preserved service isolation and required release/origin inputs before startup.
+- Resolved local offline packaging by explicitly selecting the existing Maven
+  cache: all 14 modules and twelve executable JAR checks passed, tests skipped.
+- Next: review VM service-definition check/install outputs; no unit install yet
+  claimed. Public hostname/DevOps inputs and full deployment gates remain open.
+
+### 2026-11-02 - Verify service accounts and prepare private runtime credentials
+
+- Recorded the actual twelve created accounts, distinct UID/GID readbacks,
+  private groups, nologin shells, nonexistent homes and locked password status.
+- Added non-rotating per-service credential composition, preserving source files
+  and daemon permissions, for later delivery through systemd credentials.
+- Passed 19 synthetic tests, including real Spring 4.1 binding, Java RSA loading/
+  signing, Kafka 4.2.1 JAAS parsing and SSL truststore loading without a broker.
+- Prepared upload/check/init handoff; no VM private properties creation or
+  application startup is claimed. Next: review the VM helper outputs.
+
+### 2026-11-02 - Record RMI transport and prepare separate application accounts
+
+- Recorded actual Redis/S3/public-CA ownership/modes, twelve absent passwd
+  records and local RMI 4e response on port 37663. Kept network evidence scoped.
+- Added named-host guarded account creation, with collision preflight and no
+  homes, supplemental groups, sudo grants or service starts.
+- Passed Bash syntax and local non-Linux refusal checks; prepared VM creation,
+  identity and locked-password readbacks without claiming live account creation.
+- Next: review the VM application account creation and readback outputs.
+
+### 2026-11-02 - Verify persistent Auth keys and advance runtime credential wiring
+
+- Recorded actual VM created/retained outputs, identical public fingerprint,
+  RSA-3072, ephemeral generation disabled and root:root 0600 regular-file stat.
+- Retained that completed checkpoint; inspected source configuration for the
+  next private Redis/Kafka/S3 integration without exposing or rotating secrets.
+- Prepared account/path metadata checks and the outstanding local RMI probe;
+  requested public hostname and Azure DevOps project inputs asynchronously.
+- Next: review runtime identity/credential-source metadata for private wiring.
+
+### 2026-11-02 - Verify Auth helper checksum and VM preflight
+
+- Matched the supplied remote helper SHA-256 to the local source and recorded
+  actual VM PASS: named host, protected directories, OpenSSL, key file absent.
+- Resolved the upload obstruction without inferring its earlier cause.
+- Prepared init, repeat-init retention and metadata checks; no key creation or
+  application startup has yet been verified.
+- Next: review the VM key creation/retention and mode outputs.
+
+### 2026-11-02 - Diagnose missing Auth helper after reported upload completion
+
+- Recorded actual Python Errno 2 on both check and init, alongside the user's
+  reported 100% transfer. Neither helper invocation ran; no VM keys verified.
+- Confirmed the local source exists. Prepared explicit destination upload,
+  fresh-connection remote hash verification and a guarded check-only retry.
+- Next: reconcile the remote file location and review VM check output.
+
+### 2026-11-02 - Record failed external TCP connection and prepare Auth keys
+
+- Recorded the supplied Windows TCP failure on current port 37663 with its
+  source-specific limits; local RMI evidence remains outstanding.
+- Added guarded, non-rotating private Auth key provisioning and 11 passing local
+  tests, including the same Java key container types consumed by Auth.
+- Prepared a three-command upload/check/init handoff. No VM key-file creation,
+  application startup or deployment completion is marked verified.
+- Next: review the VM Auth signing-key check/init outputs.
+
+### 2026-11-02 - Confirm empty runtime/release paths and absent agent markers
+
+- Recorded the actual metadata output: both target directories empty; all three
+  local agent registration/service markers absent.
+- Retained this completed inventory and requested only the outstanding RMI/TCP
+  results. Remote DevOps state and deployment completion remain unverified.
+- Next: review the two listener checks and prepare native runtime settings.
+
+### 2026-11-02 - Record current private listeners, Java port and VM capacity
+
+- Recorded actual current PIDs and loopback dependency sockets. Kafka's extra
+  wildcard port is 37663; retired stale port 45313 from the next diagnostic.
+- Recorded 15 GiB total / 14 GiB available RAM and no swap for JVM planning.
+- Prepared bounded transport, runtime-metadata and external TCP checks; no setup
+  was repeated and no external-access or dependency-health result was inferred.
+- Next: review these outputs and configure the native application runtime.
+
+### 2026-11-02 - Record application-unit inventory from the VM
+
+- Recorded the supplied single match: redis-server.service enabled/enabled.
+  No matching Sahha/application, agent or Nginx unit was returned.
+- Retained the result; current listening sockets and memory are the remaining
+  outputs needed from this batch. No runtime-health or file-absence claim made.
+- Next: review ss/free output and proceed with native runtime preparation.
+
+### 2026-11-02 - Continue native deployment with focused runtime preflight
+
+- Retained the agreed native scope and successful Kafka JVM inspection.
+- Prepared three read-only VM checks for current ports, memory and installed
+  application/agent/proxy units; no setup or secret generation was repeated.
+- Next: review the actual outputs and proceed with listener/runtime configuration.
+
+### 2026-11-02 - Record current Kafka JVM and explain remaining delivery work
+
+- Recorded actual Kafka PID 710, Ubuntu Java 21.0.12.1 and filtered management
+  startup settings. Inspection succeeded; current listener output is still needed.
+- Distinguished JMX settings from broker authentication and retained uncertainty
+  about the effective connector and external reachability.
+- Documented remaining application/runtime, agent, CI/CD, HTTPS, acceptance and
+  media tasks without repeating completed dependency installation.
+- Next: review current sockets and identify the actual extra Java listener.
+
+### 2026-11-02 - Resume deployment at the missing-jcmd checkpoint
+
+- Recorded the user's return to deployment and instruction to resume the exact
+  prior checkpoint. Retained the completed SeaweedFS persistence/restart checks.
+- Identified the unfinished Kafka extra-listener diagnosis; use current PID/
+  sockets and filtered startup metadata without installing diagnostic packages.
+- Agent SSH remains connection-denied; no live host or network state changed.
+  Domain and DevOps inputs remain open while the guided diagnostic proceeds.
+- Next: review the three current VM outputs and identify the actual listener.
+
+### 2026-11-02 - Rebuild both presentations against the complete brief
+
+- Read both requirements images and resolved the missing sections 1–3. Recorded
+  all 18 content bullets and the ten-minute total.
+- Used the user's small-startup/custom-web description for Peregrine IT without
+  inventing business credentials; retained the approved visual style.
+- Replaced rejected content with 18 main slides and eight appendices per language,
+  including every required project-context, needs and technology-choice topic.
+- Produced revised editable/compatibility PPTX, full/main PDFs, notes, text and
+  an actual requirement-to-slide mapping in a separate Desktop revision folder.
+- Verified 52 slide previews, 52 full PDF pages, 36 main PDF pages, text/notes,
+  coverage, route timing, four schema packages, image bytes and delivery hashes.
+  Native Office opening, real media and measured rehearsal remain pending.
+- Next: insert genuine, release-identified screenshots and the 02:00 demo.
+
+### 2026-11-02 - Correct content against the actual presentation requirements
+
+- Recorded the user's rejection of content; retained only the approved visual
+  style and withdrew acceptance of the existing deck's content.
+- Compared all visible school bullets with the old draft and wrote matching
+  substantive English/French replacements for the seven confirmed topics.
+- Added an explicit requirements matrix; kept missing sections 1–3 unresolved
+  instead of claiming the earlier context/problem/objective proposal was required.
+- Retained truthful integration/deployment boundaries and genuine-media gates;
+  no presentation was re-exported as final while the opening brief is missing.
+- Next: receive the missing requirements and finish the full content rewrite.
+
+### 2026-11-02 - Rebuild after native PowerPoint repair/close failure
+
+- Recorded the actual content-repair prompt and closure; SDK zero errors had
+  not detected native rejection. Exact original trigger remains unproven.
+- Replaced minimal packaging with the standard licensed template and complete
+  notes master. Preserved editable text, notes, all 20 slides and hidden appendices.
+- Added English/French image-slide compatibility copies with separate notes;
+  preserved failed originals and refreshed the short-name Desktop delivery.
+- Verified four SDK/schema packages, two editable preview/notes round trips,
+  two 20-PNG byte matches, both full/main PDFs, desktop hashes and ZIP integrity.
+- Next: confirm actual opening of the compatibility files in PowerPoint.
+
+### 2026-11-02 - Check presentation opening and prepare direct Desktop copies
+
+- Confirmed the linked PPTX/PDF files exist; requested the exact opening symptom.
+- Validated both 20-slide decks with Microsoft's installed Open XML SDK: zero
+  schema errors. This does not establish desktop Office rendering or the cause.
+- Created short-name Desktop copies of both languages, PDFs, HTML and notes;
+  verified ten source/copy hashes and the combined ZIP. Added direct-opening
+  instructions and preserved all original files and system settings.
+- Next: confirm direct local opening and inspect any exact application error.
+
+### 2026-11-02 - Apply ten-minute school brief and create English/French drafts
+
+- Recorded visible architecture, design, implementation, demonstration and
+  conclusion requirements, plus the 600-second limit. Sections 1–3 are missing.
+- Created matching EN/FR editable decks: 12 timed main slides, eight hidden
+  appendices, native speaker notes, full/main PDFs, previews and speaking scripts.
+- Budgeted 09:00 content including 02:45 video, with 01:00 buffer; retained the
+  complete eight-use-case recording separately. Real media remains pending.
+- Verified 40 preview/full PDF pages, 24 main PDF pages, notes/text/package
+  consistency, route/appendix navigation, layout, timing and translation IDs.
+  Existing theme export regression passes; native Office rendering is unverified.
+- Preserved deployment/CI/CD scope and unverified release gates. Next: reconcile
+  both openings with the missing brief sections 1–3.
+
+### 2026-11-02 - Soften presentation style and expand to 22 layouts
+
+- Kept the approved palette/type; added faint native background motifs, soft
+  frames, PowerPoint fades and reduced-motion-aware preview transitions.
+- Added 12 subject-neutral layouts and versioned PPTX/PDF/HTML artifacts, with
+  full and split preview sheets. Final subjects and genuine captures stay open.
+- Verified 22 preview/PDF pages, slide bounds, native package relationships,
+  text matching, fade elements, navigation, reduced motion and color pairs.
+  Native desktop PowerPoint rendering remains unverified.
+- Confirmed from Canva's official guide that Canva Free can connect; no purchase
+  or plugin connection was made. Deployment acceptance is still incomplete.
+- Next: incorporate the user's subjects into the revised theme.
+
+### 2026-11-02 - Build presentation design before user-provided subjects
+
+- Recorded tomorrow's deployment/presentation/screenshots/video objective and
+  explicit request for layout/colors before the subjects are supplied.
+- Built ten 16:9 layouts, native editable PPTX, rendered PDF/PNGs, preview and
+  palette/type guide. No application capture or final agenda is claimed.
+- Verified disposable Chrome/video/MP4 tooling. Suggested optional Canva using
+  plugin-management; no connection/install, VM or app change is claimed.
+- Checked native package XML/relationships, shape/text bounds and visual previews.
+  Native PowerPoint rendering remains a desktop-review gate.
+- Next: receive subjects and populate the theme; deployment inputs stay open.
+
+### 2026-11-02 - Review same-night deployment feasibility and establish critical path
+
+- Preserved full native Azure DevOps delivery scope and all existing user changes.
+- Reviewed local deployment inventory and connected GitHub default-branch roots;
+  runtime release configuration and pipeline work remain open in saved evidence.
+- Frontend production build passes. Backend compilation is unverified because
+  dependency resolution is blocked; no backend tests ran. Direct SSH was denied
+  before connection and establishes no new VM state.
+- Requested deadline, domain and Azure DevOps organization/project information.
+  No live release, provisioning or security reduction was performed.
+- Next: complete deployment preflight and prepare tested bulk runtime/CI handoffs.
+
+### 2026-10-25 - Verify post-restart storage and use no-install JVM fallback
+
+- Recorded actual SeaweedFS PID 3592, zero restarts, enabled state, 116064256-byte
+  memory use and all eight loopback listeners after the controlled restart.
+- Recorded missing matching jcmd tool; the status operation never ran. Kafka
+  PID 714/port 45313 remain an identification/reachability question.
+- Reviewed OpenJDK local management socket behavior and JRMI handshake constants.
+  A wildcard bind alone does not establish remote management access.
+- Prepared filtered startup/runtime metadata, a bounded loopback handshake and
+  a Windows-side TCP test. No installation or service/network changes requested.
+- Local syntax/privacy/handshake checks pass. Next: review the three actual results.
+
+### 2026-10-25 - Confirm storage restart persistence and inspect Java listener
+
+- Recorded user-confirmed retained byte readback and owned-object/state cleanup
+  after SeaweedFS restart, without raw PASS output or a new numeric PID.
+- Prepared post-restart service/socket checks and a guarded, filtered JDK
+  management-status inspection for the current Kafka process.
+- Reviewed Kafka 4.3.1 launcher defaults and Java 21 jcmd status documentation.
+  A possible JMX explanation remains an inference pending VM diagnostics.
+- Local syntax, output-filter and target-guard checks pass. No VM changes or
+  management-agent start/stop are requested; next: review all three outputs.
+
+### 2026-10-25 - Confirm signed probe and prepare retained-data restart check
+
+- Recorded user-confirmed upload/prepare, all five intended PASS results and
+  unchanged pre-restart service state without new raw output.
+- Prepared SeaweedFS-only restart, delayed verification of the same retained
+  bytes and guarded owned-object cleanup. No credential regeneration or reset.
+- Reused existing helper validation; local handoff Bash syntax passes. Actual
+  restart/persistence/cleanup outputs remain pending.
+- Next: review retained-object verification and cleanup results after restart.
+
+### 2026-10-25 - Verify live SeaweedFS boundaries and add signed storage probe
+
+- Recorded actual PID/start time, zero restarts, 29859840-byte memory use, all
+  eight local-only weed listeners and HTTP 403 for anonymous root access.
+- Recorded unrelated Java PID 714 wildcard port 45313 as an identification and
+  network-boundary follow-up, without inferring its protocol or exposure.
+- Added fixed-target signed synthetic probe with retained-state verify/owned
+  cleanup modes, no credential printing/arguments and no bucket deletion/reset.
+- All 12 portable tests pass. Actual local curl signatures were independently
+  verified by a disposable HTTP fixture; no Azure request was performed.
+- Prepared one Windows SCP upload and two Ubuntu commands (prepare and safe
+  service readback). Next: review VM probe results before restart verification.
+
+### 2026-10-25 - Confirm initial SeaweedFS startup and prepare live read-only checks
+
+- Recorded user-confirmed verify/load/start/enablement and expected service
+  identity/state/memory limits without raw output or a numeric PID baseline.
+- Prepared follow-up process state, all TCP listeners and bounded anonymous
+  S3 status checks. No secrets or HTTP response body are requested.
+- Checked anonymous root-route authorization against SeaweedFS 4.48 source and
+  the existing synthetic storage probe; expected rejection is HTTP 403.
+- Local Bash syntax passes. Next: review service state, sockets and anonymous
+  HTTP status before preparing signed synthetic storage verification.
+
+### 2026-10-25 - Verify available storage ports and prepare initial service start
+
+- Recorded supplied header-only ss output for the eight requested storage ports.
+- Kept unit creation/verification unconfirmed; the next first command verifies
+  the unit before daemon-reload, followed by enable --now and safe property output.
+- No secret values or full environment/command arguments are requested. Initial
+  active state alone will not establish readiness, auth or restart persistence.
+- Local Bash syntax passes. Next: review startup and selected service properties.
+
+### 2026-10-25 - Confirm S3 file and prepare SeaweedFS systemd service
+
+- Recorded user-confirmed credential-file creation/metadata success without raw
+  output or secret values; existing credentials are preserved.
+- Checked flags against SeaweedFS 4.48 source and sandbox/resource controls
+  against Ubuntu 24.04 systemd documentation. Included S3 gRPC port 18333 in
+  the next conflict check alongside the seven previously planned ports.
+- Prepared exclusive unit creation, systemd-analyze verification and port
+  inventory as three commands; no enable/reload/start is requested yet.
+- Local syntax/structure/heredoc and overwrite-refusal checks pass. Linux unit
+  verification, runtime behavior and actual VM execution remain open.
+- Next: review unit creation, systemd-analyze and fresh port-inventory results.
+
+### 2026-10-25 - Review SeaweedFS inventory and resume missing S3 configuration
+
+- Recorded zero matching service unit files, no matching process output and no
+  candidate filenames/errors in the supplied bounded search transcript.
+- Combined with stat errors, the inventory supports creating the missing expected
+  S3 path; no claim about arbitrary alternate names or unsearched locations.
+- Reused the unchanged credential batch and its existing local validation evidence.
+  No credential pair, account change, reinstall or reset ran on the VM.
+- Next: obtain S3 configuration creation and ownership/mode results.
+
+### 2026-10-25 - Record absent expected S3 path and inspect alternatives
+
+- Recorded supplied stat errors proving /etc/seaweedfs and its s3.json are absent
+  at the expected locations. No inference about alternate configuration paths.
+- Skipped redundant JSON inspection at that missing path; prepared read-only
+  unit/process/candidate-filename inventory without command arguments or keys.
+- Next: review the inventory before deciding whether S3 setup needs creation.
+
+### 2026-10-25 - Inspect existing SeaweedFS configuration before any recreation
+
+- Recorded the user's belief that S3 setup may already be done; saved local
+  handoff/dry-run records cannot prove absence on the VM.
+- Deferred credential creation and prepared three read-only VM inspection
+  commands. Existing files, credentials, accounts and service state are retained.
+- Direct read-only SSH returned connection-level Permission denied before any
+  remote command ran. No VM-state conclusion or authentication-failure claim.
+- Next: review existing metadata, safe JSON summary and service-unit inventory.
+
+### 2026-10-25 - Confirm SeaweedFS installation and prepare private S3 credentials
+
+- Recorded the user's confirmation after version, account and metadata checks;
+  no raw output or numeric account IDs were supplied.
+- Prepared a three-command root-managed S3 configuration batch with independent
+  generated credentials, one-bucket scope and refusal to replace an existing file.
+- Verified the permission format against SeaweedFS 4.48 authorization source and
+  checked the existing File Service's head/create-bucket behavior.
+- Local syntax and dry-run creation/refusal checks pass; this does not verify
+  Linux ownership/mode or actual VM execution. No storage process was started.
+- Next: review authentication-file creation and metadata results before preparing
+  the loopback-only systemd unit.
+
+### 2026-10-18 - Confirm live Kafka completion and resume storage
+
+- Recorded supplied zero-missing-resource plan, eight successful service logins/
+  cluster-admin denials, eight foreign-topic write denials, message roundtrip,
+  foreign-group denial and final provisioning/checks PASS.
+- Closed the Kafka operator setup checkpoint while keeping application runtime
+  credential handoff, event flows, reboot recovery and release acceptance open.
+- Resumed verified SeaweedFS 4.48 installation preparation; account creation now
+  preserves/displays an existing identity. Bash syntax and documentation checked.
+- Next task: obtain SeaweedFS binary/account/data-directory installation results.
+
+### 2026-10-18 - Repair Kafka verifier's deprecated-option output failure
+
+- Recorded supplied eight successful service login/cluster-admin denials and
+  consume-check STOP; full live acceptance remains incomplete.
+- Confirmed upstream Kafka 4.3.1 deprecated flags emit stdout notices; switched
+  producer/consumer calls to command-config and command-property.
+- Reproduced the bug in regression tests; all 19 cases pass after the fix.
+  Guarded VM patch/source-equality/refusal checks and Bash syntax also pass.
+- Next task: patch the existing VM helper and run verify before storage setup.
+
+### 2026-10-18 - Provide full pasteable Kafka setup before storage
+
+- Followed the user's explicit order: finish Kafka by pasting the full helper
+  into Ubuntu, then resume SeaweedFS. No VM provisioning success is inferred.
+- Added helper preflight/ACL progress messages and generated a guarded heredoc
+  containing the exact helper source followed by apply execution.
+- Validation: 18 local unittest cases, Python/Bash parsing, delimiter placement
+  and embedded-source equality passed. Actual VM final PASS remains pending.
+- Next task: obtain the complete Kafka setup/live-check result from the VM.
+
+### 2026-10-18 - Verify SeaweedFS artifact; prepare system installation
+
+- Recorded supplied matching SHA-256 and extracted SeaweedFS 4.48 linux amd64
+  version/commit, preserving the exact verified staging path.
+- Prepared binary installation, dedicated account and persistent-directory
+  commands. Actual VM metadata, storage startup/authentication and persistence
+  remain pending; Kafka VM apply clarification is still separate and open.
+- Validation: supplied output review, Ubuntu account-option review, Bash syntax
+  and 18 local Kafka helper tests passed. No app/runtime integration is claimed.
+- Next task: obtain installation/account/data-directory results before S3 config.
+
+### 2026-10-18 - Clarify local Kafka tests versus VM provisioning
+
+- Confirmed both Kafka helper/test file paths and reran the 18 local unittest
+  cases successfully. No implementation or VM configuration was changed.
+- Corrected the evidence interpretation: an ambiguous "it passed" does not
+  establish that the VM apply command ran. Await explicit VM final-PASS status.
+- Next task: establish whether the VM helper needs to be uploaded/run; keep
+  existing storage-preflight results and pending download batch intact.
+
+### 2026-10-18 - Verify storage preflight and pin SeaweedFS download
+
+- Recorded supplied x86_64, /dev/root disk usage (58G available) and empty
+  intended-port listener inventory as verified preflight evidence.
+- Pinned SeaweedFS 4.48 linux_amd64 archive and official SHA-256; documented a
+  three-command download/integrity/extraction/version batch with no server startup.
+- Validation: upstream release/assets/version-source review and local Bash syntax
+  check. Actual VM artifact and runtime storage checks remain pending.
+- Next task: collect the matching VM checksum/version before system installation.
+
+### 2026-10-18 - Kafka batch acknowledged; advance to private file storage
+
+- Recorded the user's successful bundled Kafka result without claiming raw or
+  independently collected VM evidence. App runtime/event integration remains open.
+- Reviewed the existing File Service S3 adapter and native SeaweedFS layout;
+  prepared three read-only VM checks for architecture, disk and intended ports.
+- Validation: checked command syntax/port allocation against the current local
+  storage guide and application properties; reviewed official SeaweedFS S3 docs.
+  VM preflight outputs and actual storage installation are pending.
+- Next task: collect these preflight results before installing private storage.
+
+### 2026-10-18 - Bundle remaining Kafka application provisioning
+
+- Recorded user-confirmed post-SASL service state and controller/wrong-password
+  denials; raw runtime counters were not supplied.
+- Added scripts/azure_kafka.py and scripts/test_azure_kafka.py for eight topics,
+  eight service identities, 35 exact ACLs and synthetic verification/cleanup.
+  Existing cluster data/configuration and saved credentials are preserved.
+- Validated 18 portable safety/workflow tests. Real VM provisioning, runtime
+  credential handoff and application integration remain unverified/open.
+- Next task: run the helper's three-command VM upload/plan/apply batch and record
+  the actual results before moving to application runtime preparation.
+
+### 2026-10-18 - Record administrator SCRAM login and prepare denial checks
+
+- Recorded expected SASL activation and SCRAM administrator quorum as
+  user-confirmed without raw output; no new runtime counters invented.
+- Prepared service state, post-transition controller certificate denial and a
+  connection-only wrong-password probe with preserved TLS/identity settings.
+  The probe requires specific invalid-credential evidence and leaves saved
+  passwords/client configuration unchanged. Unexpected diagnostics stay private.
+- Local mocked checks passed correct rejection, refusal of unrelated failures/
+  success/timeout, source preservation and missing-reference guards. Official
+  Kafka 4.3.1 SaslAuthenticationException documentation was reviewed.
+- Next: obtain service/controller/wrong-password check outputs.
+
+### 2026-10-18 - Verify SASL artifact review and prepare controlled activation
+
+- Recorded actual root:kafka 640 broker stage and root:root 600 administrator
+  client metadata, complete intended SASL diff, and correct non-secret admin
+  protocol/mechanism/provider/CA/hostname settings.
+- Prepared protected installation, Kafka restart and a 90-second bounded quorum
+  request using the SCRAM administrator with private cwd/log directory. Existing
+  TLS checkpoint is retained; no rotation, format or application grant requested.
+- Documentation checks confirm three commands, correct admin client path and one
+  next task. Actual runtime SCRAM login and quorum output remain pending.
+- Next: obtain activation/restart and SCRAM-authenticated quorum results.
+
+### 2026-10-18 - Record SASL staging confirmation and prepare final artifact review
+
+- Recorded stage/client creation and Kafka 4.3.1 parser/storage results as
+  user-confirmed without raw output. New metadata/full diff remain unverified.
+- Prepared stat on the two files, full before-scram diff, and a non-secret
+  allowlist of administrator protocol/mechanism/provider/CA/hostname settings.
+  Diff status 1 is expected; no credential values are selected by client grep.
+- Documentation checks confirm three read-only commands and one current next
+  task. No new runtime mutation/test or Phase 8 completion is claimed.
+- Next: obtain staged metadata, complete diff and administrator settings.
+
+### 2026-10-18 - Record SCRAM registration confirmation and stage SASL_SSL
+
+- Recorded both technical SCRAM registrations and inventory as user-confirmed;
+  raw outputs were not supplied. SASL listener activation remains pending.
+- Prepared exclusive staged broker/admin-client files and a Kafka 4.3.1 parser
+  inspection. Broker uses SCRAM over TLS; controller retains required mTLS.
+  Only node/broker/admin technical identities are superusers; applications are not.
+- Administrator client references its root-only password and trusts the public
+  CA without receiving the node private key. Active config/checkpoint are retained.
+- Local fixtures passed preservation/guards/reference separation; actual Kafka
+  4.2.1 JAAS parser on Java 21 accepted both synthetic login strings. This does
+  not establish VM Kafka 4.3.1 runtime authentication or Linux metadata.
+- Next: obtain staged creation and Kafka 4.3.1 parser/storage outputs.
+
+### 2026-10-18 - Record password-file confirmation and prepare SCRAM registration
+
+- Recorded expected checkpoint/password creation and metadata as user-confirmed;
+  raw output was not supplied. Prepared individual broker/admin registration and
+  an authenticated non-secret inventory using the existing TLS bootstrap identity.
+- Reviewed official Kafka 4.3 ConfigCommand source: --add-config-file loads Java
+  properties directly, so SCRAM file values have no shell grouping brackets.
+  Selected SCRAM-SHA-512 with 8192 iterations for the two technical identities.
+- Passwords pass through stdin to a root CLI with private cwd/log directory,
+  are excluded from argv/environment/terminal output, and are redacted from
+  private failure diagnostics. Local mocked success/failure/invalid-input checks
+  passed; Linux pipe/real Kafka mutations remain pending user VM execution.
+- No listener activation, role/ACL grant, restart or format is requested.
+- Next: obtain both registration summaries and credential inventory.
+
+### 2026-10-18 - Verify controller/hostname denials and prepare SCRAM secrets
+
+- Recorded supplied TLS 1.3 certificate-required alert 116 on controller 9093,
+  hostname-mismatch error 62 on broker 9092 and completed checkpoint copy command.
+- Prepared checkpoint cmp, independent VM-generated broker/admin password files,
+  and metadata checks. Secrets are not printed; broker access is root:kafka 640,
+  admin access root-only 600 in a 700 directory. Existing files are preserved.
+- Local disposable checks passed hex length/distinctness, no newline/disclosure
+  and existing/partial-state preservation. Unix mode operations were mocked;
+  VM metadata remains pending. Official Kafka 4.3 SCRAM guidance was reviewed.
+- No Kafka users, credentials, ACLs, listeners or service state are changed by
+  secret preparation. Next: obtain checkpoint and password-file outputs.
+
+### 2026-10-18 - Record broker denial confirmation and prepare remaining TLS probes
+
+- Recorded expected service, loopback socket and broker no-certificate rejection
+  results as user-confirmed; raw outputs/PID were not supplied.
+- Prepared controller no-certificate and live wrong-hostname tests, followed by
+  a non-overwriting protected configuration copy before SCRAM work. Actual probe,
+  copy, checkpoint equality and metadata results remain pending.
+- Reviewed official OpenSSL 3.0 hostname/abort options; validated three commands
+  and one current next task. No local VM test, restart or credential change.
+- Next: obtain controller/hostname denial and checkpoint results.
+
+### 2026-10-18 - Verify live TLS quorum and prepare certificate denial check
+
+- Recorded successful supplied SSL-client quorum status: existing cluster,
+  leader 1, epoch 5, watermark 44177, zero lag/time, expected sole voter/directory
+  and no observers. This establishes initial live positive connection evidence.
+- Prepared read-only state/socket checks and a 10-second bounded TLS 1.3 test
+  without a client certificate. Expected certificate-required rejection must be
+  distinguished from timeout/refusal and server-only Verification: OK output.
+- Reviewed OpenSSL 3.0 s_client docs for certificate default/verification/EOF
+  handling and OpenJDK 21 source for TLS 1.3 CERTIFICATE_REQUIRED on empty client
+  chains. Documentation checks confirm three commands and one next task.
+- Service stability, socket exposure, negative TLS tests, scoped ACLs, SCRAM and
+  full release acceptance remain pending; no additional runtime changes made.
+- Next: obtain current state/bindings and missing-certificate rejection output.
+
+### 2026-10-18 - Review cleaned TLS configuration and prepare activation
+
+- Recorded supplied exact-fragment cleanup, refreshed parser/storage output with
+  unchanged cluster/directory/node, and complete diff showing only intended
+  listener cleanup and TLS/authorizer/provider additions. Other settings match
+  the retained original configuration.
+- Prepared the three-command activation batch: protected installation into the
+  active path, Kafka-only restart, then TLS-authenticated quorum status using
+  the existing bootstrap client identity and CA trust.
+- Verified official Kafka 4.3 MetadataQuorumCommand source and KRaft docs for
+  --command-config placement, AdminClient loading and describe --status output.
+  Documentation checks confirm exactly three commands and one current next task.
+- Activation and runtime evidence remain pending. Existing backup/data/PKI are
+  retained; no format, SCRAM provisioning or complete security acceptance claim.
+- Next: obtain activation/restart output and authenticated quorum status.
+
+### 2026-10-18 - Verify explicit TLS client and clean identified listener fragments
+
+- Recorded actual staged fragments ':9093', '//127.0.0.1:9093' and 'ER:PLAINTEXT',
+  successful explicit bootstrap client creation, and root:kafka 640 on both
+  staged broker and client configuration files.
+- Prepared exact-match cleanup of only those three lines, followed by refreshed
+  Kafka storage info/parser output and a full diff against the retained original
+  backup. Cleanup aborts before writing on missing/duplicate expected fragments.
+- Local fixtures verified byte preservation outside the known lines, including
+  real listener values, unrelated comments/settings and password references;
+  missing/duplicate cases were rejected without writes. VM cleanup is pending.
+- Active configuration, original backup, initialized storage and service state
+  are untouched by the requested batch. Live security acceptance remains open.
+- Next: obtain staged cleanup, parser/storage output and complete diff.
+
+### 2026-10-18 - Repair TLS bootstrap client creation after parser failure
+
+- Recorded supplied ValueError from the custom all-lines dictionary reader.
+  A selected line lacked '='; its actual content is not yet established. This
+  attempt failed before file creation; subsequent metadata/diff were not supplied.
+- Replaced the next batch with numbered source-line diagnostics, direct explicit
+  TLS client generation and stat checks. Broker source, active configuration,
+  original backup and data are retained. Diff review is still required before
+  controlled activation; no unknown source line is automatically discarded.
+- Reproduced the exact exception locally with a separatorless fixture. Corrected
+  generation passed identity/trust/hostname/provider references, source retention
+  and no-overwrite checks. Unix metadata calls were mocked, not claimed verified.
+- VM recovery outputs and live TLS/ACL/SCRAM acceptance remain pending.
+- Next: obtain offending-line diagnostics and corrected client creation/metadata.
+
+### 2026-10-18 - Verify staged TLS parser and prepare bootstrap client review
+
+- Recorded supplied root:kafka 750 secret directory and 640 password-file modes,
+  successful staged configuration creation, and Kafka 4.3.1 parser/storage info
+  preserving the expected cluster/directory/node identities without problems.
+- Prepared a three-command client/review batch: exclusive root:kafka 640 TLS
+  client configuration derived from staged settings, stat on both configuration
+  files, and unified diff against the retained original backup. A normal diff
+  status of 1 is expected; no secret values are read or printed by the diff.
+- Reviewed Kafka configuration-provider and SSL client documentation. Local
+  fixtures passed identity/trust/hostname/provider reference preservation,
+  exclusion of broker properties, no overwrite and missing-setting rejection.
+  Unix mode operations were mocked; VM metadata and live TLS are still required.
+- Existing active configuration and backup are retained, no restart or credential
+  provisioning is issued, and no live TLS/ACL or release completion is claimed.
+- Next: obtain bootstrap client creation, file metadata and configuration diff.
+
+### 2026-10-18 - Verify secret-file access and stage mutual-TLS bootstrap
+
+- Recorded supplied Java alias/private-key/two-certificate readback using the
+  password file, identical current/backup configuration and empty SCRAM inventory.
+  Linux secret metadata remains unverified until the requested stat output.
+- Prepared three VM commands: secret metadata, exclusive protected staged broker
+  configuration, and Kafka storage info/parser inspection. Active configuration,
+  original backup and initialized storage are preserved; no restart is requested.
+- Selected a mutual-TLS bootstrap before SCRAM: encrypted/authenticated broker
+  and controller, default-deny StandardAuthorizer, existing node certificate
+  principal as the sole initial superuser, broker-only advertisement and bounded
+  password provider. Per-service SASL_SSL identities/ACLs will follow separately.
+- Reviewed official Kafka 4.3 SSL/listener/authorization/provider documentation.
+  Local fixture checks passed preservation, replacement uniqueness, no overwrite
+  and changed-base rejection. Unix metadata operations were simulated and no VM
+  parser, live TLS, SCRAM authentication or ACL acceptance is claimed.
+- Next: obtain secret metadata, staged creation and Kafka parser/storage outputs.
+
+### 2026-10-18 - Prepare unattended keystore access and SCRAM inventory checks
+
+- The user advanced after secret-file preparation without raw results; file
+  creation, ownership/modes and runtime integration remain unverified.
+- Added three read-only checks to the deployment guide: Java keystore access
+  using the saved password file, current/backup byte comparison, and SCRAM user
+  inventory before provisioning or changing security settings.
+- Reviewed official Java 21 keytool options and Apache Kafka 4.3 SCRAM docs and
+  ConfigCommand source. Inventory output exposes mechanisms/iterations, not
+  passwords; existing identities will be preserved when planning configuration.
+- No VM commands were executed locally, no runtime settings or accounts changed,
+  and no live TLS/SCRAM/ACL result is claimed. Actual VM outputs are the next gate.
+- Next: obtain the three read-only verification outputs.
+
+### 2026-10-17 - Verify broker preflight and prepare protected keystore password
+
+- Recorded actual listener/node/data settings, active/running PID 709 with zero
+  restarts, and root:kafka 640 on active/before-auth backup configuration files.
+- Prepared a 3-command secret-file batch: root-managed directory, hidden capture
+  with OpenSSL integrity verification and exclusive file creation, then metadata
+  checks. The password is not placed in arguments, echoed or written with a newline.
+- Reviewed Kafka 4.3 DirectoryConfigProvider documentation/source. A bounded
+  provider reference is planned; plaintext secret contents are protected by file
+  permissions, not claimed encrypted by this storage mechanism.
+- Synthetic local checks passed exact storage, no secret output, wrong/empty
+  rejection and preservation of existing files. Windows owner/mode mocks do not
+  establish Linux permissions; the VM metadata check remains required. All
+  disposable test material was removed; no broker runtime changes were made.
+- Next: obtain the protected password-file preparation batch results.
+
+### 2026-10-17 - Verify corrected runtime keystore and prepare broker preflight
+
+- Recorded actual root:kafka 640/5780-byte runtime metadata and successful Java
+  readback as kafka, with the expected alias, private-key entry and two-certificate
+  chain. Supplied certificate identities, validity, SANs/usages and CA constraints
+  match the earlier issuance. Public SHA-256 fingerprints are recorded in the host
+  guide for later live-identity comparison.
+- Prepared a non-secret configuration allowlist, systemctl state inspection and
+  active/before-auth backup metadata checks before modifying broker configuration.
+- Reviewed official Kafka 4.3 broker/listener documentation. PKCS12 keystores and
+  PEM trust files are supported; security configuration and runtime checks remain
+  pending and existing data/configuration are retained.
+- Next: obtain the three broker preflight outputs before preparing TLS/SCRAM edits.
+
+### 2026-10-17 - Identify runtime keystore filename mismatch and prepare recovery
+
+- Recorded actual diagnostic output: staging .p12 is root:root 600 and 5780
+  bytes; runtime directory is root:kafka 750; runtime inventory contains .p1
+  instead of the expected .p12 filename.
+- Prepared a three-command recovery batch: install the verified staging file
+  at the correct path, verify root:kafka 640/5780 bytes, and inspect it as kafka
+  with Java keytool. The differently named .p1 remains untouched.
+- Source keys/certificates and additional source files are retained. No new
+  credentials, broker configuration or live TLS acceptance is claimed.
+- Next: obtain installation/metadata/Java readback results for the corrected path.
+
+### 2026-10-17 - Diagnose missing runtime keystore after failed stat
+
+- Recorded supplied VM evidence: stat cannot find /etc/kafka/tls/kafka-node.p12.
+  Runtime installation is unverified despite the earlier acknowledgement.
+- Stopped the prior verification sequence at its failed first command; no cmp
+  equality or runtime Java-access result is claimed.
+- Prepared three independent read-only diagnostics: staging keystore metadata,
+  runtime directory metadata and shallow file listings of both locations.
+- Next: obtain all three diagnostic outputs and recover/install the existing
+  keystore based on the actual paths, retaining the existing keys/certificates.
+
+### 2026-10-17 - Confirm runtime keystore copy and switch to three-command batches
+
+- Recorded the user's confirmation that the runtime node keystore was installed;
+  destination metadata/access and byte comparison are not yet verified.
+- Adopted the user's new instruction: batches of three commands with purpose,
+  reason and expected output, without explaining individual flags.
+- Prepared stat, cmp and keytool as kafka to verify the newly installed file.
+  Java readback uses /var/lib/kafka as its working directory, matching the service
+  and avoiding the SSH user's restricted home. These checks do not export key data.
+- Next: obtain results of the three-command runtime keystore verification batch.
+
+### 2026-10-17 - Confirm Java keystore inspection and outline remaining deployment
+
+- Recorded the user's confirmation of the expected alias, PrivateKeyEntry and
+  certificate chain length two; no raw Java listing was supplied.
+- Prepared installation of the encrypted node keystore with root:kafka 640,
+  retaining staging material and leaving the CA signing key root-only.
+- Reviewed the host preparation, pipeline registration state and Phase 8 exits.
+  Added a six-stage remaining-work estimate totalling 20-35 focused hours;
+  access/DNS waits and application fixes may extend elapsed time.
+- Kept live TLS, storage integration, application/runtime setup, HTTPS, pipeline
+  implementation and workflow/denial/reboot/rollback acceptance open. The known
+  rescheduled-booking retry issue is still an explicit release gate.
+- Next: install the verified node keystore in Kafka's runtime TLS directory.
+
+### 2026-10-17 - Confirm OpenSSL keystore inspection and prepare Java readback
+
+- Recorded the user's confirmation of the expected MAC/structure summary and
+  successful completion; no raw output or secret was supplied.
+- Prepared keytool -list -v with explicit PKCS12 type, staging path and node
+  alias. Reviewed the listing options against Oracle's Java 21 documentation.
+- Expected evidence is alias sahha-kafka-node, PrivateKeyEntry and chain length
+  two. This read-only listing displays public certificate metadata, not key data.
+- Next: obtain the VM's Java keystore listing result.
+
+### 2026-10-17 - Confirm keystore export and prepare integrity/structure readback
+
+- Recorded the user's confirmation of the expected PKCS#12 export completion;
+  no raw output or secret was supplied.
+- Prepared openssl pkcs12 -info -noout against the staged keystore, retaining
+  default integrity verification and prompting privately for the export password.
+- The documented options print structure/algorithms while suppressing certificate
+  and private-key output. Existing local export/read validation remains separate
+  from the still-pending VM keystore inspection.
+- Next: obtain the VM's non-secret PKCS#12 integrity/structure summary.
+
+### 2026-10-17 - Confirm Kafka CA read access and prepare node keystore export
+
+- Recorded the user's confirmation of the expected CA subject/issuer output
+  when reading the runtime copy as the kafka OS account; no raw output supplied.
+- Prepared password-protected PKCS#12 export from the existing node key and
+  certificate with the public CA chain. The output stays in root-only PKI staging
+  until validated and installed with explicit runtime permissions. No keys are
+  regenerated and the CA signing key is not included.
+- Reviewed official OpenSSL 3.0 export semantics. Disposable local checks with
+  OpenSSL 3.6.0 and Java 21 passed export, integrity read, alias/private-key entry,
+  chain length two and wrong-password rejection. Removed all test material and
+  retained only validation metadata; a child-only OPENSSL_CONF bypassed a stale
+  local PostgreSQL setting without changing the global environment.
+- Next: obtain the VM's interactive PKCS#12 export completion result; keep its
+  password private for later Kafka configuration.
+
+### 2026-10-17 - Confirm runtime CA metadata and prepare Kafka-account readback
+
+- Recorded the user's confirmation of root:kafka 640 on /etc/kafka/tls/ca.crt;
+  raw output was not supplied.
+- Prepared OpenSSL x509 readback as the kafka OS account, selecting the copied
+  public certificate and printing only its subject and issuer. Reviewed printing
+  options against official OpenSSL 3.0 documentation.
+- This checks effective read access and parsing, not a live Kafka TLS connection.
+- Next: obtain the Kafka-account CA certificate readback result from the VM.
+
+### 2026-10-17 - Prepare runtime CA certificate metadata verification
+
+- The user advanced after the public CA installation command without supplying
+  its output. Prepared read-only stat of /etc/kafka/tls/ca.crt.
+- Expected destination metadata is root:kafka 640; copy completion, metadata
+  and certificate readback remain unverified at this handoff.
+- Next: obtain the VM's runtime CA certificate ownership and permission result.
+
+### 2026-10-17 - Confirm runtime TLS directory and prepare public CA installation
+
+- Recorded the user's confirmation of root:kafka 750 on /etc/kafka/tls;
+  the directory verification output was not pasted.
+- Prepared install of the public CA certificate to /etc/kafka/tls/ca.crt with
+  root:kafka 640. The Kafka group can read it; only root can modify it. The
+  private CA signing key stays in the root-only PKI directory.
+- Reviewed Kafka 4.3's official TLS guidance for CA trust and runtime material.
+  No certificate copy, configured truststore or live TLS result is claimed yet.
+- Next: install the public CA certificate in Kafka's runtime TLS directory.
+
+### 2026-10-17 - Prepare runtime TLS directory metadata verification
+
+- The user advanced after the /etc/kafka/tls creation command without supplying
+  its output. Prepared read-only stat to establish the actual directory state.
+- Expected owner/group/mode is root:kafka 750; no directory metadata is marked
+  verified and no TLS material is installed at this handoff.
+- Next: obtain the VM's /etc/kafka/tls ownership and permission result.
+
+### 2026-10-17 - Verify private PKI modes and prepare Kafka runtime TLS directory
+
+- Recorded actual supplied metadata: root:root 700 on the PKI directory,
+  root:root 600 on both private keys and root:root 644 on both public certificates.
+- Prepared sudo install -d -o root -g kafka -m 750 /etc/kafka/tls, using the
+  established host-directory creation pattern. Root owns configuration writes;
+  the Kafka group receives read/traverse permission. CA signing material stays
+  in the separate root-only PKI directory.
+- No VM directory-creation result or runtime TLS acceptance is claimed yet.
+- Next: create the Kafka runtime TLS directory and obtain its metadata.
+
+### 2026-10-17 - Record hostname rejection and prepare TLS-file permissions check
+
+- Recorded the user's confirmation of the expected negative-hostname error;
+  the precise error text was not pasted. The planned certificate-file checks
+  are complete by user confirmation, not live TLS verification.
+- Prepared one read-only stat command covering the protected PKI directory,
+  CA/node private keys and public certificates. This establishes current modes
+  before separate runtime files are prepared; CA signing-key access stays root-only.
+- Next: obtain the PKI ownership and permission metadata from the VM.
+
+### 2026-10-17 - Confirm client-purpose verification and prepare hostname denial
+
+- Recorded the user's confirmation of the expected OK result for strict TLS
+  client-purpose verification; no raw output supplied.
+- Added a read-only negative test using -verify_hostname wrong-host.invalid,
+  outside the inspected certificate SANs. The expected result is hostname
+  mismatch and verification failure, rather than OK.
+- Next: obtain the VM's expected hostname-mismatch rejection.
+
+### 2026-10-17 - Confirm IPv6 certificate identity and prepare client-purpose check
+
+- Recorded the user's confirmation of the expected OK result for strict chain,
+  TLS server-purpose and ::1 identity verification; no raw output supplied.
+- Added the read-only -purpose sslclient verification to the host guide and
+  reviewed its clientAuth/key-usage requirements against OpenSSL 3.0 documentation.
+- Next: obtain the VM's strict TLS client-purpose certificate verification result.
+
+### 2026-10-17 - Confirm IPv4 certificate identity and prepare IPv6 check
+
+- Recorded the user's confirmation of the expected OK result for the strict
+  TLS server certificate check with -verify_ip 127.0.0.1; no raw output supplied.
+- Added the equivalent read-only ::1 IP SAN verification to the host guide.
+  The syntax follows the previously reviewed OpenSSL 3.0 -verify_ip option.
+- Next: obtain the VM's IPv6 loopback certificate verification result.
+
+### 2026-10-17 - Confirm localhost certificate verification and prepare IPv4 check
+
+- Recorded the user's confirmation of the expected OK result for strict chain,
+  TLS server-purpose and localhost identity verification. No raw output was
+  supplied; no runtime TLS/authentication acceptance is claimed.
+- Added the next read-only command to the host guide using -verify_ip 127.0.0.1.
+  Reviewed its IP SAN semantics against official OpenSSL 3.0 documentation.
+- Next: obtain the VM's IPv4 loopback certificate verification result.
+
+### 2026-10-17 - Resume manual VM deployment at certificate verification
+
+- Confirmed the saved Kafka certificate checkpoint and the still-open Phase 8
+  exit criteria from the current scope, plan and Azure deployment guide.
+- Rechecked the next read-only verification command against official OpenSSL 3.0
+  documentation. Corrected the guide's description of -CAfile: it supplies the
+  trusted CA and does not disable default CA directories/stores by itself.
+- Retained existing certificate/key/storage state and the command-by-command
+  workflow. No resumed-session VM result or runtime TLS acceptance is claimed.
+- Next: obtain the VM's strict certificate-chain, TLS server-purpose and
+  localhost identity verification result.
+
+### 2026-10-14 - Repair attestation font compatibility in the phone viewer
+
+- Inspected the user's latest Downloads screenshot: only the two edited lines
+  have incorrect glyphs. The previous desktop-only validation did not establish
+  compatibility with that viewer; the earlier _corrige PDF is superseded.
+- Rebuilt those lines from the unchanged source with a fully embedded TrueType
+  font and standard WinAnsi encoding. Saved a fresh attachment named
+  Mohamed_Fares_JEBALI_attestation_final.pdf in Downloads.
+- Verified the complete embedded font program, both city replacements, removal
+  of the HR-director title, every other text line and identical pixels outside
+  the edited regions. The original source hash is unchanged.
+- Rendered and extracted text with MuPDF and independent PDFium, installed only
+  under ignored document-tools. Visually inspected the independent result.
+  Actual phone rendering is not claimed as tested. Private validation is in
+  infrastructure/.state/pdf-correction/mobile-repair/validation.json.
+- Next: resume the prepared read-only Kafka certificate verification on the VM.
+
+### 2026-10-14 - Correct the supplied internship attestation
+
+- Replaced Monastir with Tunis in the address and place-of-issue line of the
+  supplied Downloads/Mohamed Fares JEBALI.pdf.
+- Removed the full HR-director/administration title while preserving the
+  signature/stamp label, date line, logo, body and remaining layout.
+- Saved Downloads/Mohamed Fares JEBALI_corrige.pdf; the original hash is unchanged.
+- Verified the one-page result, searchable replacement text, removed title and
+  preservation of every other text line. Unaffected regions are pixel-identical;
+  visually reviewed the corrected page. Private validation is stored in
+  infrastructure/.state/pdf-correction/validation.json.
+- Next: resume the prepared read-only Kafka certificate verification on the VM.
+
+### 2026-10-14 - Stop the running local Sahha project
+
+- Stopped the recorded Vite process and all twelve managed native backends using
+  the ownership-aware runner. Verified executable/config identities before
+  shutting down the session Redis and SeaweedFS helpers. The recorded Kafka JVM
+  and its batch launcher were already stopped; no unrelated process was adopted.
+- Validation: every managed application reports DOWN/unmanaged; no listeners
+  remain on frontend/backend or Redis/Kafka/storage helper ports. Private shutdown
+  evidence is under infrastructure/.state/local-run. Database/object/broker data,
+  logs and the pre-existing PostgreSQL Windows service are retained.
+- Next task remains the saved manual VM Kafka certificate chain/server-purpose/
+  localhost identity check when the user resumes. No application or Azure change.
+
+### 2026-10-14 - Use internship wording and remove the academic-supervisor field
+
+- Changed both graduation/degree cover headings to Engineering Internship Report
+  and Engineering Internship using native opaque shapes over embedded wording.
+  Removed the academic-supervisor field from the current cover, administrative
+  JSON and English source; updated the baseline generator footer and first-cover
+  structure exception to preserve the requested omission on regeneration.
+- Generated current PDF/Word copies ending in _ESPRIT_Internship and updated
+  the deliverable index. Original template and earlier report files are retained.
+- Validation: exact 30 PDF pages/bookmarks, all 29 body pages identical in text
+  and pixels, Word body XML unchanged, editable replacement headings and filled
+  fields present, unwanted text absent from current PDF/Word text. Cover bounds,
+  native masks/section structure and original/baseline hashes pass. Rendered cover
+  visually confirms both old raster headings are covered. No runtime/VM changes.
+- Next task remains the saved manual VM Kafka certificate chain/server-purpose/
+  localhost identity verification.
+
+### 2026-10-14 - Apply the supplied ESPRIT third-page cover
+
+- Located Downloads/Page Garde Rapport Stage(Ang).docx and reused its third-page
+  artwork, logo and anchored text-box geometry. Personalised the English Sahha
+  report's first page with confirmed student/company/supervisor details and dates.
+  Retained the unsupplied academic supervisor as a placeholder and used the
+  company name/contact information in the company-logo area.
+- Created current PDF and editable Word copies ending in _ESPRIT, extracted
+  artwork/geometry, a reproducible cover script and separate validation evidence.
+  The isolated read-only Word renderer stalled; closed only that automation
+  instance and used native source XML/artwork instead. User Word windows and the
+  original template are retained. Updated the document index and regeneration guide.
+- Validation: 30 PDF pages/bookmarks; every body page 2–30 has identical text and
+  pixels. Word body XML is unchanged; six native cover objects and ten diagrams
+  have valid relationships and all filled cover fields are present. Source and
+  baseline PDF/Word hashes are unchanged. Cover/page bounds and section ordering
+  pass; the rendered PDF cover was inspected. Word pagination remains unverified.
+- Next task remains the saved manual VM Kafka certificate chain/server-purpose/
+  localhost identity check. No application or VM change was made.
+
+### 2026-10-13 - Start Sahha locally and verify the running stack
+
+- Started Vite and all twelve managed native backend services using existing
+  current packaged JARs. PostgreSQL was already running; reused its databases
+  and SeaweedFS's retained object/filer state. Enabled the documented event
+  publishers/consumers; disabled the synthetic clean hook for this session.
+- Windows denied Memurai service control, so started a user-owned loopback Redis
+  process with bounded disposable-cache settings. Recovered native Kafka by
+  clearing read-only attributes on 168 recovery files, retaining previous
+  attribute metadata. A subsequent Windows index-renaming failure required
+  runtime-only cleaner/retention overrides. No manual data deletion or reformat.
+  Kafka listeners are restricted to loopback; quorum leader 1 has zero lag.
+- Validation: all twelve services have liveness/readiness/aggregate UP; 108
+  operational checks pass. Real-adapter frontend login renders HTTP 200 with no
+  runtime errors, and its Gateway session route returns unauthenticated 401.
+  Private runtime evidence is under infrastructure/.state/local-run and native.
+  Backend source/JAR freshness was checked; no fresh build or full business-flow
+  acceptance is inferred from these startup and read-only checks.
+- Next task remains the saved manual VM Kafka certificate chain/server-purpose/
+  localhost identity check when the user resumes VM setup. No Azure changes.
+
+### 2026-10-12 - Translate the complete report and diagrams into English
+
+- Created the English 30-page report PDF, editable Word and Markdown source.
+  Translated all chapters, tables, captions, ten diagrams, headers and metadata;
+  kept confirmed personal details, period, project scope and dated evidence.
+- Retained French sources/artifacts and saved validation_fr.json. English vector
+  and Word illustrations use diagrams/en. Updated the document index in English
+  and added --report-only to avoid rewriting the journal open in the user's viewer.
+- Validation: exact 30-page PDF, 30 bookmarks, 29 Word breaks and ten embedded
+  illustrations. All source paragraphs/headings/table cells are present in PDF
+  and Word. Translation preserves chapter/block structure, table shapes/numbers,
+  diagram identities and reference URLs. SVG language/XML/fonts, layout bounds,
+  administrative details and existing journal/template preservation pass.
+  French PDF/Word hashes are unchanged. Reviewed the complete montage and eight
+  detailed pages including the cover, permissions, files, results and deployment.
+  Word pagination remains editor-dependent; the PDF is the 30-page reference.
+- Next task: the saved read-only Kafka certificate chain/server-purpose/localhost
+  identity check when the user resumes VM setup. No application or VM changes.
+
+### 2026-10-12 - Fill student name and class
+
+- Filled Mohamed Fares Jebali and class 4SAE2 in the English journal, French
+  PDF/Word report and editable sources; retained level 4SAE and ID 211JMT4937.
+  Updated author metadata and the README; the latest journal filename includes
+  the student's name so previously opened copies can remain untouched.
+- Validation: ten administrative values rendered across all three deliverables,
+  student-name placeholder removed, author metadata verified, exact 30/6 page
+  counts, 45 dated entries, ten diagrams and template/supervisor preservation.
+  Both rendered covers were visually inspected. Academic supervisor and
+  academic-year confirmation remain open; supervisor assessment is untouched.
+- Next task remains the prepared read-only VM Kafka certificate chain/server-
+  purpose/localhost identity verification. No application or VM changes.
+
+### 2026-10-12 - Assign confirmed company supervisor and contact details
+
+- Filled Zouaii Tarek as the company supervisor and assigned
+  Zouaii.tarek@gmail.com and 97 889 425 to his contact fields in the journal and
+  French PDF/Word report. Company phone 29 586 525 remains unchanged. Updated
+  administrative JSON, current Markdown sources and README; removed contact
+  ownership placeholders. Student and academic supervisor names remain open.
+- Generated the journal with a _211JMT4937_supervisor_EN.pdf suffix to retain
+  the previously opened version without closing the user's viewer.
+- Validation: eight administrative values rendered in all three deliverables;
+  clipped-field checks confirm the supervisor name/email/phone positions. Exact
+  30/6 page counts, 45 dated entries, ten diagrams, layout bounds and original/
+  supervisor preservation pass. Both updated covers were visually inspected.
+- Next task remains the prepared read-only VM Kafka certificate chain, server
+  purpose and localhost identity check. No application or VM change was made.
+
+### 2026-10-12 - Fill supplied internship identity and company details
+
+- Filled Peregrine IT, Rue Sidi Abd Dayem, 5090 Bekalta, company phone
+  29 586 525, student ID 211JMT4937 and level 4SAE in the current English journal
+  and French PDF/Word report; retained the two-month 15/07/2026-15/09/2026 period.
+  Added editable administrative JSON and updated the Markdown sources and README.
+- Recorded Zouaii.tarek@gmail.com and 97 889 425 under a neutral contact label
+  pending owner clarification. Student and supervisor names remain placeholders;
+  supervisor assessment, stamp and signature are untouched. Replaced only the
+  preprinted default level in the copy, leaving the original template unchanged.
+- The previous English PDF is open and locked; generated a personalized PDF
+  with the student's ID in its filename without closing the user's viewer.
+- Validation: generator passes all seven supplied administrative values in the
+  journal PDF, report PDF and Word, exact 30/6 page counts, 45 daily dates, ten
+  diagrams, layout bounds and original/supervisor preservation. Both updated
+  covers were visually inspected. No application or cloud tests are inferred.
+- Next task: the existing read-only VM Kafka certificate chain/server-purpose/
+  localhost identity verification when the user resumes the VM setup.
+
+### 2026-10-12 - English journal for the full two-month internship period
+
+- Replaced the provisional 40-day French journal as the current deliverable with
+  a six-page English PDF and editable Markdown covering 15/07/2026-15/09/2026.
+  All 45 Monday-Friday dates use dd/mm/yyyy. Added one continuation page and
+  labelled the duration two months in response to the user's clarification.
+- Aligned the French report's cover dates and documented the schedule assumption.
+  Daily allocation is a retrospective draft; unspecified holidays/absences and
+  personal fields are not invented. Later VM installation and acceptance work
+  are excluded from the dated journal. Original French drafts remain references.
+- Validation: generator passes 30 report pages, six journal pages, 45 sequential
+  dates with complete weekday coverage, text/cell bounds, ten diagrams and Word
+  structure. Original SHA-256, supervisor pages and cover signature are unchanged.
+  Rendered English cover and first/last daily pages were visually inspected.
+- Next task: the prepared read-only VM Kafka certificate chain/server-purpose/
+  localhost identity check. No application, service or cloud change was performed.
+
+### 2026-10-12 - Clarify the journal template's manual-completion wording
+
+- Rechecked page 5 of the original Downloads journal after the user's question.
+  The exact wording is "mandatory: completed manually, then scanned"; the word
+  "handwritten" is absent. Corrected the stronger interpretation in these notes
+  and the internship README. No school policy beyond this text is established.
+- Validation: original-PDF text extraction and documentation whitespace checks.
+  Generated journal/report contents are unchanged. The sole next VM task remains
+  the prepared read-only Kafka certificate chain/server-identity check.
+
+### 2026-10-12 - Internship journal and 30-page report; save verified PKI checkpoint
+
+- Recorded supplied Kafka certificate inspection: intended subject/issuer,
+  2026-10-12 to 2027-10-12 validity, local SANs, critical endpoint/key constraints
+  and server/client TLS usages pass inspection. Prepared chain/server-name check
+  as the sole next manual VM step; no broker/runtime change or reformat.
+- Created the French internship dossier under docs/internship, including the
+  original-template journal copy, 40 detailed daily drafts, a 30-page report,
+  editable Word/Markdown, ten diagrams and validation metadata. Added the local
+  scripts/build_internship_documents.py generator, using ignored local libraries.
+- Documented real V1 scope, dated validation evidence, architectural delivery
+  design and remaining acceptance. Unknown dates/identity remain placeholders;
+  daily scheduling is retrospective/provisional, not certified attendance.
+- Validation: generated-artifact page/day/diagram counts and overflow checks,
+  original SHA-256 preservation, unchanged supervisor pages, Word structure,
+  vector XML/font portability and rendered visual review pass. Every source
+  heading/paragraph is present in the PDF; the cover signature area is unchanged.
+  Whitespace, Python syntax, source references and the single VM resume-step
+  check pass. No application
+  or cloud validation is inferred from these document-only checks.
+
+### 2026-10-12 - Signing-command result confirmed; inspect the VM certificate
+
+- Recorded user-confirmed expected issuance-command result without claiming
+  captured certificate contents or passed VM chain/address checks.
+- Next task: inspect the issued node certificate's identity, issuer, lifetime,
+  endpoint constraints, TLS usages and local SANs using OpenSSL x509.
+- Validation: user confirmation and documentation checks. VM certificate
+  inspection/chain/address checks and Kafka runtime security remain pending.
+
+### 2026-10-12 - Kafka CSR verifies; validate and prepare endpoint issuance
+
+- Recorded user-confirmed CSR signature and intended subject.
+- Prepared private-CA issuance with a 365-day lifetime, copied local SANs,
+  explicit endpoint-only usages and key identifiers; existing keys are retained.
+- Validation: OpenSSL 3.0 docs/3.0.13 source review plus a disposable local
+  OpenSSL 3.5.4 synthetic issuance check covering strict TLS purposes, three
+  addresses, CA constraint override and wrong-hostname denial. Cleanup passed.
+- Next task: issue kafka-node.crt on the VM; actual VM certificate/chain/address
+  verification and all Kafka runtime security changes remain pending.
+
+### 2026-10-12 - Verify Kafka's certificate request before CA signing
+
+- Recorded continuation after CSR creation instructions without claiming a
+  captured successful creation result.
+- Next task: OpenSSL req -verify -noout -subject on kafka-node.csr.
+- Validation: documentation checks only. Request signature/name and subsequent
+  certificate/runtime security work remain pending user evidence.
+
+### 2026-10-12 - Kafka node key validates; prepare its certificate request
+
+- Recorded user-confirmed key consistency after corrected-path metadata passed.
+- Next task: create the node CSR with SHA-256, CN=sahha-kafka-node and local
+  DNS/IP SANs before verification and CA issuance.
+- Validation: user confirmation, OpenSSL 3.0 primary-source req/SAN references
+  and documentation checks. CSR/certificate creation and runtime TLS remain pending.
+
+### 2026-10-12 - Corrected node-key metadata passes; check key consistency
+
+- Recorded user-confirmed root:root 600, nonzero metadata at kafka-node.key.
+- Next task: OpenSSL pkey -check -noout on that existing key before its CSR.
+- Validation: user confirmation and documentation checks. Key consistency,
+  endpoint certificate creation and broker security remain pending.
+
+### 2026-10-12 - Verify Kafka node-key metadata after filename correction
+
+- Recorded acknowledgement of the rename instructions without claiming a
+  verified destination or file metadata.
+- Next task: stat the intended .key path for root:root 600 and nonzero size.
+- Validation: documentation checks only; corrected-path metadata, key consistency
+  and subsequent certificate/runtime security work remain pending.
+
+### 2026-10-12 - Correct the Kafka node-key filename without regenerating it
+
+- Recorded supplied genpkey output path ending in .ke and repeated missing-file
+  errors for the intended .key path.
+- Next task: mv -n the generated .ke file to .key, then resume metadata and
+  key-consistency checks after the filename correction.
+- Validation: supplied command/output review and documentation checks. Rename
+  outcome and node-key metadata/validity remain pending user evidence.
+
+### 2026-10-12 - Inspect Kafka node-key metadata before certificate creation
+
+- Recorded continuation after node-key generation instructions without claiming
+  successful creation or verified private-key metadata.
+- Next task: stat kafka-node.key for root:root 600 and a nonzero byte size.
+- Validation: documentation checks only. Node-key metadata/consistency and
+  endpoint certificate/runtime security work remain pending user evidence.
+
+### 2026-10-12 - CA verification passes; prepare Kafka's separate endpoint key
+
+- Recorded user-confirmed ca.crt: OK self-signature/current-time validation.
+- Next task: generate RSA 4096-bit kafka-node.key in root-only staging before
+  certificate-request creation; retain ca.key solely for CA signing.
+- Validation: user confirmation and documentation checks. Node key/certificate
+  creation and broker TLS/authentication remain pending.
+
+### 2026-10-12 - CA-certificate settings verified; check the self-signature
+
+- Recorded supplied subject/issuer, exact validity dates and both critical
+  CA/signing extensions; certificate creation and inspected settings pass.
+- Next task: OpenSSL verify -CAfile ca.crt -check_ss_sig ca.crt to check the
+  certificate's self-signature and current validity without changing trust stores.
+- Validation: supplied certificate output, OpenSSL 3.0 primary-source reference
+  and documentation checks. Signature validation and Kafka TLS/auth remain pending.
+
+### 2026-10-12 - Inspect the Kafka CA certificate after generation handoff
+
+- Reviewed the user's supplied certificate-generation command against the
+  planned CA settings without claiming a captured successful generation result.
+- Next task: OpenSSL x509 inspection of subject, issuer, dates and CA/key-usage
+  extensions; verify the self-signature separately afterwards.
+- Validation: command review, OpenSSL 3.0 primary-source reference and
+  documentation checks. Certificate output and Kafka TLS/auth remain pending.
+
+### 2026-10-12 - CA-key consistency verified; create the public CA certificate
+
+- Recorded user-confirmed Key is valid result for the existing protected key.
+- Next task: create ca.crt with explicit CA constraints/signing usage, SHA-256
+  and 3650-day validity; inspect the resulting certificate afterwards.
+- Validation: user confirmation, OpenSSL 3.0 primary-source references and
+  documentation checks. Certificate creation and Kafka TLS/auth remain pending.
+
+### 2026-10-12 - CA-key metadata verified; check key consistency
+
+- Recorded user-confirmed root:root 600, nonzero CA-key file metadata.
+- Next task: OpenSSL pkey -check -noout to validate key consistency privately.
+- Validation: user confirmation, OpenSSL 3.0 primary-source reference and
+  documentation checks. Key consistency and certificate/broker work remain pending.
+
+### 2026-10-12 - CA-key generation confirmed; verify file metadata
+
+- Recorded user-confirmed expected completion of the key-generation command.
+- Next task: stat the resulting key for root:root 600 and nonzero byte size.
+- Validation: user confirmation and documentation checks; file metadata,
+  cryptographic validity, certificates and Kafka TLS/auth remain pending.
+
+### 2026-10-12 - CA-key metadata check finds no file; return to generation
+
+- Recorded supplied stat failure: /etc/sahha/kafka-pki/ca.key does not exist.
+  The cause is unestablished; key generation is not marked complete.
+- Next task: run the RSA 4096-bit OpenSSL genpkey command and inspect its result
+  before continuing file-permission or key-validity checks.
+- Validation: user-supplied missing-file error and documentation checks. No
+  broker configuration, certificate or credential changes are verified.
+
+### 2026-10-12 - Check Kafka CA-key metadata without displaying the key
+
+- Recorded continuation after key-generation instructions without claiming
+  successful generation or verified private-key contents.
+- Next task: stat the CA-key file for root:root 600 and a nonzero byte size;
+  cryptographic validity requires a subsequent OpenSSL check.
+- Validation: documentation checks only. VM key metadata remains pending.
+
+### 2026-10-12 - Private Kafka PKI directory verified; generate the CA key
+
+- Recorded supplied directory listing: root:root 700 and empty apart from .
+  and ..; no existing key/certificate files to replace.
+- Next task: generate RSA 4096-bit ca.key in the protected directory, followed
+  by a metadata check that does not disclose key contents.
+- Validation: supplied directory output, OpenSSL 3.0 primary-source reference
+  and documentation checks. Key generation and broker TLS/auth remain pending.
+
+### 2026-10-12 - Inspect the private Kafka PKI directory before generating keys
+
+- Recorded continuation after directory-creation instructions without claiming
+  verified ownership, mode or empty contents.
+- Next task: sudo ls -la /etc/sahha/kafka-pki to inspect permissions and existing
+  files before any CA-key generation.
+- Validation: documentation checks only; VM directory evidence remains pending.
+
+### 2026-10-12 - OpenSSL available; private Kafka PKI directory next
+
+- Recorded supplied OpenSSL executable/library version 3.0.13 output.
+- Next task: create root:root 700 /etc/sahha/kafka-pki for future CA private-key
+  material. Public certificate distribution will be handled separately.
+- Validation: supplied tooling output and documentation checks. Directory/key/
+  certificate generation and broker security configuration remain pending.
+
+### 2026-10-12 - Kafka backup matches; check certificate tooling
+
+- Recorded user-confirmed byte-for-byte backup match before broker security edits.
+- Reviewed Apache Kafka 4.3 TLS/SCRAM guidance and kept authentication/ACL work
+  pending. Next task: read OpenSSL's installed version before certificate setup.
+- Validation: user-confirmed cmp result, primary-source security guidance and
+  documentation checks. No key generation, credentials or broker changes yet.
+
+### 2026-10-12 - Compare Kafka backup with the working configuration
+
+- Recorded acknowledgement of the non-overwriting backup step without claiming
+  successful copy output or verified backup contents.
+- Next task: use cmp to verify the backup matches the active configuration;
+  investigate a difference or read error before authentication edits.
+- Validation: documentation checks only. Backup comparison and Kafka security
+  implementation remain pending user evidence; no restart or credential change.
+
+### 2026-10-12 - Agent starts correctly; resume Kafka authentication preparation
+
+- Recorded user confirmation of agent 5.279.0 startup under the deployment
+  identity. Registration/service installation remain deferred until host readiness.
+- Next task: preserve the working Kafka configuration with a metadata-preserving,
+  non-overwriting backup before authentication and per-service permission edits.
+- Validation: user-confirmed version output and documentation checks. Backup,
+  Kafka client security, full agent job readiness and application deployment open.
+
+### 2026-10-12 - Extracted files verified; agent startup/version check next
+
+- Recorded user-confirmed directory mode 700 and setup/listener modes 755 under
+  the deployment account. Agent extraction/file metadata checks pass.
+- Checked the pinned source's version-only exit path. Next task: run the listener
+  with --version as sahha-deploy using the agent directory as working directory.
+- Validation: user-confirmed file metadata, primary-source command verification
+  and documentation checks; runtime startup, dependencies and registration open.
+
+### 2026-10-12 - Check extracted agent files and private directory metadata
+
+- Recorded continuation after extraction without inventing a successful tar
+  exit status. The previously confirmed archive checksum remains valid evidence.
+- Next task: stat the agent directory, config.sh and bin/Agent.Listener to check
+  file presence, deployment ownership and preserved private-directory mode.
+- Validation: documentation formatting checks. VM file metadata and runtime/
+  dependency readiness remain unverified; no registration is claimed.
+
+### 2026-10-12 - Agent checksum matches; private extraction next
+
+- Recorded user confirmation that the archive SHA-256 matches the pinned official
+  release value. Archive integrity passes from that confirmation.
+- Next task: extract as sahha-deploy with GNU tar --no-overwrite-dir, preserving
+  the existing directory's ownership/permissions while unpacking agent files.
+- Validation: user-confirmed checksum, GNU tar option documentation and formatting
+  checks. Extraction, runtime/dependency checks and registration remain pending.
+
+### 2026-10-12 - Agent download reported; archive integrity check next
+
+- Recorded user-reported download completion without inventing transfer output
+  or an exit status. Kept extraction gated on a matching published SHA-256.
+- Next task: compute the downloaded archive's SHA-256 as sahha-deploy and compare
+  it with the official pinned 5.279.0 release value.
+- Validation: documentation checks; checksum evidence and all agent execution,
+  dependency and registration checks remain pending.
+
+### 2026-10-12 - Agent directory verified; supported agent package pinned
+
+- Recorded user-confirmed deployment ownership and mode 700 for the agent path.
+- Checked current Microsoft version-5 support guidance and official release
+  metadata/API: pinned stable 5.279.0 Linux x64 with its published SHA-256.
+- Next task: download the pipelines-agent archive as sahha-deploy, then compare
+  SHA-256 before unpacking. Registration remains deferred until host readiness.
+- Validation: user-confirmed directory metadata, primary-source OS/package/hash
+  verification and documentation checks. No VM download or agent runtime pass yet.
+
+### 2026-10-12 - Verify private agent directory before package preparation
+
+- Recorded continuation after the private-directory mkdir instructions without
+  treating it as verified ownership or permissions.
+- Next task: inspect the agent directory with stat, expecting deployment-account
+  ownership and mode 700 before placing agent files there.
+- Validation: documentation formatting checks; VM metadata readback remains
+  pending. No download, installation, registration or permission change claimed.
+
+### 2026-10-12 - Git version verified; private agent directory next
+
+- Recorded supplied Git 2.43.0 output and its passing comparison with the
+  documented 2.9.0 minimum.
+- Next task: create the agent installation directory under sahha-deploy's home
+  with owner-only mode 700, independently of the deferred service-state layout.
+- Validation: supplied Git output and documentation formatting checks. Directory
+  creation, agent download, runtime dependencies and registration remain pending.
+
+### 2026-10-12 - Basic tools available; Git version next
+
+- Recorded user confirmation of the four expected tool paths from command -v.
+- Rechecked Microsoft's Linux-agent prerequisites; next task is git --version
+  and comparison against the documented 2.9.0 minimum.
+- Validation: user-confirmed availability and documentation formatting checks.
+  No package changes, Git-version pass or agent-readiness pass is claimed.
+
+### 2026-10-12 - Deployment directories confirmed; basic agent tools next
+
+- Recorded user confirmation of deployment home/staging ownership and acceptable
+  modes without inventing the exact home permission value.
+- Reviewed Microsoft's current Linux-agent prerequisites and VM-environment
+  instructions. Next task: locate curl, tar, gzip and git with command -v.
+- Validation: user-confirmed metadata and documentation checks; tool availability,
+  Git version, native dependencies and agent registration remain unverified.
+
+### 2026-10-12 - Deployment home and shell verified; directory metadata next
+
+- Recorded user confirmation of the expected account record, including the home
+  path and non-login shell. Home filesystem metadata remains a separate check.
+- Next task: read ownership and permissions on the deployment home and staging
+  directory with stat; no account or filesystem changes are proposed in this step.
+- Validation: user-confirmed account output and documentation checks only;
+  agent installation, directory readback and application integration remain open.
+
+### 2026-10-12 - Defer unnecessary local state; verify deployment account fields
+
+- Recorded the user's decision to skip /var/lib/sahha until a service has a
+  demonstrated local-state requirement; removed its active creation instruction.
+- Kept service identities and protected configuration in scope. Next task:
+  inspect sahha-deploy's home and login shell with a read-only account lookup.
+- Validation: reviewed the current account checkpoint, host guide and Phase 8
+  criteria. Documentation only; no VM mutation or account-field pass claimed.
+
+### 2026-10-12 - Protected configuration paths verified; service state parent next
+
+- Recorded user confirmation of root:root 700 on /etc/sahha and its services
+  directory. Configuration-file creation remains pending.
+- Prepared root:root 755 /var/lib/sahha as the parent for isolated service state;
+  next task is creation followed by metadata verification.
+- Validation: user-confirmed expected stat output; documentation-only update.
+  No application user, state subdirectory or runtime integration pass claimed.
+
+### 2026-10-12 - Release directories verified; protected service settings next
+
+- Recorded user confirmation of root:root 755 on /opt/sahha and its releases
+  directory after the requested metadata check.
+- Prepared root:root 700 /etc/sahha/services for per-service runtime settings;
+  next task is creation followed by directory metadata verification.
+- Validation: user-confirmed expected stat output; documentation-only update.
+  No credential files, runtime units or deployment grants are marked complete.
+
+### 2026-10-12 - Staging permissions confirmed; installed releases next
+
+- Recorded the user's confirmation of staging mode 750 after stat instructions;
+  owner/group output was not separately supplied.
+- Prepared root-owned /opt/sahha/releases at mode 755 for non-secret artifacts.
+  Next task: create it, then verify ownership and permissions.
+- Validation: user-confirmed mode checkpoint; documentation-only update. No
+  release promotion, deployment-helper or application-start pass is claimed.
+
+### 2026-10-12 - Deployment identity verified; staging directory next
+
+- Recorded supplied UID 997, primary GID 987 and sole sahha-deploy membership.
+- Prepared creation of the staging directory as sahha-deploy with mode 750;
+  next task is creation followed by ownership/mode inspection.
+- Validation: supplied id output reviewed; documentation-only checkpoint.
+  No directory, agent or deployment readiness pass is claimed.
+
+### 2026-10-12 - Shorten deployment-account command after input error
+
+- Recorded supplied useradd usage output after misplaced continuation characters.
+- Replaced the copyable command with a short single-line equivalent; account
+  creation and verification remain pending. Next task is rerunning creation.
+- Validation: short flags match the user-supplied useradd help output.
+
+### 2026-10-12 - Deployment account absent; creation next
+
+- Recorded the user's no-output getent result for sahha-deploy.
+- Set account creation as the next task, followed by identity verification.
+- Validation: user-confirmed lookup result; no account creation pass claimed.
+
+### 2026-10-12 - Inspect deployment account before resuming host setup
+
+- User requested VM setup continuation; prior useradd execution is unconfirmed.
+- Set a read-only getent lookup as the next command to choose account creation
+  or verification from evidence. No VM change or readiness pass is claimed.
+- Validation: deployment checkpoint reviewed; documentation-only update.
+
+### 2026-10-12 - Prepare VM as an Azure DevOps deployment target
+
+- Recorded the user's explicit CI/CD-compatible VM request and inspected the
+  project build, runtime/storage configuration and outstanding Phase 8 gates.
+- Documented the intended hosted-build/deployment-agent arrangement and runtime
+  isolation boundaries, versioned releases and controlled rollback requirements.
+- Next task: create sahha-deploy as a dedicated non-login account, then verify
+  its identity before assigning any deployment permissions or installing an agent.
+- Validation: repository requirements reviewed and architecture checked against
+  Microsoft Environment VM/Linux agent documentation; documentation-only change.
+  Account creation and all deployment/runtime gates remain pending VM evidence.
+
+### 2026-10-12 - Probe cleanup verified; Kafka authentication preparation
+
+- Recorded the user's no-output confirmation from the filtered topic list;
+  temporary probe cleanup passes. No application integration pass is claimed.
+- Inspected existing service Kafka configuration and Apache's SASL/SCRAM
+  instructions before preparing further VM changes.
+- Next task: preserve the current broker configuration before authentication
+  and per-service permission changes. No credentials or listener changes yet.
+- Validation: prior user-confirmed read-only topic query and repository reads;
+  documentation-only checkpoint.
+
+### 2026-10-11 - Probe deletion acknowledged; absence check next
+
+- Recorded the user's completion acknowledgement for the targeted probe-topic
+  deletion without treating it as a verified absence check.
+- Prepared a read-only exact-name filtered listing as the next task.
+- Validation: documentation diff checked; deletion verification remains pending.
+
+### 2026-10-11 - Infrastructure-running checkpoint; probe cleanup next
+
+- Recorded the user's report that Kafka, Redis and PostgreSQL are running,
+  preserving distinctions between prior checks and unverified application use.
+- User advanced after enabled-state instructions without supplying output;
+  retained the verified startup-link evidence without claiming a reboot test.
+- Prepared exact-name probe-topic deletion as the next task, followed by an
+  absence check. Kafka client security and application integration remain open.
+- Validation: topic regex/delete behavior checked in Kafka 4.3.1 TopicCommand;
+  documentation diff checked. Cleanup has not yet been executed by the agent.
+
+### 2026-10-11 - Kafka boot startup link created
+
+- Recorded user confirmation of the expected multi-user.target.wants symlink.
+- Set systemctl is-enabled kafka as the next read-only check; actual VM boot
+  behavior and probe cleanup remain unverified.
+- Validation: user-confirmed symlink result; documentation diff checked.
+
+### 2026-10-11 - Kafka message survives restart; boot enablement next
+
+- Recorded user confirmation of the original marker after verified process
+  replacement; controlled service-restart persistence passes.
+- Prepared systemctl enable kafka as the next task, followed by enabled-state
+  verification and synthetic probe cleanup. No boot test is claimed.
+- Validation: user-confirmed expected readback and prior process evidence;
+  documentation diff checked. Client-security/application gates remain open.
+
+### 2026-10-11 - Kafka service restart recovery verified
+
+- Recorded new Java MainPID 5694, active/running state, start time 16:03:51 UTC
+  and NRestarts=0 after the controlled restart.
+- Set existing-message readback as the next task; broker data persistence is
+  pending that result. No replacement message will be produced for this check.
+- Validation: supplied systemctl properties reviewed; documentation diff checked.
+
+### 2026-10-11 - Kafka synthetic message roundtrip confirmed
+
+- Recorded user confirmation of the exact expected marker and one-message
+  consumer result; the basic VM producer/consumer roundtrip passes.
+- Prepared a controlled Kafka-only service restart, followed by recovery and
+  readback of the existing record without producing another copy.
+- Next task: restart Kafka; persistence across restart remains unverified.
+- Validation: user-confirmed expected readback; documentation diff checked.
+
+### 2026-10-11 - Prepare bounded Kafka message readback
+
+- Recorded the user's acknowledgement after the synchronous producer command;
+  no captured send result or message-delivery pass is claimed.
+- Prepared partition-0 earliest-offset readback of one message with a ten-second
+  no-message timeout; next task is confirming the exact synthetic marker.
+- Validation: consumer options checked against Kafka 4.3.1 source; documentation
+  diff checked. Roundtrip and restart evidence remain pending.
+
+### 2026-10-11 - Prepare synchronous synthetic Kafka message
+
+- User advanced after probe-topic creation instructions without supplying output.
+- Prepared one synthetic marker using printf piped into the Kafka console
+  producer, with synchronous acknowledgement and no interactive input loop.
+- Next task: send the marker, then read it back and test restart persistence.
+- Validation: flags and synchronous failure handling checked in Kafka 4.3.1
+  ConsoleProducer source; documentation diff checked. No send pass claimed.
+
+### 2026-10-11 - Kafka live quorum verified; probe topic next
+
+- Recorded matching cluster, leader, directory ID and sole loopback voter from
+  the successful metadata quorum query, with zero reported follower lag.
+- Reused scripts/synthetic/KafkaProbe.java's sahha.synthetic.probe.v1 name for
+  the planned isolated synthetic message check; prepared one-partition,
+  one-replica topic creation as the next task.
+- Validation: supplied quorum output reviewed; existing probe naming and Apache
+  topic workflow inspected; documentation diff checked. Roundtrip remains pending.
+
+### 2026-10-11 - Both Kafka listeners verified on loopback
+
+- Recorded supplied ss output showing Java PID 3440 listening on loopback
+  9092/9093 using IPv4-mapped IPv6 addresses.
+- Prepared the read-only metadata quorum query through the broker as the next
+  task; cluster identity and controller election will be checked in its output.
+- Validation: user-supplied socket evidence reviewed; quorum command checked
+  against Apache Kafka 4.3 KRaft documentation; documentation diff checked.
+
+### 2026-10-11 - Kafka first startup verified; loopback sockets next
+
+- Recorded active systemd service, Java PID 3440, intended heap/config/log paths
+  and successful Kafka 4.3.1 startup messages for broker/node 1.
+- Updated the guide and next task to inspect ports 9092/9093. Boot startup is
+  disabled; protocol, roundtrip, restart and client-security checks remain open.
+- Validation: reviewed supplied status and log output; documentation diff checked.
+
+### 2026-10-11 - Prepare first Kafka service start
+
+- User advanced after daemon-reload instructions without supplying output.
+- Prepared systemctl start kafka as the next single explained command; service
+  state, logs, listener checks and runtime acceptance remain pending.
+- Validation: documentation diff checked; no agent-run VM action or start pass
+  is claimed. Boot enablement remains a separate pending action.
+
+### 2026-10-11 - Prepare systemd reload after unit verification handoff
+
+- User advanced after static verification instructions without supplying output.
+  Kept the validation evidence limited to that acknowledgement.
+- Set daemon-reload as the next task if verification produced no diagnostics;
+  service startup, boot enablement and runtime checks remain pending.
+- Validation: documentation diff checked; no remote execution claimed.
+
+### 2026-10-11 - Kafka unit cleanup acknowledged; static validation next
+
+- Recorded the user's no-output response to the targeted EOF-line cleanup.
+- Prepared systemd-analyze verify as the next single command; no unit validity
+  or runtime pass is claimed before its result is supplied.
+- Validation: command checked against Ubuntu 24.04 systemd-analyze manual;
+  documentation diff checked. VM unit verification remains pending.
+
+### 2026-10-11 - Kafka unit written; remove embedded heredoc delimiter
+
+- Recorded completed tee output and shell prompt, including the unintended
+  indented EOF line within the written service file.
+- Prepared a targeted EOF-only line removal; next task is cleanup before
+  systemd validation. No runtime or service readiness is marked complete.
+- Validation: reviewed full user transcript; documentation diff checked.
+
+### 2026-10-11 - Recover interrupted Kafka unit-file input
+
+- Recorded the separated heredoc opener, interrupted tee and user-confirmed
+  return to the shell. The current service file is not accepted as valid.
+- Shortened the guide's first command line and retained visible tee output;
+  next task is replacing the incomplete file, then inspecting and validating it.
+- Validation: reviewed supplied terminal input; documentation diff checked.
+
+### 2026-10-11 - Stored Kafka identity verified; systemd unit prepared
+
+- Recorded the supplied metadata readback, including matching cluster and node
+  IDs and the generated directory ID. Storage identity verification passes.
+- Prepared the explained systemd unit creation command in the deployment guide;
+  runtime isolation, restart handling and bounded heap await VM validation.
+- Next task: create the unit, then inspect/validate it before service startup.
+- Validation: reviewed Apache's launcher and Ubuntu 24.04 systemd documentation;
+  local documentation diff checked. No service-start or integration pass claimed.
+
+### 2026-10-11 - Initial Kafka format reported; metadata readback next
+
+- Recorded supplied bootstrap metadata and formatting message for
+  /var/lib/kafka/data with metadata.version 4.3-IV0, feature level 30.
+- Updated the guide to retain format as a completed command record and set
+  read-only storage-info inspection as the next task. Cluster/node identity
+  readback, systemd supervision and live broker checks remain pending.
+- Validation: reviewed user-supplied format output; documentation diff checked.
+
+### 2026-10-11 - Cluster ID recorded; initial KRaft format prepared
+
+- Recorded the user's generated ID 8GgFebaBSvCO9YkQUXSiNg and prepared the separate
+  standalone format command for the confirmed empty storage directory.
+- Kept formatting and broker readiness pending user output; no remote command
+  was executed by the agent. Next task is the one-time storage initialisation.
+- Validation: command sequence checked against Apache Kafka 4.3 quickstart;
+  documentation diff checked. Only identifier generation is newly verified.
+
+### 2026-10-11 - Empty Kafka storage confirmed; cluster ID generation next
+
+- Recorded the initial find working-directory permission error and the user's
+  no-output confirmation after rerunning from /var/lib/kafka as kafka.
+- Corrected the guide's inspection command and prepared random-uuid as the next
+  single command, following Apache Kafka 4.3 quickstart instructions.
+- Validation: user-confirmed empty-directory result; documentation diff checked.
+  No cluster ID, storage format or runtime readiness is marked complete.
+
+### 2026-10-11 - Kafka configuration parses; storage is unformatted
+
+- Recorded user-supplied storage-info output: /var/lib/kafka/data found and
+  reported as not formatted, without the earlier protocol-map exception.
+- Updated the deployment guide and next task to a read-only directory check.
+  Empty storage, formatting and runtime readiness remain unverified.
+- Validation: reviewed complete user output; documentation-only checkpoint.
+
+### 2026-10-11 - Kafka listener repair recorded; reconnect after VM shutdown
+
+- Recorded user-supplied parser failure and grep evidence for the three repaired
+  listener settings. Full configuration validation remains pending.
+- Recorded guest power-off and SSH disconnect; cause and allocation are unknown.
+- Updated the deployment guide. Next task: reconnect before storage inspection.
+- Validation: supplied terminal output reviewed; documentation-only change.
+
+### 2026-10-10 - Kafka configuration permissions confirmed; storage inspection next
+
+- Recorded user-confirmed root:kafka 750 on /etc/kafka and root:kafka 640 on
+  server.properties after saving the file and setting ownership/permissions.
+  This confirms metadata, not the exact content or broker configuration validity.
+- Prepared one service-user storage-info command with an accessible working
+  directory and diagnostic path. Reviewed Kafka 4.3.1 StorageTool and launcher
+  sources: info parses KafkaConfig, reads metadata, does not format or launch a
+  broker, and reports unformatted storage as a problem with exit status 1.
+- Kept configuration failures, permission errors, existing metadata and actual
+  directory emptiness as separate checks before initialisation. No format or
+  --ignore-formatted command is authorised by this inspection step.
+- Validation: official tool/launcher and Ubuntu env documentation, Bash syntax
+  and documentation whitespace pass. No VM command or application test executed
+  by the agent. Next task: inspect the storage-info output as kafka.
+
+### 2026-10-10 - Prepared private single-node Kafka broker settings
+
+- Recorded the user's continuation after /etc/kafka creation without claiming
+  a separate directory metadata check. Prepared an explained nano edit and
+  25-property broker configuration in the Azure guide, not an agent-written VM file.
+- Reviewed Kafka 4.3.1's reference configuration, KRaft bootstrap and broker
+  settings against the repository's existing event contracts. Kept loopback-only
+  networking, explicit topics and single-node replication, with finite retention
+  instead of the Windows retained-data overrides.
+- Documented the PLAINTEXT/no-authentication boundary, pending client-security
+  gate, segment-based per-partition limits and remaining file-permission,
+  runtime-parser, storage-format, supervision and integration checks.
+- Validation: 25 unique property keys, loopback endpoints, directory/auto-topic
+  policy, retention arithmetic, Bash editor-command syntax and documentation
+  whitespace pass. Kafka runtime validation and all VM writes remain pending.
+- Next task: save the prepared broker settings, then verify file permissions
+  and service-account configuration parsing before formatting or starting Kafka.
+
+### 2026-10-10 - Kafka data/log permissions confirmed; configuration directory next
+
+- Recorded the user's confirmation of kafka:kafka 750 on /var/lib/kafka,
+  /var/lib/kafka/data and /var/log/kafka after the read-only stat check.
+  This is user-confirmed metadata evidence; no broker process has been started.
+- Prepared one install -d command for /etc/kafka with root:kafka 0750 so the
+  service account can read/traverse configuration while root controls changes.
+- Validation: command Bash syntax and documentation whitespace pass. No remote
+  directory creation, broker configuration or application test was performed by
+  the agent. Kafka readiness and overall VM preparation remain open.
+- Next task: create the protected configuration directory before authoring and
+  validating the broker settings.
+
+### 2026-10-10 - Kafka program ownership confirmed; runtime directories next
+
+- Recorded the user's confirmation of root:root 755 on the installed Kafka
+  directory and broker startup script. This is the supplied-check confirmation,
+  not an agent inspection or a recursive permission/service execution test.
+- Prepared one install -d command for kafka-owned mode-0750 home/data/log
+  directories. Persistent event/KRaft data will use /var/lib/kafka/data and
+  diagnostic logs /var/log/kafka; both require explicit later runtime settings.
+- Validation: command Bash syntax and documentation whitespace pass. No VM
+  directory creation, formatting, broker startup or application check was run
+  by the agent or claimed complete.
+- Next task: create and verify the data/log directories before broker configuration.
+
+### 2026-10-10 - Kafka service identity confirmed; root-owned installation next
+
+- Recorded user-reported kafka UID 999, primary/member GID 988, and confirmation
+  of the expected passwd entry with /var/lib/kafka and /usr/sbin/nologin.
+  This is reported identity evidence, not an independent VM inspection.
+- Prepared one archive extraction into /opt using the previously verified
+  archive, --no-same-owner, --no-same-permissions and --keep-old-files. Program
+  files will be root-owned; writable broker data/logs will be prepared separately.
+- Validation: Ubuntu tar option documentation, Bash syntax and documentation
+  whitespace pass. No VM binary installation, data formatting, service startup
+  or application integration has been performed by the agent or claimed complete.
+- Next task: install the verified binaries under /opt and verify ownership/access
+  before creating the writable runtime directories.
+
+### 2026-10-10 - Kafka extraction and CLI version confirmed; service account next
+
+- Recorded the user's confirmation that the extracted Kafka CLI reports the
+  correct 4.3.1 version. Raw CLI output was not supplied; no broker readiness,
+  topic, data-storage or application integration gate is marked complete.
+- Prepared one explained Ubuntu useradd command for a dedicated kafka system
+  user/group, locked default password and /usr/sbin/nologin shell. /var/lib/kafka
+  is recorded as its home path but is not created by this command. Existing
+  account/group collisions must be reviewed, not silently adopted or modified.
+- Validation: Ubuntu 24.04 useradd reference, Bash syntax and documentation
+  whitespace checks pass. No VM account or service was created by the agent.
+- Next task: create and verify the Kafka service identity before installing
+  binaries, preparing data/configuration directories and adding supervision.
+
+### 2026-10-10 - Kafka archive SHA-512 verified; extraction next
+
+- Compared the user's full SHA-512 with Apache's current 4.3.1 checksum; exact
+  128-character match. Recorded the concrete staging path ending in aztWII.
+  Download/integrity is verified from supplied output; no extraction or broker
+  completion is inferred, and no PGP signature verification is claimed.
+- Preserved acquisition commands as history and prepared one extraction command
+  with a fixed source/destination and --keep-old-files to refuse file overwrite.
+  Recorded the user's one-command-at-a-time preference with detailed explanations.
+- Validation: exact checksum equality, Bash syntax and documentation whitespace
+  pass. No archive extraction, VM command or application test was run by the agent.
+- Next task: extract the verified archive without sudo, then obtain CLI version
+  evidence before dedicated-account installation and private broker setup.
+
+### 2026-10-10 - Recursive Kafka inventory clear; acquire archive next
+
+- Recorded the corrected recursive search with no matching names or displayed
+  errors in the eight usual VM directory trees. The first split command failed
+  because -iname lacked its argument; neither command changed VM files.
+- Replaced the combined acquisition block with three explained single-line
+  commands: create a unique private staging directory, download the official
+  archive and print its SHA-512. Extraction waits for checksum comparison.
+- Rechecked Apache's 4.3.1 archive listing and published SHA-512. Documentation
+  whitespace, command Bash syntax and checksum consistency checks pass.
+  No VM download, checksum validation, broker setup or application run is claimed.
+- Next task: obtain the staged archive SHA-512 and compare it with Apache's
+  value before extraction and installation.
+
+### 2026-10-10 - Initial VM Kafka inventory returned no matches
+
+- Recorded the supplied zero matching service units, no TCP listeners on
+  9092/9093 and no displayed top-level Kafka paths in /opt or the user's home.
+  Kept the limitation that glob errors were suppressed and other paths remain
+  unchecked; Kafka absence or completion is not claimed.
+- Prepared one recursive filename search across the usual VM directories,
+  preserving error visibility and existing files. Recorded the user's standing
+  request for detailed explanations of every command supplied to them.
+- Documentation-only update; whitespace validation passes. No VM command,
+  application change, download or service operation was performed by the agent.
+- Next task: review the recursive Kafka path inventory before deciding whether
+  acquisition or resuming an existing installation is appropriate.
+
+### 2026-10-10 - Check existing VM Kafka state before repeating setup
+
+- The user questioned whether Kafka had already been downloaded/configured.
+  The supplied terminal evidence covers Redis; the repository also contains
+  verified local Windows Kafka work, but no saved VM Kafka completion evidence.
+- Replaced the acquisition-first next task with read-only inspection of Kafka
+  units, listeners and installation paths. The prepared download procedure is
+  conditional on confirming it is needed; no reinstall, reformat or overwrite.
+- Documentation-only correction; whitespace validation passes. VM Kafka state
+  remains unverified and no existing completion claims were advanced.
+- Next task: obtain the read-only VM Kafka inventory and resume from its state.
+
+### 2026-10-10 - Redis host checks passed; Kafka acquisition prepared
+
+- Recorded supplied restart/authentication/configuration evidence: active Redis,
+  NOAUTH without credentials, authenticated PONG, 256 MiB/noeviction, protected
+  mode, disabled persistence and loopback-only listeners. Recorded the later
+  post-boot listeners without claiming an authentication/settings recheck or a
+  known shutdown trigger. No password was supplied or recorded.
+- Updated the Azure guide to preserve completed Redis steps as history and
+  retain the existing password. Added Kafka 4.3.1 download/checksum/CLI commands
+  in an isolated user-owned staging directory, matching the repository runtime.
+- Reviewed Apache's 4.3.1 archive, published SHA-512 and Java compatibility.
+  Validation: documentation whitespace and exact checksum consistency checks;
+  no VM command, broker startup, application code change or application tests.
+  Kafka acquisition remains pending user-supplied output. Phase exit criteria
+  and full cloud readiness remain open; unrelated worktree changes preserved.
+- Next task: verify the staged Kafka download and CLI version on the VM before
+  dedicated-user installation, private configuration and systemd setup.
+
+### 2026-10-09 - Redis package and private listeners verified from VM output
+
+- Recorded redis-server/tools 5:7.0.15-1ubuntu0.24.04.5, active service, PONG and
+  IPv4/IPv6 loopback-only listeners from the user's corrected terminal commands.
+- Prepared manual configuration guidance for protected local Redis, a private
+  password, 256 MiB/noeviction data limit and disposable-cache persistence policy;
+  no additional helper or application code was written. These settings remain
+  pending until restart/authentication/configuration output is supplied.
+- Reviewed existing Auth/Communication fallback behavior and Redis 7 reference
+  settings. Documentation whitespace checks pass; no local service or remote
+  Redis configuration was changed by the agent. Next task is the Redis hardening
+  and restart verification, not Kafka or CI/CD yet.
+
+### 2026-10-09 - Azure database isolation passed; Redis preparation next
+
+- Recorded the user's actual VM init output: 9 valid service logins, 9 denied
+  incorrect passwords and 72 denied cross-service connections, with restricted
+  role/schema checks and private saved credentials. No secrets were supplied.
+- Marked only empty database/account provisioning as verified from this output;
+  Flyway/application startup, full VM readiness and CI/CD remain pending.
+- Reviewed Auth and Communication Redis configuration. Ubuntu native Redis will
+  stay private; installation/listener checks precede authentication/memory setup
+  and later real application verification. No Redis install is claimed yet.
+- Documentation-only checkpoint; whitespace checks pass. No remote command,
+  local service start, helper changes or unrelated application edits performed.
+
+### 2026-10-09 - Confirmed VM-first then Azure DevOps CI/CD delivery order
+
+- Recorded the user's explicit instruction to finish VM preparation before
+  implementing the full CI/CD pipeline; Azure DevOps replaces the older GitHub
+  Actions entry while source remains on GitHub.
+- Kept one next task: run the already-prepared database helper on the VM and
+  review its sanitised results before installing remaining dependencies.
+- Documentation-only update; whitespace validation passes. No new automation,
+  service start, upload, remote change or completed VM/pipeline gate is claimed.
+
+### 2026-10-09 - Automatic Azure database helper prepared and locally verified
+
+- Added scripts/azure_database.py with check/init/verify, fixed local VM/cluster
+  scope, generated per-service credentials, restricted database owners, protected
+  files, refusal to overwrite/adopt/reset, and redacted failure handling.
+- Added the step-by-step Azure guide: upload only the helper first, keep local
+  secrets off the VM, let existing Flyway migrations create application tables
+  later, and keep non-local runtime configuration/dependencies as separate work.
+- Added 15 portable contracts plus disposable native PostgreSQL 18 integration;
+  all 16 pass in 36.655 seconds after correcting a Windows test-launch pipe issue.
+  Real first/repeat verification each proves 9 own logins, 9 bad-password denials,
+  72 cross-database denials, restricted roles/schemas and no application tables.
+- Temporary test infrastructure was stopped and removed; shared PostgreSQL was
+  not changed. No Azure connection, upload, remote provisioning, application build
+  or full-app acceptance run was performed. Linux/VM integration remains pending.
+- Next task: user uploads the helper, runs check then init, and shares only its
+  sanitised verification summary. No milestone exit criteria marked complete.
+
+### 2026-10-09 - User-guided Azure VM and PostgreSQL checkpoint
+
+- Recorded the user's Spain Central demo VM, verified-host SSH workflow, OS and
+  Java checks, and reported PostgreSQL 18/main localhost check. These are
+  user-reported observations, not agent-run remote or application verification.
+- Recorded the no-Docker, synthetic-only, on-demand USD 100 student deployment
+  decision, compute quote, manual deallocation requirement, and outstanding
+  budget alerts. No credentials or private key contents are stored here.
+- Set one next task: create nine service-owned databases with restricted logins,
+  then verify authentication and cross-database denial. Keep unfinished browser
+  acceptance and release gates open; do not use synthetic runtime profiles as
+  public cloud configuration.
+- Documentation-only change: tracker diff checked for whitespace errors; no
+  application code, VM configuration, local services, or test results changed.
+
+### 2026-10-07 - Shared management drawer clipping fixed and verified
+
+- Added npm run test:management-drawers as an isolated browser regression for
+  organisation, department, invitation and patient-registration forms.
+- Uses real React/CSS, intercepted synthetic reads, no backend/database writes
+  and finally-owned browser/frontend cleanup. Exact empty notification inbox/count
+  fixtures support the existing staff shell; unknown requests/writes fail.
+- Before repair the new test reproduced the exact wrong overlay geometry at
+  1366x768 and closed its helpers. Applied the scoped CSS fix to both workspace
+  shells without changing the approved styling or form/focus/scroll handlers.
+- Validation: all 28 real Chromium form/layout scenarios, 364 frontend tests in
+  54 files, TypeScript/production build, script syntax and git diff --check pass.
+  Browser checks include fields, actions, validation growth, focus trapping and
+  restoration, Escape/Cancel and reduced motion. All 24 project ports are closed.
+- Only the frontend CSS, new browser regression, npm command and tracker changed
+  for this repair; unrelated pending testing changes were preserved. No backend
+  startup, patient-data writes, permissions changes, push or cloud work.
+- Next task: joint-treatment browser/history/document acceptance, followed by
+  the full ten-stage run; the separate mobile shared-care/PDF gate remains open.
+
+### 2026-10-07 - Organisation form clipping diagnosed
+
+- Reproduced the user's partial-form report in the real React organisation page
+  with synthetic intercepted responses, without starting any backend service.
+- Tested 1440x960, 1366x768, 1280x600 and 390x844. The drawer was page-bound at
+  every size, with unreachable bottom controls at the latter three sizes.
+- Traced the cause to retained page animation/transform and clipping, combined
+  with body scroll locking. A disposable in-browser CSS probe confirmed that
+  releasing the containing block restores viewport sizing and usable scrolling;
+  this diagnostic is not an implemented or regression-verified source fix.
+- Shared ManagementDrawer consumers include organisation creation, departments,
+  staff invitations and patient registration. Existing component tests cover
+  modal semantics/closure, not real-browser clipping at short viewports.
+- No application source, database, account, permission or service configuration
+  changed. Closed the temporary browser/frontend and verified all setup ports
+  closed. Preserved unrelated pending test-tool changes.
+- Next task: fix the shared management drawer and verify affected forms across
+  desktop/mobile/short-height layouts, then return to joint-treatment acceptance.
+
+### 2026-10-05 - Manual testing stack shut down
+
+- User explicitly requested shutdown. Confirmed the exact launcher identity and
+  generation-specific stop marker before requesting lifecycle-managed cleanup;
+  no broad process-name termination or database deletion was used.
+- Launcher exited successfully after closing the frontend, twelve backend apps,
+  storage, Kafka, Redis and isolated PostgreSQL. Independent checks confirmed all
+  24 setup ports closed, launcher stopped, operation lock released, no remaining
+  application ownership records and preserved data/account files.
+- Shared PostgreSQL on 5432 and unrelated processes were left untouched.
+- Next task remains the joint-treatment browser/history/document gate followed
+  by the complete ten-stage acceptance run; no services are left running for it.
+
+### 2026-10-05 - Local stack running for manual testing
+
+- User requested running everything for personal testing. Reused the retained
+  synthetic generation and existing ownership-checked lifecycle helpers; enabled
+  Kafka delivery, real frontend APIs and the existing synthetic file-scan aid.
+- Validation: setup preflight, authenticated Redis probe, Kafka nine-topic
+  roundtrip, private storage roundtrip/denial checks, twelve application health
+  checks, six role browser logins and the patient personal-workspace transition
+  all passed. This is startup/handoff evidence, not full acceptance evidence.
+- Left frontend, all twelve applications and four dependencies running as
+  requested. Private generation metadata in manual-test-20261005.json records
+  the owning launcher and stop-marker path. Creating the corresponding
+  manual-test-20261005.stop marker requests reverse-order owned shutdown;
+  do not kill unrelated processes or remove the active generation lock.
+- Credentials remain only in the private demo-accounts.json file. Existing data
+  and unrelated changes were preserved. No email sending, deployment, journal
+  authoring, production-code changes or additional push was performed.
+- Next task: finish the joint-treatment browser/history/document gate, then
+  rerun all ten acceptance stages after manual testing and owned shutdown.
+
+### 2026-09-29 — Resume full-application acceptance
+
+- Follow-up collected the completed run: nine stages/351 assertions passed,
+  including referral/patient/attachment browsers, with cleanup verified. Both
+  doctors finalised their own new clinical records before an invalid test-only
+  size=100 history request hit Clinical's existing maximum of 50.
+- Corrected the test request, added pagination/order contracts, moved the
+  journalled joint-treatment completion ahead of broad no-care recovery checks,
+  and require explicit browser-cleared-after-revocation evidence before success.
+  No production service/frontend changes or replacement synthetic records.
+- Before these latest test changes, full tooling passed 171 tests (one optional
+  skip), and frontend verification passed 364 tests and production build.
+- Pagination/order contracts pass (173 full tooling tests, one optional skip).
+  The next live run confirms desktop shared history/private PDF but stops on a
+  mobile browser timeout before revocation. Owned cleanup passes. Four separate
+  live protected-record reads prove both doctors read both new finalised records.
+  Added safe per-action browser diagnostics and private synthetic screenshots;
+  the mobile failure is not yet classified as an application or harness defect.
+- The existing shared-care browser-contract checks pass at desktop/mobile widths
+  (two scenarios with intercepted synthetic responses). Added redacted API-status
+  diagnostics for the next real-backend run; no clinical payloads or tokens logged.
+- Read the current scope, Phase 6/8 exit criteria and failed native checkpoint.
+- Identified stale Windows parent-PID linkage as the Kafka cleanup blocker;
+  extended native-helper ownership guards with creation-time checks and refusal
+  tests. No unrelated browser/IDE process is adopted or stopped.
+- Added safe stage-failure checkpoints and separate shutdown evidence so cleanup
+  cannot erase the original failing check or turn failure into a passing report.
+- Validation: 19 focused regressions and the full 166-test tooling suite pass
+  (one optional skip). The first resumed live run failed at Kafka startup with
+  zero completed stages; owned helper cleanup was verified.
+- Traced the startup failure to the obsolete offset-zero metadata checkpoint's
+  Windows read-only flag. Kafka freezes snapshots read-only and later deletes
+  obsolete snapshots during recovery; inspected the Apache 4.3.1 sources:
+  [writer](https://github.com/apache/kafka/blob/4.3.1/raft/src/main/java/org/apache/kafka/snapshot/FileRawSnapshotWriter.java)
+  and [recovery](https://github.com/apache/kafka/blob/4.3.1/raft/src/main/java/org/apache/kafka/raft/internals/KafkaRaftLog.java).
+  Preserved hash-verified copies of both snapshots privately before clearing
+  only the obsolete file's flag; no byte edits, latest-snapshot edits or reset.
+  Isolated Kafka restart/cluster identity/nine-topic roundtrip/shutdown passed.
+  Normal Kafka recovery removed the obsolete snapshot; the exact backup remains.
+- The second attempt revalidated five stages/154 checks with full cleanup, then
+  exposed partial-login cleanup masking the underlying setup error. The combined
+  runner crosses Auth's 30-login loopback-IP budget. Preserved original errors,
+  excluded CSRF-only sessions from logout, and added an explicit full-acceptance-
+  only 120-login allowance with throttling still enabled. Production unchanged.
+  Four client-lifecycle tests and the isolated budget contract are pending.
+- Fresh frontend verification: 364/364 tests and the production build pass.
+- Next: diagnose the original shared-care failure and complete the remaining
+  browser, notification, attachment and two-doctor treatment acceptance checks.
 
 ### 2026-09-28 — Frontend and backend source publication checkpoint
 

@@ -14,10 +14,14 @@ const uuid=/^[a-f0-9]{8}-[a-f0-9]{4}-[1-8][a-f0-9]{3}-[89ab][a-f0-9]{3}-[a-f0-9]
 const check=(value,label)=>{if(!value)throw new Error('Joint-treatment acceptance refused: '+label)}
 const stamp=value=>typeof value==='string' && Number.isFinite(Date.parse(value))
 const pause=ms=>new Promise(resolve=>setTimeout(resolve,ms))
+export function jointHistoryRoute(registrationId) {
+  check(uuid.test(registrationId),'history patient identifier')
+  return '/api/v1/clinical/shared-care/'+registrationId+'/consultations?size=50'
+}
 export function validateJointState(s,generation) {
   check(s?.kind==='sahha-joint-treatment-v1' && s.generation===generation && uuid.test(generation),'generation')
   check(Object.keys(s).every(key=>['kind','generation','organisationId','registrationId','sourceConsultationId','referralCommand',
-    'referralId','appointments','positiveAt','browserAt','revokedAt','verifiedAt'].includes(key)),'journal fields')
+    'referralId','appointments','positiveAt','browserAt','revokedAt','browserRevokedAt','verifiedAt'].includes(key)),'journal fields')
   for(const key of ['organisationId','registrationId','sourceConsultationId'])check(uuid.test(s[key]),'scope')
   if(s.referralCommand) {
     const c=s.referralCommand
@@ -44,10 +48,11 @@ export function validateJointState(s,generation) {
     }
     if(e.finalizedAt)check(e.consultationId && stamp(e.finalizedAt),'finalisation evidence')
   }
-  for(const k of ['positiveAt','browserAt','revokedAt','verifiedAt'])if(s[k])check(stamp(s[k]) && s.referralId,'checkpoint')
+  for(const k of ['positiveAt','browserAt','revokedAt','browserRevokedAt','verifiedAt'])if(s[k])check(stamp(s[k]) && s.referralId,'checkpoint')
   if(s.positiveAt)check(['doctorA','doctorB'].every(k=>s.appointments[k]?.finalizedAt),'both doctors treated')
   if(s.revokedAt)check(s.positiveAt && s.browserAt,'positive evidence before revocation')
-  if(s.verifiedAt)check(s.revokedAt,'completed gate')
+  if(s.browserRevokedAt)check(s.revokedAt,'browser revocation evidence')
+  if(s.verifiedAt)check(s.browserRevokedAt,'completed gate')
   return s
 }
 async function until(predicate,label) {
@@ -69,8 +74,8 @@ async function browserCare(manifest,accounts,s,save,revoke) {
   const {default:react}=await import(pathToFileURL(local.resolve('@vitejs/plugin-react')).href)
   const {chromium}=local('playwright-core')
   const envDir=await confinedDirectory(path.join(generationPath(manifest.id),'browser-environment'),true)
-  let server,browser,stage='startup',checks=0,error=false
-  const contexts=[],pages=[]
+  let server,browser,activePage,stage='startup',checks=0,error=false
+  const contexts=[],pages=[],networkFailures=[]
   try {
     server=await createServer({root:path.join(ROOT,'frontend'),configFile:false,envDir,plugins:[react()],logLevel:'silent',
       define:{'import.meta.env.VITE_USE_MOCKS':'"false"','import.meta.env.VITE_USE_AUTH_MOCKS':'"false"','import.meta.env.VITE_API_BASE_URL':'"/api/v1"'},
@@ -87,15 +92,27 @@ async function browserCare(manifest,accounts,s,save,revoke) {
       const account=accounts.find(a=>a.key===key)
       await browserRequest(context,'/api/v1/auth/login','POST',{email:account.email,password:account.password,deviceName:'Synthetic joint treatment'})
       await browserRequest(context,'/api/v1/auth/active-organisation','POST',{organisationId:s.organisationId})
-      const page=await context.newPage();pages.push(page);page.setDefaultTimeout(30000);page.on('pageerror',()=>{error=true})
+      const page=await context.newPage();activePage=page;pages.push(page);page.setDefaultTimeout(30000);page.on('pageerror',()=>{error=true})
+      page.on('response',response=>{
+        const url=new URL(response.url())
+        if(url.origin===BROWSER_ORIGIN && url.pathname.startsWith('/api/v1/') && response.status()>=400)
+          networkFailures.push({status:response.status(),route:url.pathname.replace(/[a-f0-9]{8}-[a-f0-9-]{27,}/gi,':id')})
+      })
+      stage=key+' open referral';console.log('Joint-treatment browser: '+stage)
       await page.goto(BROWSER_ORIGIN+'/doctor/referrals?referral='+s.referralId)
+      stage=key+' open shared history';console.log('Joint-treatment browser: '+stage)
       await page.getByRole('button',{name:'Open shared-care history',exact:true}).click()
+      stage=key+' discover new encounters';console.log('Joint-treatment browser: '+stage)
       for(const e of Object.values(s.appointments))await page.getByRole('button',{name:'Open encounter '+e.consultationId,exact:true}).waitFor()
       checks+=2
+      stage=key+' open original encounter';console.log('Joint-treatment browser: '+stage)
       await page.getByRole('button',{name:'Open encounter '+s.sourceConsultationId,exact:true}).click()
+      stage=key+' open documents';console.log('Joint-treatment browser: '+stage)
       await page.getByRole('button',{name:'Open encounter documents',exact:true}).click()
       const downloading=page.waitForEvent('download');void downloading.catch(()=>{})
+      stage=key+' click download';console.log('Joint-treatment browser: '+stage)
       await page.getByRole('button',{name:'Download document '+FILE_NAME,exact:true}).click()
+      stage=key+' receive PDF';console.log('Joint-treatment browser: '+stage)
       const download=await downloading,stream=await download.createReadStream(),chunks=[]
       check(stream,'private browser PDF')
       for await(const chunk of stream)chunks.push(chunk)
@@ -110,8 +127,19 @@ async function browserCare(manifest,accounts,s,save,revoke) {
       await until(async()=>await page.getByRole('button',{name:'Download document '+FILE_NAME,exact:true}).count()===0,'revocation removes document download')
       check(await page.getByRole('button',{name:'Open encounter '+s.sourceConsultationId,exact:true}).count()===0,'revocation removes protected history');checks+=2
     }
+    s.browserRevokedAt=new Date().toISOString();await save()
     return checks
   } catch(failure) {
+    const diagnostic={stage,timeout:failure.name==='TimeoutError',
+      pointerIntercepted:/intercepts pointer events/.test(failure.message??''),
+      outsideViewport:/outside of the viewport/.test(failure.message??''),networkFailures:networkFailures.slice(-10)}
+    if(activePage) {
+      const directory=await confinedDirectory(path.join(generationPath(manifest.id),'browser-diagnostics'),true)
+      const screenshot='joint-treatment-'+randomUUID()+'.png'
+      try {await activePage.screenshot({path:path.join(directory,screenshot),fullPage:true});diagnostic.screenshot=screenshot}
+      catch {/* Do not replace the original failure with a screenshot failure. */}
+    }
+    console.error('Joint-treatment browser diagnostic: '+JSON.stringify(diagnostic))
     throw new Error((failure.message?.startsWith('Joint-treatment acceptance refused:')?failure.message:'Joint-treatment browser failed; private diagnostics suppressed')+'; stage='+stage)
   } finally {
     let failed=false
@@ -209,7 +237,7 @@ export async function jointTreatmentGate(manifest,accounts,seed,s,save,clients) 
       await until(async()=>(await doctor.request('/api/v1/appointments/'+appointment.id)).status==='COMPLETED','Kafka treatment completion');checks++
     }
     for(const doctor of [a,b]) {
-      const listed=await doctor.request(history+'?size=100')
+      const listed=await doctor.request(jointHistoryRoute(s.registrationId))
       verified([s.sourceConsultationId,...Object.values(s.appointments).map(e=>e.consultationId)]
         .every(id=>listed.content.some(c=>c.consultationId===id)),'both doctors discover all finalised treatment history')
     }
@@ -226,6 +254,7 @@ export async function jointTreatmentGate(manifest,accounts,seed,s,save,clients) 
     await clients[key].request(history,'GET',undefined,[404]);checks++
     verified((await clients[key].request('/api/v1/consultations/'+s.appointments[key].consultationId+'/record')).status==='FINALIZED','author retains own signed record')
   }
+  check(s.browserRevokedAt,'live browser revocation evidence missing')
   s.verifiedAt=new Date().toISOString();await save()
   return {checks,bothDoctorsTreated:true,originalBookingReplay:true,browserHistoryAndDocuments:true,revocation:true}
 }

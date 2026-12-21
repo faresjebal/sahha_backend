@@ -32,13 +32,13 @@ async function appSecrets(generation) {
 }
 // The caller holds the generation lock. Dependencies are stopped in reverse
 // nesting order even if application startup, API checks or callbacks fail.
-export async function withSyntheticPlatform(manifest,names,action,{eventDelivery=false,syntheticScan=false}={}) {
+export async function withSyntheticPlatform(manifest,names,action,{eventDelivery=false,syntheticScan=false,acceptanceTraffic=false}={}) {
   if (!Array.isArray(names) || names.some(name => !SERVICES.some(service => service.name === name)) || BASE.some(name => !names.includes(name))) throw new Error('Invalid isolated platform selection')
   await requireAppsStopped()
   const secrets = await appSecrets(manifest.id)
   return withCluster(manifest,() => withSyntheticRedis(manifest.id,async redis => {
     await verifyRedis(redis)
-    const runtime = {platform:true,hmacSecret:secrets.hmacSecret,redisPassword:redis.password,eventDelivery,syntheticScan}
+    const runtime = {platform:true,hmacSecret:secrets.hmacSecret,redisPassword:redis.password,eventDelivery,syntheticScan,acceptanceTraffic}
     const apps = () => withSyntheticApps(manifest.id,names,() => action(runtime),runtime)
     const storage = () => names.includes('file-service') ? withSyntheticStorage(manifest.id,async resource => {
       await verifyStorage(resource); runtime.storage=resource.manifest; return apps()

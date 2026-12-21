@@ -16,6 +16,23 @@ export function ownsNative(record, processInfo) {
   const command = tokens(processInfo.CommandLine)
   return record.identity.length > 0 && record.identity.every(value => command.includes(value))
 }
+export function validateNativeChildren(record, parent, children) {
+  if (!Number.isSafeInteger(record.pid) || record.pid < 1 || parent?.ProcessId !== record.pid
+    || !ownsNative(record,parent) || !Array.isArray(children)) throw new Error('Native process tree ownership mismatch')
+  const created = value => typeof value === 'string' && /^\d{4}-\d{2}-\d{2}T.*Z$/.test(value) ? Date.parse(value) : NaN
+  const parentTime = created(parent.createdAt)
+  if (!Number.isFinite(parentTime)) throw new Error('Missing native parent creation time; shutdown refused')
+  for (const child of children) {
+    if (!Number.isSafeInteger(child.ProcessId) || child.ProcessId < 1 || child.ProcessId === record.pid
+      || child.ParentProcessId !== record.pid) throw new Error('Invalid native child identity')
+    const childTime = created(child.createdAt)
+    if (!Number.isFinite(childTime)) throw new Error('Missing native child creation time; shutdown refused')
+    // Windows keeps a child's original parent PID even after that PID is reused.
+    // An older process is unrelated; neither adopt nor stop it.
+    if (childTime < parentTime) continue
+    if (!isSystemConsoleHost(child)) throw new Error('Unexpected native helper child; shutdown refused')
+  }
+}
 export function validateListeners(ports,listeners) {
   if (!Array.isArray(listeners) || listeners.some(value => !['127.0.0.1','::1'].includes(value.LocalAddress) || !ports.includes(value.LocalPort))
     || ports.some(port => !listeners.some(value => value.LocalPort === port))) {
@@ -34,7 +51,7 @@ export async function requireOwnedListeners(record) {
 async function inspect(pid, children = false) {
   if (!Number.isSafeInteger(pid) || pid < 1) throw new Error('Invalid native helper PID')
   const result = await runPrivate('powershell.exe',['-NoLogo','-NoProfile','-NonInteractive','-Command',
-    `$ErrorActionPreference='Stop'; @(Get-CimInstance Win32_Process -Filter '${children ? 'ParentProcessId' : 'ProcessId'} = ${pid}' | Select-Object ProcessId,Name,ExecutablePath,CommandLine) | ConvertTo-Json -Compress`])
+    `$ErrorActionPreference='Stop'; @(Get-CimInstance Win32_Process -Filter '${children ? 'ParentProcessId' : 'ProcessId'} = ${pid}' | Select-Object ProcessId,ParentProcessId,Name,ExecutablePath,CommandLine,@{Name='createdAt';Expression={if ($_.CreationDate) {$_.CreationDate.ToUniversalTime().ToString('o')}}}) | ConvertTo-Json -Compress`])
   if (!result.stdout.trim()) return []
   const value = JSON.parse(result.stdout)
   return Array.isArray(value) ? value : [value]
@@ -44,7 +61,7 @@ async function stop(record, shutdown) {
   if (current) {
     if (!ownsNative(record,current)) throw new Error('Native helper ownership changed; shutdown refused')
     const children = await inspect(record.pid,true)
-    if (children.some(child => !isSystemConsoleHost(child))) throw new Error('Unexpected native helper child; shutdown refused')
+    validateNativeChildren(record,current,children)
     if (shutdown) await shutdown()
     else process.kill(record.pid,'SIGTERM')
   }

@@ -2,7 +2,7 @@ import assert from 'node:assert/strict'
 import { test } from 'node:test'
 import path from 'node:path'
 import { main } from './synthetic-infra.mjs'
-import { ownsNative, validateListeners } from './synthetic/native-process.mjs'
+import { ownsNative, validateListeners, validateNativeChildren } from './synthetic/native-process.mjs'
 import { redisConfiguration } from './synthetic/redis-runtime.mjs'
 import { kafkaConfiguration, retainedKafkaConfiguration } from './synthetic/kafka-runtime.mjs'
 import { STORAGE_PORTS, storageArguments, validateStorageManifest } from './synthetic/storage-runtime.mjs'
@@ -24,6 +24,29 @@ test('native ownership requires exact executable and standalone generation-speci
 test('readiness requires exact process-owned loopback listeners, not merely open ports', () => {
   assert.doesNotThrow(() => validateListeners([16379],[{LocalAddress:'127.0.0.1',LocalPort:16379}]))
   for (const values of [[],[{LocalAddress:'0.0.0.0',LocalPort:16379}],[{LocalAddress:'::',LocalPort:16379}],[{LocalAddress:'127.0.0.1',LocalPort:6379}],[{LocalAddress:'127.0.0.1',LocalPort:16379},{LocalAddress:'127.0.0.1',LocalPort:9999}]]) assert.throws(() => validateListeners([16379],values),/loopback/)
+})
+const nativeTree = () => {
+  const executable=path.resolve('runtime','java.exe'),marker='-Dsynthetic.run=unit-test'
+  return {record:{pid:101,executable,identity:[marker]},parent:{ProcessId:101,ExecutablePath:executable,
+    CommandLine:`"${executable}" ${marker}`,createdAt:'2026-09-29T12:00:00.000Z'},
+    child:{ProcessId:202,ParentProcessId:101,Name:'unrelated.exe',ExecutablePath:path.resolve('unrelated.exe'),
+      createdAt:'2026-09-29T11:00:00.000Z'}}
+}
+test('native cleanup ignores older unrelated processes after Windows reuses a parent PID',()=>{
+  const {record,parent,child}=nativeTree()
+  assert.doesNotThrow(()=>validateNativeChildren(record,parent,[child]))
+})
+test('native cleanup still refuses real unknown children and missing creation evidence',()=>{
+  const {record,parent,child}=nativeTree()
+  for(const changes of [{createdAt:parent.createdAt},{createdAt:'2026-09-29T13:00:00.000Z'},
+    {createdAt:undefined},{ParentProcessId:303},{ProcessId:101}])
+    assert.throws(()=>validateNativeChildren(record,parent,[{...child,...changes}]))
+  assert.throws(()=>validateNativeChildren(record,{...parent,createdAt:undefined},[child]))
+})
+test('native cleanup revalidates the exact parent identity',()=>{
+  const {record,parent,child}=nativeTree()
+  for(const changes of [{ProcessId:404},{CommandLine:'unrelated'},{ExecutablePath:path.resolve('other.exe')}])
+    assert.throws(()=>validateNativeChildren(record,{...parent,...changes},[child]))
 })
 test('Kafka configuration confines data/listeners and never auto-creates application topics', () => {
   const directory = path.resolve('synthetic','generation','kafka'), config = kafkaConfiguration(directory)

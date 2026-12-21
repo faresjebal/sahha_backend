@@ -18,6 +18,9 @@ export function serviceEnvironment(name,runtime = {},source = process.env) {
   if (!runtime.platform) return env
   if (!/^[a-f0-9]{64}$/.test(runtime.redisPassword ?? '') || !/^[a-f0-9]{64}$/.test(runtime.hmacSecret ?? '')) throw new Error('Missing generation-scoped application secrets')
   const service = name.replace('-service','')
+  // Many independent synthetic role journeys share one loopback client address.
+  // Keep throttling enabled and finite; normal launches retain production defaults.
+  if(service==='auth' && runtime.acceptanceTraffic===true)env.AUTH_LOGIN_IP_MAXIMUM_ATTEMPTS='120'
   if (!['discovery-server','config-server'].includes(name)) {
     env.CONFIG_CLIENT_ENABLED='true'; env.CONFIG_SERVER_URL='http://127.0.0.1:8888'
   }

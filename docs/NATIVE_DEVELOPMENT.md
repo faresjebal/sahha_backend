@@ -1,10 +1,15 @@
 # Native development and Azure preparation
 
-Last updated: 2026-09-19
+Last updated: 2026-10-09
 
 Docker, Compose and Kubernetes are not V1 requirements. The native runner starts
 the existing Java applications directly. It does not install infrastructure,
 provision cloud resources, reset databases or change Windows services.
+
+For the user-approved Ubuntu Azure demonstration VM, use the separate
+[Azure database setup guide](AZURE_DEMO_DEPLOYMENT.md). Its one-time helper creates
+empty databases and private credentials; it does not make this Windows/local
+application launcher suitable for a public cloud deployment.
 
 ## Prerequisites
 

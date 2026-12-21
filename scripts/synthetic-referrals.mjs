@@ -8,6 +8,7 @@ import {currentManifest,generationPath,lock,parsePrivateJson,privateFile,readPri
 import {accountIdentity,validateAccounts,waitOrganisationRoute} from './synthetic-demo.mjs'
 import {batchNames,withSyntheticPlatform} from './synthetic/platform-runtime.mjs'
 import {GatewayClient} from './synthetic/gateway-client.mjs'
+import {DEMO_COOKIES} from './synthetic/environment.mjs'
 import {conversationItems} from './synthetic/message-seed.mjs'
 import {matchesClinicalDraft} from './synthetic/clinical-seed.mjs'
 import {fileBytes,syntheticPdf} from './synthetic/file-seed.mjs'
@@ -75,9 +76,10 @@ async function ready(client,route) {
     try{return await client.request(route)}catch(error){if(error.status!==503 || attempt===59) throw error;await pause(1000)}
   }
 }
-export async function withClients(accounts,seed,action) {
+export async function withClients(accounts,seed,action,createClient=()=>new GatewayClient()) {
   const keys=['doctorA','doctorB','unrelatedDoctor','receptionist','orgAdmin','patient'],clients={}
-  for(const key of keys) clients[key]=new GatewayClient()
+  for(const key of keys) clients[key]=createClient(key)
+  let result,failure,logoutFailed=false
   try {
     for(const key of keys) {
       const account=accounts.find(value=>value.key===key)
@@ -86,15 +88,19 @@ export async function withClients(accounts,seed,action) {
     }
     await waitOrganisationRoute(clients.doctorA)
     for(const key of keys.filter(key=>key!=='patient')) check((await clients[key].select(seed.organisations.A)).activeOrganisationId===seed.organisations.A,'active organisation')
-    return await action(clients)
+    result=await action(clients)
+  } catch(error) {
+    failure=error
   } finally {
-    let failed=false
     for(const client of Object.values(clients)) {
-      try{if(client.cookies.size) await client.request('/api/v1/auth/logout','POST',undefined,[204])}
-      catch{failed=true}finally{client.dispose()}
+      try{if(client.cookies.has(DEMO_COOKIES.access) || client.cookies.has(DEMO_COOKIES.refresh))
+        await client.request('/api/v1/auth/logout','POST',undefined,[204])}
+      catch{logoutFailed=true}finally{client.dispose()}
     }
-    if(failed) throw new Error('Synthetic referral logout failed; every client discarded')
   }
+  if(failure)throw failure
+  if(logoutFailed)throw new Error('Synthetic referral logout failed; every client discarded')
+  return result
 }
 async function clinicalGate(clients,state,save) {
   const a=clients.doctorA,b=clients.doctorB
