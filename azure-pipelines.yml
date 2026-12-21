@@ -39,6 +39,7 @@ stages:
           - checkout: self
             clean: true
             fetchDepth: 1
+            submodules: true
             persistCredentials: false
 
           - bash: |
